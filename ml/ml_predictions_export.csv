@@ -1,0 +1,1001 @@
+sku_id,name,category,mrp,discountPercent,discountedSellingPrice,availableQuantity,daily_demand_units,customer_rating,outOfStock,predicted_stockout_prob,product_opportunity_score,pm_recommendation
+1,Fresh Organic Onion,Fruits & Vegetables,93.57,0.0,93.57,63,31,4.5,False,0.8,17.9,REVIEW: Underperforming - Bundle or Phase Out
+2,Amul Butter Pasteurized,"Dairy, Bread & Eggs",85.47,5.0,81.2,9,60,4.0,False,0.0,15.4,REVIEW: Underperforming - Bundle or Phase Out
+3,Doritos Cheese Nachos,Munchies & Snacks,61.07,40.0,36.64,140,119,4.4,False,0.0,39.1,OPTIMIZE: Throttle Discount to Protect Margin
+4,Real Fruit Power Orange Juice,Cold Drinks & Juices,191.32,0.0,191.32,41,92,4.0,False,0.1,22.2,REVIEW: Underperforming - Bundle or Phase Out
+5,MTR Ready to Eat Paneer Butter Masala,Instant & Frozen Food,152.12,20.0,121.7,0,96,4.7,True,98.1,47.6,CRITICAL: Urgent Restock & Dark Store Supply Boost
+6,Mamaearth Onion Hair Oil,Personal Care,548.95,0.0,548.95,138,25,4.4,False,2.1,18.4,REVIEW: Underperforming - Bundle or Phase Out
+7,Surf Excel Easy Wash Detergent Powder Variant #2,Cleaning Essentials,234.7,20.0,187.76,18,79,4.9,False,0.5,39.6,MAINTAIN: Stable Performance
+8,Fortune Sunlite Sunflower Oil 1L Variant #2,Home & Kitchen,244.78,5.0,232.54,117,46,4.1,False,0.1,16.6,REVIEW: Underperforming - Bundle or Phase Out
+9,Cerelac Wheat Apple Baby Cereal Variant #2,Baby Care,269.8,15.0,229.33,19,141,4.6,False,0.4,46.9,MAINTAIN: Stable Performance
+10,Mutton Curry Cut Fresh Variant #2,Meat & Seafood,539.49,25.0,404.62,57,19,4.0,False,0.2,15.3,REVIEW: Underperforming - Bundle or Phase Out
+11,Fresh Garlic Pack,Fruits & Vegetables,65.8,20.0,52.64,17,59,4.5,False,0.4,26.9,REVIEW: Underperforming - Bundle or Phase Out
+12,Amul Taaza Fresh Toned Milk Variant #2,"Dairy, Bread & Eggs",32.31,30.0,22.62,36,154,4.2,False,0.0,38.0,MAINTAIN: Stable Performance
+13,Kurkure Masala Munch Variant #2,Munchies & Snacks,24.17,20.0,19.34,36,28,4.6,False,0.2,23.4,REVIEW: Underperforming - Bundle or Phase Out
+14,Real Fruit Power Orange Juice Variant #2,Cold Drinks & Juices,196.39,10.0,176.75,109,103,4.2,False,0.0,29.7,REVIEW: Underperforming - Bundle or Phase Out
+15,Bambino Roasted Vermicelli Variant #2,Instant & Frozen Food,89.84,40.0,53.9,3,179,4.8,False,29.0,58.7,MAINTAIN: Stable Performance
+16,Lotus Herbals Sunscreen SPF 50 Variant #2,Personal Care,523.62,20.0,418.9,0,121,3.7,True,95.5,44.8,CRITICAL: Urgent Restock & Dark Store Supply Boost
+17,Comfort After Wash Fabric Conditioner Variant #3,Cleaning Essentials,339.42,15.0,288.51,46,165,4.1,False,0.1,46.1,MAINTAIN: Stable Performance
+18,Fortune Premium Kachi Ghani Mustard Oil Variant #3,Home & Kitchen,230.74,12.5,201.9,42,158,4.1,False,0.6,40.3,MAINTAIN: Stable Performance
+19,Cerelac Wheat Apple Baby Cereal Variant #4,Baby Care,231.89,20.0,185.51,79,66,4.8,False,1.7,35.5,MAINTAIN: Stable Performance
+20,Mutton Curry Cut Fresh Variant #4,Meat & Seafood,863.09,5.0,819.94,18,37,4.5,False,1.1,27.4,REVIEW: Underperforming - Bundle or Phase Out
+21,Coriander / Dhania Bundle Variant #2,Fruits & Vegetables,43.88,10.0,39.49,109,84,4.2,False,0.2,23.0,REVIEW: Underperforming - Bundle or Phase Out
+22,Nutralite Garlic Butter Spread Variant #2,"Dairy, Bread & Eggs",82.56,20.0,66.05,133,68,4.0,False,0.0,20.2,REVIEW: Underperforming - Bundle or Phase Out
+23,Lays Potato Chips India's Magic Masala Variant #3,Munchies & Snacks,20.73,40.0,12.44,57,166,3.8,False,3.3,35.5,MAINTAIN: Stable Performance
+24,Real Fruit Power Orange Juice Variant #3,Cold Drinks & Juices,118.61,0.0,118.61,19,76,4.5,False,0.3,25.9,REVIEW: Underperforming - Bundle or Phase Out
+25,Maggi 2-Minute Masala Noodles 4-Pack Variant #4,Instant & Frozen Food,64.6,10.0,58.14,122,109,3.9,False,0.0,22.4,REVIEW: Underperforming - Bundle or Phase Out
+26,Nivea Soft Moisturizing Cream Variant #4,Personal Care,208.28,25.0,156.21,106,177,4.5,False,0.4,51.6,MAINTAIN: Stable Performance
+27,Harpic Power Plus Toilet Cleaner Variant #5,Cleaning Essentials,269.25,0.0,269.25,87,54,3.9,False,0.0,14.2,REVIEW: Underperforming - Bundle or Phase Out
+28,Tata Salt Vacuum Evaporated Variant #5,Home & Kitchen,31.19,25.0,23.39,119,118,4.7,False,0.0,39.8,MAINTAIN: Stable Performance
+29,Cerelac Wheat Apple Baby Cereal Variant #6,Baby Care,398.77,5.0,378.83,0,28,4.8,True,90.6,34.8,CRITICAL: Urgent Restock & Dark Store Supply Boost
+30,Mutton Curry Cut Fresh Variant #6,Meat & Seafood,822.51,10.0,740.26,124,20,3.9,False,0.1,12.0,REVIEW: Underperforming - Bundle or Phase Out
+31,Fresh Lemon 250g Variant #3,Fruits & Vegetables,36.07,25.0,27.05,117,147,4.5,False,0.0,40.9,MAINTAIN: Stable Performance
+32,Epigamia Greek Yogurt Blueberries Variant #3,"Dairy, Bread & Eggs",79.85,12.5,69.87,15,85,3.8,False,0.2,17.8,REVIEW: Underperforming - Bundle or Phase Out
+33,Haldiram's Soan Papdi Box Variant #3,Munchies & Snacks,217.61,40.0,130.57,136,135,3.8,False,0.1,35.0,OPTIMIZE: Throttle Discount to Protect Margin
+34,Real Fruit Power Orange Juice Variant #4,Cold Drinks & Juices,130.21,5.0,123.7,61,150,4.0,False,0.1,32.0,MAINTAIN: Stable Performance
+35,McCain French Fries Crispy Variant #5,Instant & Frozen Food,182.42,5.0,173.3,134,57,4.5,False,0.3,24.7,REVIEW: Underperforming - Bundle or Phase Out
+36,Colgate Strong Teeth Toothpaste Variant #5,Personal Care,127.49,15.0,108.37,77,23,3.7,False,0.5,7.0,REVIEW: Underperforming - Bundle or Phase Out
+37,Surf Excel Easy Wash Detergent Powder Variant #7,Cleaning Essentials,209.92,5.0,199.42,0,38,4.8,True,96.9,36.0,CRITICAL: Urgent Restock & Dark Store Supply Boost
+38,Fortune Sunlite Sunflower Oil 1L Variant #7,Home & Kitchen,247.91,12.5,216.92,41,161,4.9,False,1.0,54.9,MAINTAIN: Stable Performance
+39,Cerelac Wheat Apple Baby Cereal Variant #8,Baby Care,389.02,40.0,233.41,0,174,3.8,True,96.6,56.4,CRITICAL: Urgent Restock & Dark Store Supply Boost
+40,Mutton Curry Cut Fresh Variant #8,Meat & Seafood,834.67,15.0,709.47,0,74,4.0,True,91.8,41.9,CRITICAL: Urgent Restock & Dark Store Supply Boost
+41,Royal Gala Apple Variant #4,Fruits & Vegetables,208.44,20.0,166.75,68,69,4.8,False,2.0,35.8,MAINTAIN: Stable Performance
+42,Nestle A+ Slim Milk Variant #4,"Dairy, Bread & Eggs",125.3,5.0,119.03,71,90,4.6,False,0.8,31.3,MAINTAIN: Stable Performance
+43,Makaroo Roasted Makhana Salted Variant #4,Munchies & Snacks,186.9,15.0,158.87,114,148,3.7,False,0.1,30.5,MAINTAIN: Stable Performance
+44,Real Fruit Power Orange Juice Variant #5,Cold Drinks & Juices,119.37,10.0,107.43,95,115,3.9,False,0.0,24.9,REVIEW: Underperforming - Bundle or Phase Out
+45,MTR Ready to Eat Paneer Butter Masala Variant #6,Instant & Frozen Food,162.52,0.0,162.52,54,175,3.8,False,0.0,33.6,MAINTAIN: Stable Performance
+46,Mamaearth Onion Hair Oil Variant #6,Personal Care,604.39,25.0,453.29,40,50,4.8,False,0.3,37.1,MAINTAIN: Stable Performance
+47,Comfort After Wash Fabric Conditioner Variant #8,Cleaning Essentials,212.51,20.0,170.01,106,73,3.9,False,0.0,21.4,REVIEW: Underperforming - Bundle or Phase Out
+48,Fortune Premium Kachi Ghani Mustard Oil Variant #8,Home & Kitchen,238.82,25.0,179.12,121,122,4.1,False,0.1,35.5,MAINTAIN: Stable Performance
+49,Cerelac Wheat Apple Baby Cereal Variant #10,Baby Care,391.7,12.5,342.74,50,76,4.7,False,0.3,37.0,MAINTAIN: Stable Performance
+50,Mutton Curry Cut Fresh Variant #10,Meat & Seafood,871.33,15.0,740.63,131,12,3.8,False,0.2,8.8,REVIEW: Underperforming - Bundle or Phase Out
+51,Hybrid Potato Variant #5,Fruits & Vegetables,73.96,10.0,66.56,68,157,4.2,False,0.8,35.4,MAINTAIN: Stable Performance
+52,Amul Processed Cheese Slices Variant #5,"Dairy, Bread & Eggs",209.6,20.0,167.68,131,152,3.9,False,0.1,36.2,MAINTAIN: Stable Performance
+53,Act II Butter Microwave Popcorn Variant #5,Munchies & Snacks,45.71,25.0,34.28,0,98,4.2,True,96.5,38.4,CRITICAL: Urgent Restock & Dark Store Supply Boost
+54,Real Fruit Power Orange Juice Variant #6,Cold Drinks & Juices,204.99,20.0,163.99,32,175,4.2,False,0.0,45.3,MAINTAIN: Stable Performance
+55,Bambino Roasted Vermicelli Variant #7,Instant & Frozen Food,64.9,15.0,55.17,50,178,4.6,False,0.2,46.1,MAINTAIN: Stable Performance
+56,Lotus Herbals Sunscreen SPF 50 Variant #7,Personal Care,364.12,15.0,309.5,1,58,4.2,False,15.1,26.0,REVIEW: Underperforming - Bundle or Phase Out
+57,Harpic Power Plus Toilet Cleaner Variant #10,Cleaning Essentials,259.29,20.0,207.43,114,135,4.3,False,0.8,41.2,MAINTAIN: Stable Performance
+58,Tata Salt Vacuum Evaporated Variant #10,Home & Kitchen,40.06,10.0,36.05,73,28,4.7,False,1.0,22.8,REVIEW: Underperforming - Bundle or Phase Out
+59,Cerelac Wheat Apple Baby Cereal Variant #12,Baby Care,377.85,15.0,321.17,51,16,4.0,False,0.2,11.7,REVIEW: Underperforming - Bundle or Phase Out
+60,Mutton Curry Cut Fresh Variant #12,Meat & Seafood,668.23,5.0,634.82,50,131,4.2,False,0.2,50.0,MAINTAIN: Stable Performance
+61,Fresh Organic Onion Variant #6,Fruits & Vegetables,67.75,0.0,67.75,28,50,4.7,False,0.2,24.0,REVIEW: Underperforming - Bundle or Phase Out
+62,Amul Malai Paneer Block Variant #6,"Dairy, Bread & Eggs",141.59,30.0,99.11,0,121,3.9,True,95.4,40.2,CRITICAL: Urgent Restock & Dark Store Supply Boost
+63,NutriChoice Digestive Biscuits Variant #6,Munchies & Snacks,95.65,40.0,57.39,82,145,4.2,False,0.0,40.6,OPTIMIZE: Throttle Discount to Protect Margin
+64,Real Fruit Power Orange Juice Variant #7,Cold Drinks & Juices,127.6,30.0,89.32,64,138,4.3,False,0.0,39.8,MAINTAIN: Stable Performance
+65,Maggi 2-Minute Masala Noodles 4-Pack Variant #9,Instant & Frozen Food,65.79,30.0,46.05,0,74,4.1,True,96.2,34.5,CRITICAL: Urgent Restock & Dark Store Supply Boost
+66,Nivea Soft Moisturizing Cream Variant #9,Personal Care,342.03,5.0,324.93,0,44,4.5,True,94.6,33.5,CRITICAL: Urgent Restock & Dark Store Supply Boost
+67,Surf Excel Easy Wash Detergent Powder Variant #12,Cleaning Essentials,143.64,25.0,107.73,120,57,4.7,False,0.5,32.0,MAINTAIN: Stable Performance
+68,Fortune Sunlite Sunflower Oil 1L Variant #12,Home & Kitchen,187.71,0.0,187.71,98,95,4.1,False,0.1,24.3,REVIEW: Underperforming - Bundle or Phase Out
+69,Cerelac Wheat Apple Baby Cereal Variant #14,Baby Care,305.8,25.0,229.35,140,129,4.0,False,1.0,37.0,MAINTAIN: Stable Performance
+70,Mutton Curry Cut Fresh Variant #14,Meat & Seafood,652.0,0.0,652.0,104,37,4.9,False,1.0,31.2,MAINTAIN: Stable Performance
+71,Fresh Garlic Pack Variant #6,Fruits & Vegetables,93.91,25.0,70.43,7,39,4.7,False,0.3,28.5,REVIEW: Underperforming - Bundle or Phase Out
+72,Farm Fresh Eggs 6 Pack Variant #7,"Dairy, Bread & Eggs",60.27,15.0,51.23,55,91,4.6,False,0.6,32.3,MAINTAIN: Stable Performance
+73,Bisk Farm Salted Biscuits Variant #7,Munchies & Snacks,47.94,25.0,35.95,21,143,3.8,False,0.8,29.1,REVIEW: Underperforming - Bundle or Phase Out
+74,Real Fruit Power Orange Juice Variant #8,Cold Drinks & Juices,205.29,12.5,179.63,11,56,4.7,False,0.2,29.8,REVIEW: Underperforming - Bundle or Phase Out
+75,McCain French Fries Crispy Variant #10,Instant & Frozen Food,185.24,12.5,162.09,0,149,4.8,True,95.3,58.1,CRITICAL: Urgent Restock & Dark Store Supply Boost
+76,Colgate Strong Teeth Toothpaste Variant #10,Personal Care,140.69,15.0,119.59,43,46,4.9,False,1.1,31.2,MAINTAIN: Stable Performance
+77,Comfort After Wash Fabric Conditioner Variant #13,Cleaning Essentials,227.67,0.0,227.67,97,24,4.4,False,0.1,15.8,REVIEW: Underperforming - Bundle or Phase Out
+78,Fortune Premium Kachi Ghani Mustard Oil Variant #13,Home & Kitchen,255.56,12.5,223.62,0,149,4.6,True,98.2,57.5,CRITICAL: Urgent Restock & Dark Store Supply Boost
+79,Cerelac Wheat Apple Baby Cereal Variant #16,Baby Care,297.27,25.0,222.95,18,8,4.7,False,3.7,24.2,REVIEW: Underperforming - Bundle or Phase Out
+80,Mutton Curry Cut Fresh Variant #16,Meat & Seafood,811.62,5.0,771.04,93,44,4.2,False,0.3,24.3,REVIEW: Underperforming - Bundle or Phase Out
+81,Coriander / Dhania Bundle Variant #7,Fruits & Vegetables,39.41,15.0,33.5,138,116,4.7,False,1.0,37.4,MAINTAIN: Stable Performance
+82,Brown Wheat Bread Variant #8,"Dairy, Bread & Eggs",66.81,20.0,53.45,23,67,4.6,False,0.5,29.8,REVIEW: Underperforming - Bundle or Phase Out
+83,Too Yumm Karare Variant #8,Munchies & Snacks,35.97,25.0,26.98,127,129,4.0,False,0.0,29.9,REVIEW: Underperforming - Bundle or Phase Out
+84,Real Fruit Power Orange Juice Variant #9,Cold Drinks & Juices,190.19,20.0,152.15,71,137,4.8,False,0.2,47.8,MAINTAIN: Stable Performance
+85,MTR Ready to Eat Paneer Butter Masala Variant #11,Instant & Frozen Food,137.59,25.0,103.19,62,170,4.6,False,0.7,49.6,MAINTAIN: Stable Performance
+86,Mamaearth Onion Hair Oil Variant #11,Personal Care,500.06,0.0,500.06,0,67,4.1,True,95.6,34.1,CRITICAL: Urgent Restock & Dark Store Supply Boost
+87,Harpic Power Plus Toilet Cleaner Variant #15,Cleaning Essentials,259.52,30.0,181.66,89,95,4.5,False,0.7,38.4,OPTIMIZE: Throttle Discount to Protect Margin
+88,Tata Salt Vacuum Evaporated Variant #15,Home & Kitchen,27.71,15.0,23.55,50,142,4.8,False,0.0,42.5,MAINTAIN: Stable Performance
+89,Cerelac Wheat Apple Baby Cereal Variant #18,Baby Care,365.69,12.5,319.98,124,30,4.7,False,0.3,26.0,REVIEW: Underperforming - Bundle or Phase Out
+90,Mutton Curry Cut Fresh Variant #18,Meat & Seafood,594.35,20.0,475.48,4,75,3.8,False,4.1,26.7,REVIEW: Underperforming - Bundle or Phase Out
+91,Fresh Lemon 250g Variant #8,Fruits & Vegetables,37.72,15.0,32.06,33,31,4.7,False,0.5,24.4,REVIEW: Underperforming - Bundle or Phase Out
+92,White Sandwich Bread Variant #9,"Dairy, Bread & Eggs",54.08,30.0,37.86,88,69,4.8,False,0.2,35.7,OPTIMIZE: Throttle Discount to Protect Margin
+93,Pringles Sour Cream & Onion Variant #9,Munchies & Snacks,164.49,5.0,156.27,19,43,3.9,False,0.0,11.8,REVIEW: Underperforming - Bundle or Phase Out
+94,Real Fruit Power Orange Juice Variant #10,Cold Drinks & Juices,167.16,15.0,142.09,0,147,4.6,True,97.4,54.4,CRITICAL: Urgent Restock & Dark Store Supply Boost
+95,Bambino Roasted Vermicelli Variant #12,Instant & Frozen Food,73.47,12.5,64.29,98,81,4.7,False,0.2,32.0,MAINTAIN: Stable Performance
+96,Lotus Herbals Sunscreen SPF 50 Variant #12,Personal Care,589.74,15.0,501.28,16,58,4.5,False,3.4,32.8,MAINTAIN: Stable Performance
+97,Surf Excel Easy Wash Detergent Powder Variant #17,Cleaning Essentials,167.49,5.0,159.12,45,45,3.7,False,0.5,8.9,REVIEW: Underperforming - Bundle or Phase Out
+98,Fortune Sunlite Sunflower Oil 1L Variant #17,Home & Kitchen,195.19,30.0,136.63,60,121,3.8,False,0.5,30.2,MAINTAIN: Stable Performance
+99,Cerelac Wheat Apple Baby Cereal Variant #20,Baby Care,274.57,15.0,233.38,51,144,4.0,False,0.2,37.7,MAINTAIN: Stable Performance
+100,Mutton Curry Cut Fresh Variant #20,Meat & Seafood,533.53,15.0,453.5,19,83,4.4,False,0.4,36.7,MAINTAIN: Stable Performance
+101,Royal Gala Apple Variant #9,Fruits & Vegetables,302.93,15.0,257.49,120,108,4.8,False,1.1,44.4,MAINTAIN: Stable Performance
+102,Mother Dairy Dahi Variant #10,"Dairy, Bread & Eggs",51.76,30.0,36.23,11,159,4.0,False,0.8,36.1,MAINTAIN: Stable Performance
+103,Haldiram's Bhujia Sev Variant #10,Munchies & Snacks,112.31,0.0,112.31,69,49,4.3,False,0.4,17.8,REVIEW: Underperforming - Bundle or Phase Out
+104,Real Fruit Power Orange Juice Variant #11,Cold Drinks & Juices,175.85,15.0,149.47,112,28,4.3,False,0.2,18.2,REVIEW: Underperforming - Bundle or Phase Out
+105,Maggi 2-Minute Masala Noodles 4-Pack Variant #14,Instant & Frozen Food,73.84,20.0,59.07,42,131,4.0,False,0.0,30.1,MAINTAIN: Stable Performance
+106,Nivea Soft Moisturizing Cream Variant #14,Personal Care,350.79,40.0,210.47,0,69,4.1,True,92.2,38.9,CRITICAL: Urgent Restock & Dark Store Supply Boost
+107,Comfort After Wash Fabric Conditioner Variant #18,Cleaning Essentials,384.57,25.0,288.43,1,110,3.8,False,51.7,36.6,MAINTAIN: Stable Performance
+108,Fortune Premium Kachi Ghani Mustard Oil Variant #18,Home & Kitchen,215.14,30.0,150.6,14,145,3.9,False,0.1,36.7,MAINTAIN: Stable Performance
+109,Cerelac Wheat Apple Baby Cereal Variant #22,Baby Care,285.46,30.0,199.82,0,45,4.1,True,94.6,31.7,CRITICAL: Urgent Restock & Dark Store Supply Boost
+110,Mutton Curry Cut Fresh Variant #22,Meat & Seafood,477.65,25.0,358.24,0,35,4.5,True,92.9,36.5,CRITICAL: Urgent Restock & Dark Store Supply Boost
+111,Hybrid Potato Variant #10,Fruits & Vegetables,45.39,15.0,38.58,70,125,4.0,False,0.0,27.2,REVIEW: Underperforming - Bundle or Phase Out
+112,Amul Butter Pasteurized Variant #11,"Dairy, Bread & Eggs",71.15,25.0,53.36,131,75,4.6,False,1.0,32.4,MAINTAIN: Stable Performance
+113,Doritos Cheese Nachos Variant #11,Munchies & Snacks,69.9,20.0,55.92,130,77,4.6,False,1.0,31.5,MAINTAIN: Stable Performance
+114,Real Fruit Power Orange Juice Variant #12,Cold Drinks & Juices,194.07,30.0,135.85,115,93,4.1,False,0.0,30.1,OPTIMIZE: Throttle Discount to Protect Margin
+115,McCain French Fries Crispy Variant #15,Instant & Frozen Food,200.1,25.0,150.07,83,151,4.2,False,0.1,41.5,MAINTAIN: Stable Performance
+116,Colgate Strong Teeth Toothpaste Variant #15,Personal Care,174.9,25.0,131.18,0,103,4.9,True,98.1,53.7,CRITICAL: Urgent Restock & Dark Store Supply Boost
+117,Harpic Power Plus Toilet Cleaner Variant #20,Cleaning Essentials,291.26,10.0,262.13,10,30,4.7,False,1.8,25.0,REVIEW: Underperforming - Bundle or Phase Out
+118,Tata Salt Vacuum Evaporated Variant #20,Home & Kitchen,31.03,40.0,18.62,4,172,4.9,False,20.0,56.7,MAINTAIN: Stable Performance
+119,Cerelac Wheat Apple Baby Cereal Variant #24,Baby Care,242.93,15.0,206.49,102,89,4.7,False,0.3,37.4,MAINTAIN: Stable Performance
+120,Mutton Curry Cut Fresh Variant #24,Meat & Seafood,826.91,25.0,620.18,125,163,3.8,False,0.4,57.8,MAINTAIN: Stable Performance
+121,Fresh Organic Onion Variant #11,Fruits & Vegetables,93.14,15.0,79.17,24,167,4.5,False,1.0,43.9,MAINTAIN: Stable Performance
+122,Amul Taaza Fresh Toned Milk Variant #12,"Dairy, Bread & Eggs",26.11,10.0,23.5,8,19,4.1,False,1.1,11.4,REVIEW: Underperforming - Bundle or Phase Out
+123,Kurkure Masala Munch Variant #12,Munchies & Snacks,21.25,10.0,19.12,106,48,3.9,False,3.3,12.5,REVIEW: Underperforming - Bundle or Phase Out
+124,Real Fruit Power Orange Juice Variant #13,Cold Drinks & Juices,171.73,25.0,128.8,62,64,4.3,False,0.8,27.0,REVIEW: Underperforming - Bundle or Phase Out
+125,MTR Ready to Eat Paneer Butter Masala Variant #16,Instant & Frozen Food,156.45,15.0,132.98,120,23,4.2,False,0.0,15.5,REVIEW: Underperforming - Bundle or Phase Out
+126,Mamaearth Onion Hair Oil Variant #16,Personal Care,467.81,15.0,397.64,109,121,4.7,False,0.3,50.0,MAINTAIN: Stable Performance
+127,Surf Excel Easy Wash Detergent Powder Variant #22,Cleaning Essentials,159.71,25.0,119.78,28,151,4.1,False,0.0,38.6,MAINTAIN: Stable Performance
+128,Fortune Sunlite Sunflower Oil 1L Variant #22,Home & Kitchen,176.24,15.0,149.8,0,75,3.7,True,97.0,26.5,CRITICAL: Urgent Restock & Dark Store Supply Boost
+129,Cerelac Wheat Apple Baby Cereal Variant #26,Baby Care,400.58,0.0,400.58,128,160,4.7,False,0.7,56.2,MAINTAIN: Stable Performance
+130,Mutton Curry Cut Fresh Variant #26,Meat & Seafood,562.45,12.5,492.14,36,165,4.5,False,0.2,61.2,MAINTAIN: Stable Performance
+131,Fresh Garlic Pack Variant #11,Fruits & Vegetables,81.3,30.0,56.91,0,28,4.8,True,96.5,39.2,CRITICAL: Urgent Restock & Dark Store Supply Boost
+132,Nutralite Garlic Butter Spread Variant #12,"Dairy, Bread & Eggs",66.87,25.0,50.15,34,140,4.3,False,0.2,37.4,MAINTAIN: Stable Performance
+133,Lays Potato Chips India's Magic Masala Variant #13,Munchies & Snacks,19.82,10.0,17.84,124,34,4.3,False,2.6,17.0,REVIEW: Underperforming - Bundle or Phase Out
+134,Real Fruit Power Orange Juice Variant #14,Cold Drinks & Juices,119.38,12.5,104.46,102,28,4.6,False,0.4,22.2,REVIEW: Underperforming - Bundle or Phase Out
+135,Bambino Roasted Vermicelli Variant #17,Instant & Frozen Food,48.58,40.0,29.15,0,154,4.2,True,96.6,50.5,CRITICAL: Urgent Restock & Dark Store Supply Boost
+136,Lotus Herbals Sunscreen SPF 50 Variant #17,Personal Care,492.56,20.0,394.05,0,11,4.4,True,85.6,27.2,CRITICAL: Urgent Restock & Dark Store Supply Boost
+137,Comfort After Wash Fabric Conditioner Variant #23,Cleaning Essentials,379.66,20.0,303.73,57,167,4.7,False,0.2,58.5,MAINTAIN: Stable Performance
+138,Fortune Premium Kachi Ghani Mustard Oil Variant #23,Home & Kitchen,265.77,15.0,225.9,30,14,4.1,False,0.6,12.6,REVIEW: Underperforming - Bundle or Phase Out
+139,Cerelac Wheat Apple Baby Cereal Variant #28,Baby Care,326.28,5.0,309.97,138,121,4.1,False,0.3,34.6,MAINTAIN: Stable Performance
+140,Mutton Curry Cut Fresh Variant #28,Meat & Seafood,864.09,40.0,518.45,40,130,4.4,False,0.3,57.7,MAINTAIN: Stable Performance
+141,Coriander / Dhania Bundle Variant #12,Fruits & Vegetables,43.72,15.0,37.16,0,118,4.2,True,98.4,39.2,CRITICAL: Urgent Restock & Dark Store Supply Boost
+142,Epigamia Greek Yogurt Blueberries Variant #13,"Dairy, Bread & Eggs",67.57,20.0,54.06,0,144,4.8,True,98.4,55.1,CRITICAL: Urgent Restock & Dark Store Supply Boost
+143,Haldiram's Soan Papdi Box Variant #13,Munchies & Snacks,225.25,0.0,225.25,49,28,4.5,False,0.1,18.3,REVIEW: Underperforming - Bundle or Phase Out
+144,Real Fruit Power Orange Juice Variant #15,Cold Drinks & Juices,174.89,0.0,174.89,0,37,4.6,True,97.6,31.1,CRITICAL: Urgent Restock & Dark Store Supply Boost
+145,Maggi 2-Minute Masala Noodles 4-Pack Variant #19,Instant & Frozen Food,64.17,40.0,38.5,56,42,4.6,False,0.8,30.8,MAINTAIN: Stable Performance
+146,Nivea Soft Moisturizing Cream Variant #19,Personal Care,292.12,15.0,248.3,38,49,3.8,False,0.2,15.0,REVIEW: Underperforming - Bundle or Phase Out
+147,Harpic Power Plus Toilet Cleaner Variant #25,Cleaning Essentials,302.4,10.0,272.16,0,9,3.9,True,85.8,15.6,CRITICAL: Urgent Restock & Dark Store Supply Boost
+148,Tata Salt Vacuum Evaporated Variant #25,Home & Kitchen,23.43,25.0,17.57,17,97,4.3,False,0.9,29.9,REVIEW: Underperforming - Bundle or Phase Out
+149,Cerelac Wheat Apple Baby Cereal Variant #30,Baby Care,249.76,40.0,149.86,12,122,4.5,False,2.6,45.2,MAINTAIN: Stable Performance
+150,Mutton Curry Cut Fresh Variant #30,Meat & Seafood,484.87,30.0,339.41,110,130,4.6,False,0.2,52.3,OPTIMIZE: Throttle Discount to Protect Margin
+151,Fresh Lemon 250g Variant #13,Fruits & Vegetables,49.97,5.0,47.47,38,75,4.4,False,0.2,23.9,REVIEW: Underperforming - Bundle or Phase Out
+152,Nestle A+ Slim Milk Variant #14,"Dairy, Bread & Eggs",108.88,20.0,87.1,136,134,4.4,False,0.0,38.2,MAINTAIN: Stable Performance
+153,Makaroo Roasted Makhana Salted Variant #14,Munchies & Snacks,130.41,5.0,123.89,56,63,4.2,False,0.1,20.0,REVIEW: Underperforming - Bundle or Phase Out
+154,Real Fruit Power Orange Juice Variant #16,Cold Drinks & Juices,193.09,25.0,144.82,25,85,4.5,False,0.2,34.3,MAINTAIN: Stable Performance
+155,McCain French Fries Crispy Variant #20,Instant & Frozen Food,159.3,10.0,143.37,122,26,3.8,False,0.0,8.1,REVIEW: Underperforming - Bundle or Phase Out
+156,Colgate Strong Teeth Toothpaste Variant #20,Personal Care,108.45,20.0,86.76,16,176,3.8,False,1.4,35.3,MAINTAIN: Stable Performance
+157,Surf Excel Easy Wash Detergent Powder Variant #27,Cleaning Essentials,178.08,25.0,133.56,14,95,3.8,False,1.3,24.3,REVIEW: Underperforming - Bundle or Phase Out
+158,Fortune Sunlite Sunflower Oil 1L Variant #27,Home & Kitchen,202.16,10.0,181.94,58,147,4.1,False,0.1,36.7,MAINTAIN: Stable Performance
+159,Cerelac Wheat Apple Baby Cereal Variant #32,Baby Care,380.14,12.5,332.62,7,12,3.9,False,1.0,8.6,REVIEW: Underperforming - Bundle or Phase Out
+160,Mutton Curry Cut Fresh Variant #32,Meat & Seafood,762.21,15.0,647.88,90,41,4.4,False,0.3,27.7,REVIEW: Underperforming - Bundle or Phase Out
+161,Royal Gala Apple Variant #14,Fruits & Vegetables,237.72,10.0,213.95,8,101,4.2,False,2.0,30.6,MAINTAIN: Stable Performance
+162,Amul Processed Cheese Slices Variant #15,"Dairy, Bread & Eggs",166.18,20.0,132.94,84,18,3.9,False,0.8,10.9,REVIEW: Underperforming - Bundle or Phase Out
+163,Act II Butter Microwave Popcorn Variant #15,Munchies & Snacks,73.05,0.0,73.05,70,129,4.4,False,0.0,31.9,MAINTAIN: Stable Performance
+164,Real Fruit Power Orange Juice Variant #17,Cold Drinks & Juices,152.59,12.5,133.52,30,33,4.0,False,0.0,13.3,REVIEW: Underperforming - Bundle or Phase Out
+165,MTR Ready to Eat Paneer Butter Masala Variant #21,Instant & Frozen Food,203.99,30.0,142.79,79,106,4.9,False,2.1,46.2,OPTIMIZE: Throttle Discount to Protect Margin
+166,Mamaearth Onion Hair Oil Variant #21,Personal Care,376.42,12.5,329.37,55,79,4.1,False,0.4,27.4,REVIEW: Underperforming - Bundle or Phase Out
+167,Comfort After Wash Fabric Conditioner Variant #28,Cleaning Essentials,209.41,25.0,157.06,98,133,4.4,False,0.0,41.8,MAINTAIN: Stable Performance
+168,Fortune Premium Kachi Ghani Mustard Oil Variant #28,Home & Kitchen,234.51,20.0,187.61,0,9,4.3,True,91.9,25.2,CRITICAL: Urgent Restock & Dark Store Supply Boost
+169,Cerelac Wheat Apple Baby Cereal Variant #34,Baby Care,243.53,20.0,194.82,104,79,3.8,False,0.3,21.4,REVIEW: Underperforming - Bundle or Phase Out
+170,Mutton Curry Cut Fresh Variant #34,Meat & Seafood,480.61,20.0,384.49,118,27,4.2,False,0.3,19.3,REVIEW: Underperforming - Bundle or Phase Out
+171,Hybrid Potato Variant #15,Fruits & Vegetables,43.71,25.0,32.78,135,84,4.6,False,1.0,33.4,MAINTAIN: Stable Performance
+172,Amul Malai Paneer Block Variant #16,"Dairy, Bread & Eggs",105.06,10.0,94.55,0,140,4.3,True,98.2,45.2,CRITICAL: Urgent Restock & Dark Store Supply Boost
+173,NutriChoice Digestive Biscuits Variant #16,Munchies & Snacks,121.9,20.0,97.52,38,42,4.0,False,0.4,16.4,REVIEW: Underperforming - Bundle or Phase Out
+174,Real Fruit Power Orange Juice Variant #18,Cold Drinks & Juices,129.0,10.0,116.1,20,123,4.6,False,0.2,38.2,MAINTAIN: Stable Performance
+175,Bambino Roasted Vermicelli Variant #22,Instant & Frozen Food,79.91,30.0,55.94,83,43,4.2,False,0.5,21.9,OPTIMIZE: Throttle Discount to Protect Margin
+176,Lotus Herbals Sunscreen SPF 50 Variant #22,Personal Care,445.66,15.0,378.81,15,84,4.3,False,0.3,33.6,MAINTAIN: Stable Performance
+177,Harpic Power Plus Toilet Cleaner Variant #30,Cleaning Essentials,177.66,20.0,142.13,20,162,4.4,False,0.0,45.3,MAINTAIN: Stable Performance
+178,Tata Salt Vacuum Evaporated Variant #30,Home & Kitchen,29.94,40.0,17.96,11,87,4.4,False,0.9,33.9,MAINTAIN: Stable Performance
+179,Cerelac Wheat Apple Baby Cereal Variant #36,Baby Care,328.02,0.0,328.02,88,15,4.0,False,0.1,7.7,REVIEW: Underperforming - Bundle or Phase Out
+180,Mutton Curry Cut Fresh Variant #36,Meat & Seafood,652.79,30.0,456.95,41,77,4.2,False,0.4,35.6,MAINTAIN: Stable Performance
+181,Fresh Organic Onion Variant #16,Fruits & Vegetables,100.66,0.0,100.66,86,29,4.4,False,0.3,15.9,REVIEW: Underperforming - Bundle or Phase Out
+182,Farm Fresh Eggs 6 Pack Variant #17,"Dairy, Bread & Eggs",69.59,15.0,59.15,39,154,4.5,False,0.9,40.9,MAINTAIN: Stable Performance
+183,Bisk Farm Salted Biscuits Variant #17,Munchies & Snacks,64.88,15.0,55.15,101,84,4.4,False,0.4,28.0,REVIEW: Underperforming - Bundle or Phase Out
+184,Real Fruit Power Orange Juice Variant #19,Cold Drinks & Juices,175.06,20.0,140.05,135,135,4.1,False,0.0,35.3,MAINTAIN: Stable Performance
+185,Maggi 2-Minute Masala Noodles 4-Pack Variant #24,Instant & Frozen Food,71.66,10.0,64.49,88,62,4.9,False,0.8,31.8,MAINTAIN: Stable Performance
+186,Nivea Soft Moisturizing Cream Variant #24,Personal Care,218.03,15.0,185.33,26,174,4.1,False,0.2,43.3,MAINTAIN: Stable Performance
+187,Surf Excel Easy Wash Detergent Powder Variant #32,Cleaning Essentials,227.19,10.0,204.47,40,164,4.7,False,0.1,50.9,MAINTAIN: Stable Performance
+188,Fortune Sunlite Sunflower Oil 1L Variant #32,Home & Kitchen,160.28,30.0,112.2,0,118,4.4,True,99.0,48.8,CRITICAL: Urgent Restock & Dark Store Supply Boost
+189,Cerelac Wheat Apple Baby Cereal Variant #38,Baby Care,378.1,30.0,264.67,62,54,4.1,False,1.5,25.2,REVIEW: Underperforming - Bundle or Phase Out
+190,Mutton Curry Cut Fresh Variant #38,Meat & Seafood,863.16,30.0,604.21,73,46,4.7,False,3.3,37.8,OPTIMIZE: Throttle Discount to Protect Margin
+191,Fresh Garlic Pack Variant #16,Fruits & Vegetables,108.87,10.0,97.98,14,100,4.4,False,1.1,30.5,MAINTAIN: Stable Performance
+192,Brown Wheat Bread Variant #18,"Dairy, Bread & Eggs",47.95,40.0,28.77,73,74,4.2,False,0.0,28.7,OPTIMIZE: Throttle Discount to Protect Margin
+193,Too Yumm Karare Variant #18,Munchies & Snacks,34.78,25.0,26.09,0,94,4.8,True,99.1,47.8,CRITICAL: Urgent Restock & Dark Store Supply Boost
+194,Real Fruit Power Orange Juice Variant #20,Cold Drinks & Juices,152.66,25.0,114.5,61,100,4.0,False,0.0,27.9,REVIEW: Underperforming - Bundle or Phase Out
+195,McCain French Fries Crispy Variant #25,Instant & Frozen Food,153.46,5.0,145.79,86,14,4.0,False,0.0,8.1,REVIEW: Underperforming - Bundle or Phase Out
+196,Colgate Strong Teeth Toothpaste Variant #25,Personal Care,172.6,10.0,155.34,121,25,3.7,False,0.9,6.5,REVIEW: Underperforming - Bundle or Phase Out
+197,Comfort After Wash Fabric Conditioner Variant #33,Cleaning Essentials,247.25,10.0,222.53,136,78,4.0,False,0.1,22.6,REVIEW: Underperforming - Bundle or Phase Out
+198,Fortune Premium Kachi Ghani Mustard Oil Variant #33,Home & Kitchen,163.78,12.5,143.31,118,132,4.4,False,0.1,38.0,MAINTAIN: Stable Performance
+199,Cerelac Wheat Apple Baby Cereal Variant #40,Baby Care,231.28,40.0,138.77,37,5,4.4,False,7.6,22.6,REVIEW: Underperforming - Bundle or Phase Out
+200,Mutton Curry Cut Fresh Variant #40,Meat & Seafood,571.35,25.0,428.51,22,22,4.8,False,1.4,29.7,REVIEW: Underperforming - Bundle or Phase Out
+201,Coriander / Dhania Bundle Variant #17,Fruits & Vegetables,35.43,40.0,21.26,100,167,4.2,False,1.7,42.6,OPTIMIZE: Throttle Discount to Protect Margin
+202,White Sandwich Bread Variant #19,"Dairy, Bread & Eggs",47.76,0.0,47.76,18,173,4.5,False,1.0,39.6,MAINTAIN: Stable Performance
+203,Pringles Sour Cream & Onion Variant #19,Munchies & Snacks,194.31,20.0,155.45,0,169,3.9,True,96.7,48.5,CRITICAL: Urgent Restock & Dark Store Supply Boost
+204,Real Fruit Power Orange Juice Variant #21,Cold Drinks & Juices,188.36,30.0,131.85,123,39,3.8,False,0.5,15.4,OPTIMIZE: Throttle Discount to Protect Margin
+205,MTR Ready to Eat Paneer Butter Masala Variant #26,Instant & Frozen Food,214.93,30.0,150.45,0,56,4.8,True,98.2,45.2,CRITICAL: Urgent Restock & Dark Store Supply Boost
+206,Mamaearth Onion Hair Oil Variant #26,Personal Care,458.39,15.0,389.63,140,14,4.6,False,0.3,21.5,REVIEW: Underperforming - Bundle or Phase Out
+207,Harpic Power Plus Toilet Cleaner Variant #35,Cleaning Essentials,200.76,20.0,160.61,13,74,3.8,False,0.0,19.7,REVIEW: Underperforming - Bundle or Phase Out
+208,Tata Salt Vacuum Evaporated Variant #35,Home & Kitchen,29.61,25.0,22.21,99,132,4.5,False,0.1,38.5,MAINTAIN: Stable Performance
+209,Cerelac Wheat Apple Baby Cereal Variant #42,Baby Care,301.29,40.0,180.77,22,115,4.4,False,0.1,43.0,MAINTAIN: Stable Performance
+210,Mutton Curry Cut Fresh Variant #42,Meat & Seafood,811.63,40.0,486.98,27,174,4.1,False,0.4,63.7,MAINTAIN: Stable Performance
+211,Fresh Lemon 250g Variant #18,Fruits & Vegetables,50.05,25.0,37.54,114,15,4.6,False,0.3,22.8,REVIEW: Underperforming - Bundle or Phase Out
+212,Mother Dairy Dahi Variant #20,"Dairy, Bread & Eggs",64.72,25.0,48.54,15,98,4.3,False,0.2,30.8,MAINTAIN: Stable Performance
+213,Haldiram's Bhujia Sev Variant #20,Munchies & Snacks,172.24,10.0,155.02,37,13,3.9,False,0.9,7.6,REVIEW: Underperforming - Bundle or Phase Out
+214,Real Fruit Power Orange Juice Variant #22,Cold Drinks & Juices,135.13,20.0,108.1,9,178,4.2,False,3.3,43.6,MAINTAIN: Stable Performance
+215,Bambino Roasted Vermicelli Variant #27,Instant & Frozen Food,63.58,30.0,44.51,36,106,4.1,False,0.0,29.8,REVIEW: Underperforming - Bundle or Phase Out
+216,Lotus Herbals Sunscreen SPF 50 Variant #27,Personal Care,393.06,5.0,373.41,0,137,4.2,True,95.4,51.8,CRITICAL: Urgent Restock & Dark Store Supply Boost
+217,Surf Excel Easy Wash Detergent Powder Variant #37,Cleaning Essentials,202.84,15.0,172.41,115,130,3.9,False,0.0,31.0,MAINTAIN: Stable Performance
+218,Fortune Sunlite Sunflower Oil 1L Variant #37,Home & Kitchen,156.63,5.0,148.8,114,175,4.1,False,0.1,39.2,MAINTAIN: Stable Performance
+219,Cerelac Wheat Apple Baby Cereal Variant #44,Baby Care,240.96,40.0,144.58,77,97,4.3,False,0.1,36.9,OPTIMIZE: Throttle Discount to Protect Margin
+220,Mutton Curry Cut Fresh Variant #44,Meat & Seafood,522.12,12.5,456.86,61,97,4.4,False,0.4,39.9,MAINTAIN: Stable Performance
+221,Royal Gala Apple Variant #19,Fruits & Vegetables,232.81,40.0,139.69,0,84,4.2,True,98.3,42.6,CRITICAL: Urgent Restock & Dark Store Supply Boost
+222,Amul Butter Pasteurized Variant #21,"Dairy, Bread & Eggs",78.11,30.0,54.68,105,37,4.9,False,5.6,33.2,OPTIMIZE: Throttle Discount to Protect Margin
+223,Doritos Cheese Nachos Variant #21,Munchies & Snacks,62.48,30.0,43.74,133,146,4.5,False,0.0,42.7,OPTIMIZE: Throttle Discount to Protect Margin
+224,Real Fruit Power Orange Juice Variant #23,Cold Drinks & Juices,129.83,10.0,116.85,15,82,3.9,False,0.0,19.4,REVIEW: Underperforming - Bundle or Phase Out
+225,Maggi 2-Minute Masala Noodles 4-Pack Variant #29,Instant & Frozen Food,69.76,12.5,61.04,133,69,3.9,False,0.1,16.7,REVIEW: Underperforming - Bundle or Phase Out
+226,Nivea Soft Moisturizing Cream Variant #29,Personal Care,352.67,15.0,299.77,0,133,4.5,True,93.0,55.4,CRITICAL: Urgent Restock & Dark Store Supply Boost
+227,Comfort After Wash Fabric Conditioner Variant #38,Cleaning Essentials,315.71,10.0,284.14,87,12,3.8,False,0.1,6.1,REVIEW: Underperforming - Bundle or Phase Out
+228,Fortune Premium Kachi Ghani Mustard Oil Variant #38,Home & Kitchen,270.84,15.0,230.21,107,132,4.8,False,0.3,48.4,MAINTAIN: Stable Performance
+229,Cerelac Wheat Apple Baby Cereal Variant #46,Baby Care,336.84,15.0,286.31,104,23,4.5,False,1.1,21.5,REVIEW: Underperforming - Bundle or Phase Out
+230,Mutton Curry Cut Fresh Variant #46,Meat & Seafood,537.29,25.0,402.97,53,85,4.7,False,0.3,43.6,MAINTAIN: Stable Performance
+231,Hybrid Potato Variant #20,Fruits & Vegetables,51.18,20.0,40.94,34,86,4.0,False,0.0,22.5,REVIEW: Underperforming - Bundle or Phase Out
+232,Amul Taaza Fresh Toned Milk Variant #22,"Dairy, Bread & Eggs",26.57,30.0,18.6,25,103,4.7,False,1.0,38.8,MAINTAIN: Stable Performance
+233,Kurkure Masala Munch Variant #22,Munchies & Snacks,21.85,10.0,19.67,81,132,4.9,False,0.8,41.4,MAINTAIN: Stable Performance
+234,Real Fruit Power Orange Juice Variant #24,Cold Drinks & Juices,157.75,15.0,134.09,24,66,4.0,False,0.8,19.9,REVIEW: Underperforming - Bundle or Phase Out
+235,McCain French Fries Crispy Variant #30,Instant & Frozen Food,157.05,0.0,157.05,121,32,4.2,False,0.1,13.5,REVIEW: Underperforming - Bundle or Phase Out
+236,Colgate Strong Teeth Toothpaste Variant #30,Personal Care,177.21,20.0,141.77,94,18,4.4,False,0.9,19.3,REVIEW: Underperforming - Bundle or Phase Out
+237,Harpic Power Plus Toilet Cleaner Variant #40,Cleaning Essentials,201.3,40.0,120.78,99,145,4.0,False,0.8,39.8,OPTIMIZE: Throttle Discount to Protect Margin
+238,Tata Salt Vacuum Evaporated Variant #40,Home & Kitchen,41.79,5.0,39.7,0,100,4.7,True,89.3,41.5,CRITICAL: Urgent Restock & Dark Store Supply Boost
+239,Cerelac Wheat Apple Baby Cereal Variant #48,Baby Care,295.65,20.0,236.52,51,133,3.7,False,0.9,31.8,MAINTAIN: Stable Performance
+240,Mutton Curry Cut Fresh Variant #48,Meat & Seafood,488.07,20.0,390.46,133,160,4.8,False,0.2,62.3,MAINTAIN: Stable Performance
+241,Fresh Organic Onion Variant #21,Fruits & Vegetables,67.34,20.0,53.87,77,134,4.7,False,0.2,42.0,MAINTAIN: Stable Performance
+242,Nutralite Garlic Butter Spread Variant #22,"Dairy, Bread & Eggs",76.22,15.0,64.79,5,177,3.8,False,12.5,34.3,MAINTAIN: Stable Performance
+243,Lays Potato Chips India's Magic Masala Variant #23,Munchies & Snacks,21.83,15.0,18.56,7,72,4.9,False,5.8,34.2,MAINTAIN: Stable Performance
+244,Real Fruit Power Orange Juice Variant #25,Cold Drinks & Juices,188.72,12.5,165.13,123,42,4.7,False,0.2,26.9,REVIEW: Underperforming - Bundle or Phase Out
+245,MTR Ready to Eat Paneer Butter Masala Variant #31,Instant & Frozen Food,155.13,5.0,147.37,113,43,4.2,False,0.1,16.7,REVIEW: Underperforming - Bundle or Phase Out
+246,Mamaearth Onion Hair Oil Variant #31,Personal Care,423.28,40.0,253.97,121,137,3.9,False,1.1,41.7,OPTIMIZE: Throttle Discount to Protect Margin
+247,Surf Excel Easy Wash Detergent Powder Variant #42,Cleaning Essentials,174.68,30.0,122.28,81,141,4.1,False,0.0,38.2,OPTIMIZE: Throttle Discount to Protect Margin
+248,Fortune Sunlite Sunflower Oil 1L Variant #42,Home & Kitchen,183.4,15.0,155.89,50,147,4.1,False,0.1,36.9,MAINTAIN: Stable Performance
+249,Cerelac Wheat Apple Baby Cereal Variant #50,Baby Care,415.83,15.0,353.46,54,86,4.3,False,0.3,33.5,MAINTAIN: Stable Performance
+250,Mutton Curry Cut Fresh Variant #50,Meat & Seafood,703.48,15.0,597.96,140,93,4.8,False,0.2,49.7,MAINTAIN: Stable Performance
+251,Fresh Garlic Pack Variant #21,Fruits & Vegetables,109.06,15.0,92.7,0,118,4.5,True,98.0,46.0,CRITICAL: Urgent Restock & Dark Store Supply Boost
+252,Epigamia Greek Yogurt Blueberries Variant #23,"Dairy, Bread & Eggs",92.62,12.5,81.04,138,40,3.8,False,0.1,10.7,REVIEW: Underperforming - Bundle or Phase Out
+253,Haldiram's Soan Papdi Box Variant #23,Munchies & Snacks,237.35,12.5,207.68,136,18,3.8,False,0.1,7.6,REVIEW: Underperforming - Bundle or Phase Out
+254,Real Fruit Power Orange Juice Variant #26,Cold Drinks & Juices,144.37,30.0,101.06,0,145,4.9,True,97.3,61.2,CRITICAL: Urgent Restock & Dark Store Supply Boost
+255,Bambino Roasted Vermicelli Variant #32,Instant & Frozen Food,54.63,30.0,38.24,52,78,4.5,False,0.7,32.1,MAINTAIN: Stable Performance
+256,Lotus Herbals Sunscreen SPF 50 Variant #32,Personal Care,567.04,5.0,538.69,60,49,4.2,False,2.1,23.2,REVIEW: Underperforming - Bundle or Phase Out
+257,Comfort After Wash Fabric Conditioner Variant #43,Cleaning Essentials,360.44,0.0,360.44,102,79,4.8,False,0.2,36.6,MAINTAIN: Stable Performance
+258,Fortune Premium Kachi Ghani Mustard Oil Variant #43,Home & Kitchen,149.2,5.0,141.74,86,169,4.4,False,0.3,42.8,MAINTAIN: Stable Performance
+259,Cerelac Wheat Apple Baby Cereal Variant #52,Baby Care,326.54,10.0,293.89,120,33,4.1,False,0.3,15.8,REVIEW: Underperforming - Bundle or Phase Out
+260,Mutton Curry Cut Fresh Variant #52,Meat & Seafood,773.95,15.0,657.86,4,150,4.5,False,8.5,65.3,HIGH PRIORITY: Emergency Reorder Trigger
+261,Coriander / Dhania Bundle Variant #22,Fruits & Vegetables,28.06,25.0,21.04,132,107,4.5,False,0.0,34.7,MAINTAIN: Stable Performance
+262,Nestle A+ Slim Milk Variant #24,"Dairy, Bread & Eggs",83.64,10.0,75.28,64,103,4.0,False,0.0,23.6,REVIEW: Underperforming - Bundle or Phase Out
+263,Makaroo Roasted Makhana Salted Variant #24,Munchies & Snacks,199.14,20.0,159.31,3,65,3.8,False,5.1,18.5,REVIEW: Underperforming - Bundle or Phase Out
+264,Real Fruit Power Orange Juice Variant #27,Cold Drinks & Juices,123.59,15.0,105.05,129,35,4.5,False,0.2,22.4,REVIEW: Underperforming - Bundle or Phase Out
+265,Maggi 2-Minute Masala Noodles 4-Pack Variant #34,Instant & Frozen Food,99.17,20.0,79.34,57,44,4.2,False,0.1,19.8,REVIEW: Underperforming - Bundle or Phase Out
+266,Nivea Soft Moisturizing Cream Variant #34,Personal Care,358.12,20.0,286.5,121,68,4.5,False,0.6,32.6,MAINTAIN: Stable Performance
+267,Harpic Power Plus Toilet Cleaner Variant #45,Cleaning Essentials,261.67,5.0,248.59,136,24,4.8,False,0.4,23.9,REVIEW: Underperforming - Bundle or Phase Out
+268,Tata Salt Vacuum Evaporated Variant #45,Home & Kitchen,24.6,40.0,14.76,52,47,4.1,False,0.1,22.8,REVIEW: Underperforming - Bundle or Phase Out
+269,Cerelac Wheat Apple Baby Cereal Variant #54,Baby Care,331.81,5.0,315.22,126,19,4.2,False,0.1,13.2,REVIEW: Underperforming - Bundle or Phase Out
+270,Mutton Curry Cut Fresh Variant #54,Meat & Seafood,683.97,30.0,478.78,119,10,4.2,False,0.4,17.9,OPTIMIZE: Throttle Discount to Protect Margin
+271,Fresh Lemon 250g Variant #23,Fruits & Vegetables,61.72,12.5,54.0,12,21,4.3,False,2.9,16.0,REVIEW: Underperforming - Bundle or Phase Out
+272,Amul Processed Cheese Slices Variant #25,"Dairy, Bread & Eggs",134.75,5.0,128.01,121,109,3.9,False,0.2,23.2,REVIEW: Underperforming - Bundle or Phase Out
+273,Act II Butter Microwave Popcorn Variant #25,Munchies & Snacks,49.21,25.0,36.91,98,101,3.8,False,0.0,22.6,REVIEW: Underperforming - Bundle or Phase Out
+274,Real Fruit Power Orange Juice Variant #28,Cold Drinks & Juices,206.49,40.0,123.89,0,50,4.9,True,95.6,47.6,CRITICAL: Urgent Restock & Dark Store Supply Boost
+275,McCain French Fries Crispy Variant #35,Instant & Frozen Food,161.27,10.0,145.14,58,81,4.3,False,0.0,26.5,REVIEW: Underperforming - Bundle or Phase Out
+276,Colgate Strong Teeth Toothpaste Variant #35,Personal Care,162.92,25.0,122.19,59,93,3.9,False,0.1,25.2,REVIEW: Underperforming - Bundle or Phase Out
+277,Surf Excel Easy Wash Detergent Powder Variant #47,Cleaning Essentials,158.43,5.0,150.51,0,162,4.6,True,94.0,54.6,CRITICAL: Urgent Restock & Dark Store Supply Boost
+278,Fortune Sunlite Sunflower Oil 1L Variant #47,Home & Kitchen,248.26,0.0,248.26,18,119,4.4,False,0.1,35.9,MAINTAIN: Stable Performance
+279,Cerelac Wheat Apple Baby Cereal Variant #56,Baby Care,368.31,0.0,368.31,12,64,4.3,False,0.4,24.8,REVIEW: Underperforming - Bundle or Phase Out
+280,Mutton Curry Cut Fresh Variant #56,Meat & Seafood,783.56,0.0,783.56,75,152,4.4,False,0.1,64.8,MAINTAIN: Stable Performance
+281,Royal Gala Apple Variant #24,Fruits & Vegetables,279.57,20.0,223.66,37,110,4.1,False,1.0,33.4,MAINTAIN: Stable Performance
+282,Amul Malai Paneer Block Variant #26,"Dairy, Bread & Eggs",92.69,10.0,83.42,110,17,4.9,False,2.2,24.8,REVIEW: Underperforming - Bundle or Phase Out
+283,NutriChoice Digestive Biscuits Variant #26,Munchies & Snacks,124.02,25.0,93.02,82,109,3.9,False,2.6,27.4,REVIEW: Underperforming - Bundle or Phase Out
+284,Real Fruit Power Orange Juice Variant #29,Cold Drinks & Juices,148.89,40.0,89.33,58,123,4.8,False,0.0,48.1,MAINTAIN: Stable Performance
+285,MTR Ready to Eat Paneer Butter Masala Variant #36,Instant & Frozen Food,190.99,25.0,143.24,35,70,3.9,False,0.1,21.6,REVIEW: Underperforming - Bundle or Phase Out
+286,Mamaearth Onion Hair Oil Variant #36,Personal Care,562.46,30.0,393.72,24,18,4.0,False,0.3,16.3,REVIEW: Underperforming - Bundle or Phase Out
+287,Comfort After Wash Fabric Conditioner Variant #48,Cleaning Essentials,330.61,0.0,330.61,49,127,4.0,False,0.1,33.8,MAINTAIN: Stable Performance
+288,Fortune Premium Kachi Ghani Mustard Oil Variant #48,Home & Kitchen,265.46,15.0,225.64,4,35,4.6,False,1.1,25.3,REVIEW: Underperforming - Bundle or Phase Out
+289,Cerelac Wheat Apple Baby Cereal Variant #58,Baby Care,378.49,12.5,331.18,53,146,4.1,False,0.2,43.0,MAINTAIN: Stable Performance
+290,Mutton Curry Cut Fresh Variant #58,Meat & Seafood,588.9,30.0,412.23,92,97,4.3,False,0.2,41.4,OPTIMIZE: Throttle Discount to Protect Margin
+291,Hybrid Potato Variant #25,Fruits & Vegetables,57.4,5.0,54.53,121,99,4.1,False,0.1,22.8,REVIEW: Underperforming - Bundle or Phase Out
+292,Farm Fresh Eggs 6 Pack Variant #27,"Dairy, Bread & Eggs",54.08,12.5,47.32,5,80,3.9,False,1.8,18.3,REVIEW: Underperforming - Bundle or Phase Out
+293,Bisk Farm Salted Biscuits Variant #27,Munchies & Snacks,46.39,25.0,34.79,63,70,4.6,False,2.1,31.4,MAINTAIN: Stable Performance
+294,Real Fruit Power Orange Juice Variant #30,Cold Drinks & Juices,159.88,30.0,111.92,91,144,4.3,False,0.0,41.7,OPTIMIZE: Throttle Discount to Protect Margin
+295,Bambino Roasted Vermicelli Variant #37,Instant & Frozen Food,86.51,40.0,51.91,16,24,4.8,False,2.5,31.6,MAINTAIN: Stable Performance
+296,Lotus Herbals Sunscreen SPF 50 Variant #37,Personal Care,500.76,0.0,500.76,60,7,4.0,False,1.0,6.3,REVIEW: Underperforming - Bundle or Phase Out
+297,Harpic Power Plus Toilet Cleaner Variant #50,Cleaning Essentials,240.63,0.0,240.63,124,9,3.7,False,5.0,1.6,REVIEW: Underperforming - Bundle or Phase Out
+298,Tata Salt Vacuum Evaporated Variant #50,Home & Kitchen,33.21,0.0,33.21,0,9,4.3,True,93.3,20.0,CRITICAL: Urgent Restock & Dark Store Supply Boost
+299,Cerelac Wheat Apple Baby Cereal Variant #60,Baby Care,367.22,25.0,275.42,46,139,3.9,False,0.2,39.1,MAINTAIN: Stable Performance
+300,Mutton Curry Cut Fresh Variant #60,Meat & Seafood,551.27,40.0,330.76,91,25,4.1,False,0.1,21.7,OPTIMIZE: Throttle Discount to Protect Margin
+301,Fresh Organic Onion Variant #26,Fruits & Vegetables,81.32,12.5,71.16,58,172,4.9,False,0.2,50.3,MAINTAIN: Stable Performance
+302,Brown Wheat Bread Variant #28,"Dairy, Bread & Eggs",69.02,0.0,69.02,0,146,4.3,True,99.0,42.7,CRITICAL: Urgent Restock & Dark Store Supply Boost
+303,Too Yumm Karare Variant #28,Munchies & Snacks,37.37,10.0,33.63,0,149,4.9,True,98.2,54.2,CRITICAL: Urgent Restock & Dark Store Supply Boost
+304,Real Fruit Power Orange Juice Variant #31,Cold Drinks & Juices,207.44,40.0,124.46,59,74,3.8,False,0.8,24.1,REVIEW: Underperforming - Bundle or Phase Out
+305,Maggi 2-Minute Masala Noodles 4-Pack Variant #39,Instant & Frozen Food,57.94,15.0,49.25,9,9,4.9,False,0.2,24.4,REVIEW: Underperforming - Bundle or Phase Out
+306,Nivea Soft Moisturizing Cream Variant #39,Personal Care,290.62,25.0,217.97,77,150,4.7,False,0.4,52.5,MAINTAIN: Stable Performance
+307,Surf Excel Easy Wash Detergent Powder Variant #52,Cleaning Essentials,182.31,40.0,109.39,36,133,4.6,False,0.0,47.2,MAINTAIN: Stable Performance
+308,Fortune Sunlite Sunflower Oil 1L Variant #52,Home & Kitchen,182.37,5.0,173.25,20,88,3.7,False,0.5,17.3,REVIEW: Underperforming - Bundle or Phase Out
+309,Cerelac Wheat Apple Baby Cereal Variant #62,Baby Care,282.53,30.0,197.77,92,115,3.9,False,0.1,32.7,OPTIMIZE: Throttle Discount to Protect Margin
+310,Mutton Curry Cut Fresh Variant #62,Meat & Seafood,713.97,25.0,535.48,0,68,4.6,True,94.9,49.6,CRITICAL: Urgent Restock & Dark Store Supply Boost
+311,Fresh Garlic Pack Variant #26,Fruits & Vegetables,68.59,10.0,61.73,40,97,3.8,False,0.2,18.9,REVIEW: Underperforming - Bundle or Phase Out
+312,White Sandwich Bread Variant #29,"Dairy, Bread & Eggs",36.16,15.0,30.74,70,27,3.9,False,1.9,10.6,REVIEW: Underperforming - Bundle or Phase Out
+313,Pringles Sour Cream & Onion Variant #29,Munchies & Snacks,161.56,40.0,96.94,27,95,4.4,False,0.0,37.0,MAINTAIN: Stable Performance
+314,Real Fruit Power Orange Juice Variant #32,Cold Drinks & Juices,170.5,20.0,136.4,4,104,4.6,False,8.5,38.8,MAINTAIN: Stable Performance
+315,McCain French Fries Crispy Variant #40,Instant & Frozen Food,196.11,40.0,117.67,63,180,4.2,False,4.2,49.4,MAINTAIN: Stable Performance
+316,Colgate Strong Teeth Toothpaste Variant #40,Personal Care,112.15,15.0,95.33,38,116,4.0,False,1.6,27.7,REVIEW: Underperforming - Bundle or Phase Out
+317,Comfort After Wash Fabric Conditioner Variant #53,Cleaning Essentials,262.55,5.0,249.42,64,157,4.4,False,0.9,45.3,MAINTAIN: Stable Performance
+318,Fortune Premium Kachi Ghani Mustard Oil Variant #53,Home & Kitchen,207.29,10.0,186.56,102,89,4.2,False,0.3,27.3,REVIEW: Underperforming - Bundle or Phase Out
+319,Cerelac Wheat Apple Baby Cereal Variant #64,Baby Care,313.91,10.0,282.52,52,50,4.9,False,1.5,32.9,MAINTAIN: Stable Performance
+320,Mutton Curry Cut Fresh Variant #64,Meat & Seafood,872.08,15.0,741.27,126,88,4.2,False,0.8,41.6,MAINTAIN: Stable Performance
+321,Coriander / Dhania Bundle Variant #27,Fruits & Vegetables,41.15,25.0,30.86,52,179,4.6,False,0.0,47.6,MAINTAIN: Stable Performance
+322,Mother Dairy Dahi Variant #30,"Dairy, Bread & Eggs",36.85,30.0,25.79,54,22,4.7,False,0.2,26.7,REVIEW: Underperforming - Bundle or Phase Out
+323,Haldiram's Bhujia Sev Variant #30,Munchies & Snacks,176.4,25.0,132.3,36,66,4.0,False,0.0,22.3,REVIEW: Underperforming - Bundle or Phase Out
+324,Real Fruit Power Orange Juice Variant #33,Cold Drinks & Juices,127.11,25.0,95.33,19,154,4.2,False,0.0,39.8,MAINTAIN: Stable Performance
+325,MTR Ready to Eat Paneer Butter Masala Variant #41,Instant & Frozen Food,184.74,25.0,138.56,93,32,4.6,False,0.7,26.3,REVIEW: Underperforming - Bundle or Phase Out
+326,Mamaearth Onion Hair Oil Variant #41,Personal Care,565.88,20.0,452.7,12,89,4.9,False,0.4,47.9,MAINTAIN: Stable Performance
+327,Harpic Power Plus Toilet Cleaner Variant #55,Cleaning Essentials,236.78,0.0,236.78,0,119,4.1,True,99.9,40.5,CRITICAL: Urgent Restock & Dark Store Supply Boost
+328,Tata Salt Vacuum Evaporated Variant #55,Home & Kitchen,31.48,40.0,18.89,7,80,4.2,False,3.4,29.8,REVIEW: Underperforming - Bundle or Phase Out
+329,Cerelac Wheat Apple Baby Cereal Variant #66,Baby Care,419.86,5.0,398.87,37,92,4.2,False,1.2,32.0,MAINTAIN: Stable Performance
+330,Mutton Curry Cut Fresh Variant #66,Meat & Seafood,557.44,30.0,390.21,25,86,3.8,False,0.1,29.8,REVIEW: Underperforming - Bundle or Phase Out
+331,Fresh Lemon 250g Variant #28,Fruits & Vegetables,37.41,5.0,35.54,0,178,4.7,True,95.9,53.9,CRITICAL: Urgent Restock & Dark Store Supply Boost
+332,Amul Butter Pasteurized Variant #31,"Dairy, Bread & Eggs",87.06,12.5,76.18,41,123,4.0,False,0.2,27.5,REVIEW: Underperforming - Bundle or Phase Out
+333,Doritos Cheese Nachos Variant #31,Munchies & Snacks,54.18,10.0,48.76,111,162,4.8,False,0.8,45.4,MAINTAIN: Stable Performance
+334,Real Fruit Power Orange Juice Variant #34,Cold Drinks & Juices,156.06,25.0,117.05,55,21,4.4,False,0.0,20.8,REVIEW: Underperforming - Bundle or Phase Out
+335,Bambino Roasted Vermicelli Variant #42,Instant & Frozen Food,81.58,40.0,48.95,84,34,4.0,False,0.0,19.6,OPTIMIZE: Throttle Discount to Protect Margin
+336,Lotus Herbals Sunscreen SPF 50 Variant #42,Personal Care,554.52,40.0,332.71,81,161,4.2,False,0.2,55.1,OPTIMIZE: Throttle Discount to Protect Margin
+337,Surf Excel Easy Wash Detergent Powder Variant #57,Cleaning Essentials,149.59,20.0,119.67,45,162,4.4,False,0.0,44.3,MAINTAIN: Stable Performance
+338,Fortune Sunlite Sunflower Oil 1L Variant #57,Home & Kitchen,222.33,20.0,177.86,0,51,4.1,True,94.7,30.1,CRITICAL: Urgent Restock & Dark Store Supply Boost
+339,Cerelac Wheat Apple Baby Cereal Variant #68,Baby Care,256.2,25.0,192.15,36,113,3.9,False,0.1,30.9,MAINTAIN: Stable Performance
+340,Mutton Curry Cut Fresh Variant #68,Meat & Seafood,734.46,10.0,661.01,126,52,4.1,False,0.3,25.2,REVIEW: Underperforming - Bundle or Phase Out
+341,Royal Gala Apple Variant #29,Fruits & Vegetables,245.45,0.0,245.45,3,54,4.7,False,5.9,27.8,REVIEW: Underperforming - Bundle or Phase Out
+342,Amul Taaza Fresh Toned Milk Variant #32,"Dairy, Bread & Eggs",44.24,40.0,26.54,105,111,4.6,False,0.2,40.9,OPTIMIZE: Throttle Discount to Protect Margin
+343,Kurkure Masala Munch Variant #32,Munchies & Snacks,22.21,10.0,19.99,0,79,3.7,True,95.0,23.0,CRITICAL: Urgent Restock & Dark Store Supply Boost
+344,Real Fruit Power Orange Juice Variant #35,Cold Drinks & Juices,134.03,15.0,113.93,118,145,4.3,False,0.0,38.2,MAINTAIN: Stable Performance
+345,Maggi 2-Minute Masala Noodles 4-Pack Variant #44,Instant & Frozen Food,81.66,15.0,69.41,94,117,4.4,False,0.1,33.6,MAINTAIN: Stable Performance
+346,Nivea Soft Moisturizing Cream Variant #44,Personal Care,358.28,5.0,340.37,64,120,4.0,False,0.8,33.8,MAINTAIN: Stable Performance
+347,Comfort After Wash Fabric Conditioner Variant #58,Cleaning Essentials,364.92,5.0,346.67,31,155,4.5,False,0.2,50.5,MAINTAIN: Stable Performance
+348,Fortune Premium Kachi Ghani Mustard Oil Variant #58,Home & Kitchen,259.51,25.0,194.63,36,20,4.4,False,0.5,21.1,REVIEW: Underperforming - Bundle or Phase Out
+349,Cerelac Wheat Apple Baby Cereal Variant #70,Baby Care,334.19,40.0,200.51,75,136,4.9,False,0.4,56.1,OPTIMIZE: Throttle Discount to Protect Margin
+350,Mutton Curry Cut Fresh Variant #70,Meat & Seafood,752.55,5.0,714.92,0,75,4.7,True,93.3,51.7,CRITICAL: Urgent Restock & Dark Store Supply Boost
+351,Hybrid Potato Variant #30,Fruits & Vegetables,44.44,10.0,40.0,83,130,3.9,False,0.0,25.1,REVIEW: Underperforming - Bundle or Phase Out
+352,Nutralite Garlic Butter Spread Variant #32,"Dairy, Bread & Eggs",80.77,25.0,60.58,20,108,4.3,False,1.6,32.9,MAINTAIN: Stable Performance
+353,Lays Potato Chips India's Magic Masala Variant #33,Munchies & Snacks,19.9,20.0,15.92,125,28,4.6,False,0.8,23.5,REVIEW: Underperforming - Bundle or Phase Out
+354,Real Fruit Power Orange Juice Variant #36,Cold Drinks & Juices,156.93,20.0,125.54,137,114,4.7,False,0.2,41.1,MAINTAIN: Stable Performance
+355,McCain French Fries Crispy Variant #45,Instant & Frozen Food,171.95,20.0,137.56,87,149,4.7,False,0.2,47.8,MAINTAIN: Stable Performance
+356,Colgate Strong Teeth Toothpaste Variant #45,Personal Care,168.98,0.0,168.98,0,9,3.8,True,89.3,11.6,CRITICAL: Urgent Restock & Dark Store Supply Boost
+357,Harpic Power Plus Toilet Cleaner Variant #60,Cleaning Essentials,301.08,30.0,210.76,110,171,4.1,False,0.8,47.7,OPTIMIZE: Throttle Discount to Protect Margin
+358,Tata Salt Vacuum Evaporated Variant #60,Home & Kitchen,39.54,15.0,33.61,0,26,4.1,True,89.9,22.6,CRITICAL: Urgent Restock & Dark Store Supply Boost
+359,Cerelac Wheat Apple Baby Cereal Variant #72,Baby Care,408.31,10.0,367.48,0,64,4.2,True,95.8,35.2,CRITICAL: Urgent Restock & Dark Store Supply Boost
+360,Mutton Curry Cut Fresh Variant #72,Meat & Seafood,509.67,5.0,484.19,0,38,4.4,True,92.7,31.8,CRITICAL: Urgent Restock & Dark Store Supply Boost
+361,Fresh Organic Onion Variant #31,Fruits & Vegetables,87.27,30.0,61.09,0,35,4.9,True,95.7,41.9,CRITICAL: Urgent Restock & Dark Store Supply Boost
+362,Epigamia Greek Yogurt Blueberries Variant #33,"Dairy, Bread & Eggs",76.69,10.0,69.02,59,31,3.8,False,0.9,8.5,REVIEW: Underperforming - Bundle or Phase Out
+363,Haldiram's Soan Papdi Box Variant #33,Munchies & Snacks,190.31,15.0,161.76,0,22,4.3,True,91.9,26.3,CRITICAL: Urgent Restock & Dark Store Supply Boost
+364,Real Fruit Power Orange Juice Variant #37,Cold Drinks & Juices,112.83,10.0,101.55,55,110,4.4,False,0.0,32.2,MAINTAIN: Stable Performance
+365,MTR Ready to Eat Paneer Butter Masala Variant #46,Instant & Frozen Food,177.55,12.5,155.36,0,36,4.4,True,93.2,30.0,CRITICAL: Urgent Restock & Dark Store Supply Boost
+366,Mamaearth Onion Hair Oil Variant #46,Personal Care,479.9,25.0,359.92,36,170,3.8,False,0.2,48.0,MAINTAIN: Stable Performance
+367,Surf Excel Easy Wash Detergent Powder Variant #62,Cleaning Essentials,201.85,15.0,171.57,7,57,4.3,False,0.1,23.8,REVIEW: Underperforming - Bundle or Phase Out
+368,Fortune Sunlite Sunflower Oil 1L Variant #62,Home & Kitchen,202.42,25.0,151.81,14,103,3.8,False,0.0,26.1,REVIEW: Underperforming - Bundle or Phase Out
+369,Cerelac Wheat Apple Baby Cereal Variant #74,Baby Care,327.67,5.0,311.29,4,38,4.2,False,1.1,17.6,REVIEW: Underperforming - Bundle or Phase Out
+370,Mutton Curry Cut Fresh Variant #74,Meat & Seafood,818.5,25.0,613.88,45,9,4.4,False,4.5,20.4,REVIEW: Underperforming - Bundle or Phase Out
+371,Fresh Garlic Pack Variant #31,Fruits & Vegetables,64.77,12.5,56.67,0,134,4.0,True,96.5,38.2,CRITICAL: Urgent Restock & Dark Store Supply Boost
+372,Nestle A+ Slim Milk Variant #34,"Dairy, Bread & Eggs",116.9,25.0,87.68,103,76,3.8,False,0.0,19.8,REVIEW: Underperforming - Bundle or Phase Out
+373,Makaroo Roasted Makhana Salted Variant #34,Munchies & Snacks,128.3,12.5,112.26,40,105,4.4,False,1.0,32.3,MAINTAIN: Stable Performance
+374,Real Fruit Power Orange Juice Variant #38,Cold Drinks & Juices,186.8,5.0,177.46,112,67,3.8,False,0.0,15.0,REVIEW: Underperforming - Bundle or Phase Out
+375,Bambino Roasted Vermicelli Variant #47,Instant & Frozen Food,66.25,30.0,46.38,15,35,3.7,False,0.8,12.3,REVIEW: Underperforming - Bundle or Phase Out
+376,Lotus Herbals Sunscreen SPF 50 Variant #47,Personal Care,353.94,0.0,353.94,89,47,4.1,False,0.7,17.2,REVIEW: Underperforming - Bundle or Phase Out
+377,Comfort After Wash Fabric Conditioner Variant #63,Cleaning Essentials,344.46,15.0,292.79,31,114,4.0,False,0.8,33.4,MAINTAIN: Stable Performance
+378,Fortune Premium Kachi Ghani Mustard Oil Variant #63,Home & Kitchen,156.27,5.0,148.46,131,132,4.7,False,0.2,41.3,MAINTAIN: Stable Performance
+379,Cerelac Wheat Apple Baby Cereal Variant #76,Baby Care,261.29,10.0,235.16,27,63,4.6,False,0.4,29.8,REVIEW: Underperforming - Bundle or Phase Out
+380,Mutton Curry Cut Fresh Variant #76,Meat & Seafood,473.06,0.0,473.06,121,43,3.9,False,0.2,14.3,REVIEW: Underperforming - Bundle or Phase Out
+381,Coriander / Dhania Bundle Variant #32,Fruits & Vegetables,44.17,0.0,44.17,108,68,4.2,False,1.1,18.2,REVIEW: Underperforming - Bundle or Phase Out
+382,Amul Processed Cheese Slices Variant #35,"Dairy, Bread & Eggs",208.67,15.0,177.37,96,50,4.0,False,0.1,17.6,REVIEW: Underperforming - Bundle or Phase Out
+383,Act II Butter Microwave Popcorn Variant #35,Munchies & Snacks,63.86,0.0,63.86,18,84,4.1,False,1.0,19.5,REVIEW: Underperforming - Bundle or Phase Out
+384,Real Fruit Power Orange Juice Variant #39,Cold Drinks & Juices,166.2,0.0,166.2,75,164,4.0,False,0.1,35.1,MAINTAIN: Stable Performance
+385,Maggi 2-Minute Masala Noodles 4-Pack Variant #49,Instant & Frozen Food,71.93,30.0,50.35,51,43,3.7,False,0.0,13.5,REVIEW: Underperforming - Bundle or Phase Out
+386,Nivea Soft Moisturizing Cream Variant #49,Personal Care,260.89,12.5,228.28,3,173,4.2,False,7.9,46.9,MAINTAIN: Stable Performance
+387,Harpic Power Plus Toilet Cleaner Variant #65,Cleaning Essentials,283.08,15.0,240.62,0,112,4.3,True,99.7,46.3,CRITICAL: Urgent Restock & Dark Store Supply Boost
+388,Tata Salt Vacuum Evaporated Variant #65,Home & Kitchen,23.57,10.0,21.21,24,138,4.2,False,0.1,30.6,MAINTAIN: Stable Performance
+389,Cerelac Wheat Apple Baby Cereal Variant #78,Baby Care,406.67,30.0,284.67,22,134,3.9,False,0.2,39.6,MAINTAIN: Stable Performance
+390,Mutton Curry Cut Fresh Variant #78,Meat & Seafood,810.64,5.0,770.11,16,65,4.1,False,0.4,30.0,MAINTAIN: Stable Performance
+391,Fresh Lemon 250g Variant #33,Fruits & Vegetables,62.8,25.0,47.1,84,74,4.0,False,0.0,22.0,REVIEW: Underperforming - Bundle or Phase Out
+392,Amul Malai Paneer Block Variant #36,"Dairy, Bread & Eggs",160.65,10.0,144.59,28,47,4.2,False,0.1,18.7,REVIEW: Underperforming - Bundle or Phase Out
+393,NutriChoice Digestive Biscuits Variant #36,Munchies & Snacks,86.68,5.0,82.35,54,123,4.0,False,0.2,25.8,REVIEW: Underperforming - Bundle or Phase Out
+394,Real Fruit Power Orange Juice Variant #40,Cold Drinks & Juices,123.75,10.0,111.38,78,60,4.7,False,0.2,28.8,REVIEW: Underperforming - Bundle or Phase Out
+395,McCain French Fries Crispy Variant #50,Instant & Frozen Food,154.42,5.0,146.7,92,178,4.1,False,0.0,39.7,MAINTAIN: Stable Performance
+396,Colgate Strong Teeth Toothpaste Variant #50,Personal Care,171.76,10.0,154.58,0,147,4.6,True,98.1,53.7,CRITICAL: Urgent Restock & Dark Store Supply Boost
+397,Surf Excel Easy Wash Detergent Powder Variant #67,Cleaning Essentials,165.73,30.0,116.01,0,8,3.8,True,91.3,18.9,CRITICAL: Urgent Restock & Dark Store Supply Boost
+398,Fortune Sunlite Sunflower Oil 1L Variant #67,Home & Kitchen,235.67,12.5,206.21,0,180,4.5,True,96.6,61.1,CRITICAL: Urgent Restock & Dark Store Supply Boost
+399,Cerelac Wheat Apple Baby Cereal Variant #80,Baby Care,356.61,15.0,303.12,20,55,4.8,False,2.0,33.9,MAINTAIN: Stable Performance
+400,Mutton Curry Cut Fresh Variant #80,Meat & Seafood,655.14,10.0,589.63,0,15,4.8,True,86.6,33.3,CRITICAL: Urgent Restock & Dark Store Supply Boost
+401,Royal Gala Apple Variant #34,Fruits & Vegetables,183.8,25.0,137.85,102,102,4.5,False,1.0,37.3,MAINTAIN: Stable Performance
+402,Farm Fresh Eggs 6 Pack Variant #37,"Dairy, Bread & Eggs",59.86,12.5,52.38,71,43,3.7,False,0.1,9.1,REVIEW: Underperforming - Bundle or Phase Out
+403,Bisk Farm Salted Biscuits Variant #37,Munchies & Snacks,55.5,12.5,48.56,128,20,3.8,False,1.1,7.3,REVIEW: Underperforming - Bundle or Phase Out
+404,Real Fruit Power Orange Juice Variant #41,Cold Drinks & Juices,149.54,25.0,112.16,135,102,4.6,False,0.2,38.2,MAINTAIN: Stable Performance
+405,MTR Ready to Eat Paneer Butter Masala Variant #51,Instant & Frozen Food,168.22,40.0,100.93,89,104,4.0,False,0.1,32.0,OPTIMIZE: Throttle Discount to Protect Margin
+406,Mamaearth Onion Hair Oil Variant #51,Personal Care,367.39,12.5,321.47,0,125,4.3,True,96.9,50.8,CRITICAL: Urgent Restock & Dark Store Supply Boost
+407,Comfort After Wash Fabric Conditioner Variant #68,Cleaning Essentials,347.57,12.5,304.12,26,73,4.3,False,0.2,28.8,REVIEW: Underperforming - Bundle or Phase Out
+408,Fortune Premium Kachi Ghani Mustard Oil Variant #68,Home & Kitchen,250.47,0.0,250.47,57,95,4.8,False,0.4,37.6,MAINTAIN: Stable Performance
+409,Cerelac Wheat Apple Baby Cereal Variant #82,Baby Care,425.81,10.0,383.23,82,156,3.7,False,1.1,40.3,MAINTAIN: Stable Performance
+410,Mutton Curry Cut Fresh Variant #82,Meat & Seafood,761.33,10.0,685.2,49,49,4.3,False,0.3,27.9,REVIEW: Underperforming - Bundle or Phase Out
+411,Hybrid Potato Variant #35,Fruits & Vegetables,43.16,12.5,37.77,6,5,4.1,False,6.7,10.5,REVIEW: Underperforming - Bundle or Phase Out
+412,Brown Wheat Bread Variant #38,"Dairy, Bread & Eggs",67.64,10.0,60.88,46,10,3.9,False,0.1,6.7,REVIEW: Underperforming - Bundle or Phase Out
+413,Too Yumm Karare Variant #38,Munchies & Snacks,38.8,10.0,34.92,135,100,4.5,False,1.0,30.4,MAINTAIN: Stable Performance
+414,Real Fruit Power Orange Juice Variant #42,Cold Drinks & Juices,176.89,5.0,168.05,83,116,4.7,False,0.2,39.0,MAINTAIN: Stable Performance
+415,Bambino Roasted Vermicelli Variant #52,Instant & Frozen Food,88.35,20.0,70.68,92,101,4.1,False,0.0,27.3,REVIEW: Underperforming - Bundle or Phase Out
+416,Lotus Herbals Sunscreen SPF 50 Variant #52,Personal Care,506.37,10.0,455.73,1,150,3.7,False,21.2,43.8,MAINTAIN: Stable Performance
+417,Harpic Power Plus Toilet Cleaner Variant #70,Cleaning Essentials,262.66,12.5,229.83,27,89,4.6,False,0.1,35.6,MAINTAIN: Stable Performance
+418,Tata Salt Vacuum Evaporated Variant #70,Home & Kitchen,27.06,20.0,21.65,23,119,3.7,False,0.8,22.0,REVIEW: Underperforming - Bundle or Phase Out
+419,Cerelac Wheat Apple Baby Cereal Variant #84,Baby Care,269.83,5.0,256.34,28,103,4.2,False,0.3,30.7,MAINTAIN: Stable Performance
+420,Mutton Curry Cut Fresh Variant #84,Meat & Seafood,645.32,10.0,580.79,127,144,4.2,False,0.2,53.3,MAINTAIN: Stable Performance
+421,Fresh Organic Onion Variant #36,Fruits & Vegetables,103.51,12.5,90.57,19,10,4.1,False,2.5,11.0,REVIEW: Underperforming - Bundle or Phase Out
+422,White Sandwich Bread Variant #39,"Dairy, Bread & Eggs",65.98,5.0,62.68,97,145,4.8,False,1.3,42.1,MAINTAIN: Stable Performance
+423,Pringles Sour Cream & Onion Variant #39,Munchies & Snacks,215.27,20.0,172.22,124,115,4.8,False,0.4,44.4,MAINTAIN: Stable Performance
+424,Real Fruit Power Orange Juice Variant #43,Cold Drinks & Juices,128.17,25.0,96.13,26,53,4.2,False,0.0,22.8,REVIEW: Underperforming - Bundle or Phase Out
+425,Maggi 2-Minute Masala Noodles 4-Pack Variant #54,Instant & Frozen Food,80.78,40.0,48.47,73,29,3.8,False,0.0,15.4,OPTIMIZE: Throttle Discount to Protect Margin
+426,Nivea Soft Moisturizing Cream Variant #54,Personal Care,288.06,30.0,201.64,93,27,4.1,False,0.2,18.8,OPTIMIZE: Throttle Discount to Protect Margin
+427,Surf Excel Easy Wash Detergent Powder Variant #72,Cleaning Essentials,214.78,30.0,150.35,7,168,4.1,False,2.5,44.5,MAINTAIN: Stable Performance
+428,Fortune Sunlite Sunflower Oil 1L Variant #72,Home & Kitchen,150.04,5.0,142.54,102,174,4.0,False,0.1,37.1,MAINTAIN: Stable Performance
+429,Cerelac Wheat Apple Baby Cereal Variant #86,Baby Care,356.05,25.0,267.04,98,119,3.8,False,0.2,32.8,MAINTAIN: Stable Performance
+430,Mutton Curry Cut Fresh Variant #86,Meat & Seafood,653.61,15.0,555.57,69,43,4.6,False,1.7,30.8,MAINTAIN: Stable Performance
+431,Fresh Garlic Pack Variant #36,Fruits & Vegetables,101.38,5.0,96.31,139,146,3.8,False,1.3,27.0,REVIEW: Underperforming - Bundle or Phase Out
+432,Mother Dairy Dahi Variant #40,"Dairy, Bread & Eggs",48.19,40.0,28.91,138,151,4.8,False,0.2,50.4,OPTIMIZE: Throttle Discount to Protect Margin
+433,Haldiram's Bhujia Sev Variant #40,Munchies & Snacks,147.34,5.0,139.97,9,35,4.8,False,0.8,25.2,REVIEW: Underperforming - Bundle or Phase Out
+434,Real Fruit Power Orange Juice Variant #44,Cold Drinks & Juices,156.01,10.0,140.41,50,113,3.8,False,0.5,23.9,REVIEW: Underperforming - Bundle or Phase Out
+435,McCain French Fries Crispy Variant #55,Instant & Frozen Food,191.73,12.5,167.76,38,86,4.8,False,0.3,36.9,MAINTAIN: Stable Performance
+436,Colgate Strong Teeth Toothpaste Variant #55,Personal Care,179.99,5.0,170.99,0,146,4.1,True,96.5,44.4,CRITICAL: Urgent Restock & Dark Store Supply Boost
+437,Comfort After Wash Fabric Conditioner Variant #73,Cleaning Essentials,258.27,30.0,180.79,4,33,4.2,False,1.3,21.5,REVIEW: Underperforming - Bundle or Phase Out
+438,Fortune Premium Kachi Ghani Mustard Oil Variant #73,Home & Kitchen,167.19,5.0,158.83,26,110,4.0,False,0.1,26.0,REVIEW: Underperforming - Bundle or Phase Out
+439,Cerelac Wheat Apple Baby Cereal Variant #88,Baby Care,358.63,30.0,251.04,0,41,4.4,True,96.1,36.7,CRITICAL: Urgent Restock & Dark Store Supply Boost
+440,Mutton Curry Cut Fresh Variant #88,Meat & Seafood,753.18,25.0,564.88,0,17,4.6,True,89.1,34.4,CRITICAL: Urgent Restock & Dark Store Supply Boost
+441,Coriander / Dhania Bundle Variant #37,Fruits & Vegetables,43.34,20.0,34.67,0,76,4.7,True,98.4,42.3,CRITICAL: Urgent Restock & Dark Store Supply Boost
+442,Amul Butter Pasteurized Variant #41,"Dairy, Bread & Eggs",84.05,5.0,79.85,59,118,4.6,False,0.9,35.0,MAINTAIN: Stable Performance
+443,Doritos Cheese Nachos Variant #41,Munchies & Snacks,51.23,25.0,38.42,23,59,4.8,False,0.8,33.0,MAINTAIN: Stable Performance
+444,Real Fruit Power Orange Juice Variant #45,Cold Drinks & Juices,151.9,30.0,106.33,96,21,4.1,False,0.0,17.0,OPTIMIZE: Throttle Discount to Protect Margin
+445,MTR Ready to Eat Paneer Butter Masala Variant #56,Instant & Frozen Food,184.76,10.0,166.28,135,49,3.9,False,0.0,14.3,REVIEW: Underperforming - Bundle or Phase Out
+446,Mamaearth Onion Hair Oil Variant #56,Personal Care,620.99,0.0,620.99,117,55,4.0,False,1.5,21.5,REVIEW: Underperforming - Bundle or Phase Out
+447,Harpic Power Plus Toilet Cleaner Variant #75,Cleaning Essentials,295.94,40.0,177.56,32,66,4.1,False,0.6,28.6,REVIEW: Underperforming - Bundle or Phase Out
+448,Tata Salt Vacuum Evaporated Variant #75,Home & Kitchen,34.04,10.0,30.64,122,93,3.9,False,0.1,19.2,REVIEW: Underperforming - Bundle or Phase Out
+449,Cerelac Wheat Apple Baby Cereal Variant #90,Baby Care,406.45,5.0,386.13,99,151,4.6,False,0.7,52.9,MAINTAIN: Stable Performance
+450,Mutton Curry Cut Fresh Variant #90,Meat & Seafood,560.51,12.5,490.45,53,136,3.7,False,0.2,39.9,MAINTAIN: Stable Performance
+451,Fresh Lemon 250g Variant #38,Fruits & Vegetables,60.58,0.0,60.58,34,158,4.7,False,1.6,41.2,MAINTAIN: Stable Performance
+452,Amul Taaza Fresh Toned Milk Variant #42,"Dairy, Bread & Eggs",28.7,15.0,24.39,71,94,4.3,False,1.0,27.2,REVIEW: Underperforming - Bundle or Phase Out
+453,Kurkure Masala Munch Variant #42,Munchies & Snacks,19.05,15.0,16.19,102,6,4.3,False,2.5,14.1,REVIEW: Underperforming - Bundle or Phase Out
+454,Real Fruit Power Orange Juice Variant #46,Cold Drinks & Juices,176.91,20.0,141.53,73,128,3.8,False,0.5,29.2,REVIEW: Underperforming - Bundle or Phase Out
+455,Bambino Roasted Vermicelli Variant #57,Instant & Frozen Food,89.51,20.0,71.61,67,53,3.9,False,0.0,16.2,REVIEW: Underperforming - Bundle or Phase Out
+456,Lotus Herbals Sunscreen SPF 50 Variant #57,Personal Care,527.65,0.0,527.65,104,179,3.9,False,0.6,53.7,MAINTAIN: Stable Performance
+457,Surf Excel Easy Wash Detergent Powder Variant #77,Cleaning Essentials,139.03,30.0,97.32,67,104,4.6,False,0.0,39.4,MAINTAIN: Stable Performance
+458,Fortune Sunlite Sunflower Oil 1L Variant #77,Home & Kitchen,211.42,12.5,184.99,57,176,4.1,False,0.1,43.0,MAINTAIN: Stable Performance
+459,Cerelac Wheat Apple Baby Cereal Variant #92,Baby Care,287.89,10.0,259.1,47,125,3.9,False,1.8,31.9,MAINTAIN: Stable Performance
+460,Mutton Curry Cut Fresh Variant #92,Meat & Seafood,578.82,40.0,347.29,47,172,3.8,False,1.8,51.8,MAINTAIN: Stable Performance
+461,Royal Gala Apple Variant #39,Fruits & Vegetables,230.71,15.0,196.1,85,154,4.1,False,0.1,39.8,MAINTAIN: Stable Performance
+462,Nutralite Garlic Butter Spread Variant #42,"Dairy, Bread & Eggs",90.73,30.0,63.51,0,125,4.8,True,98.1,54.9,CRITICAL: Urgent Restock & Dark Store Supply Boost
+463,Lays Potato Chips India's Magic Masala Variant #43,Munchies & Snacks,23.01,25.0,17.26,106,40,4.9,False,0.0,31.4,MAINTAIN: Stable Performance
+464,Real Fruit Power Orange Juice Variant #47,Cold Drinks & Juices,145.58,30.0,101.91,47,90,4.5,False,0.7,35.5,MAINTAIN: Stable Performance
+465,Maggi 2-Minute Masala Noodles 4-Pack Variant #59,Instant & Frozen Food,62.82,0.0,62.82,0,48,4.4,True,98.0,28.4,CRITICAL: Urgent Restock & Dark Store Supply Boost
+466,Nivea Soft Moisturizing Cream Variant #59,Personal Care,218.62,5.0,207.69,0,108,4.2,True,97.6,40.1,CRITICAL: Urgent Restock & Dark Store Supply Boost
+467,Comfort After Wash Fabric Conditioner Variant #78,Cleaning Essentials,294.89,0.0,294.89,0,8,4.8,True,92.0,28.6,CRITICAL: Urgent Restock & Dark Store Supply Boost
+468,Fortune Premium Kachi Ghani Mustard Oil Variant #78,Home & Kitchen,246.01,40.0,147.61,2,62,4.5,False,8.3,34.8,MAINTAIN: Stable Performance
+469,Cerelac Wheat Apple Baby Cereal Variant #94,Baby Care,296.7,10.0,267.03,0,47,3.8,True,97.4,23.3,CRITICAL: Urgent Restock & Dark Store Supply Boost
+470,Mutton Curry Cut Fresh Variant #94,Meat & Seafood,490.88,15.0,417.25,134,116,4.8,False,1.9,51.2,MAINTAIN: Stable Performance
+471,Hybrid Potato Variant #40,Fruits & Vegetables,74.84,20.0,59.87,126,47,4.8,False,0.2,30.1,MAINTAIN: Stable Performance
+472,Epigamia Greek Yogurt Blueberries Variant #43,"Dairy, Bread & Eggs",100.99,25.0,75.74,0,59,4.6,True,97.6,39.9,CRITICAL: Urgent Restock & Dark Store Supply Boost
+473,Haldiram's Soan Papdi Box Variant #43,Munchies & Snacks,218.3,10.0,196.47,0,101,4.8,True,96.0,49.5,CRITICAL: Urgent Restock & Dark Store Supply Boost
+474,Real Fruit Power Orange Juice Variant #48,Cold Drinks & Juices,137.07,40.0,82.24,13,172,4.7,False,0.8,54.4,MAINTAIN: Stable Performance
+475,McCain French Fries Crispy Variant #60,Instant & Frozen Food,125.06,5.0,118.81,98,126,4.5,False,0.2,35.9,MAINTAIN: Stable Performance
+476,Colgate Strong Teeth Toothpaste Variant #60,Personal Care,117.98,0.0,117.98,26,164,4.4,False,1.7,39.8,MAINTAIN: Stable Performance
+477,Harpic Power Plus Toilet Cleaner Variant #80,Cleaning Essentials,192.64,5.0,183.01,31,32,4.3,False,0.7,16.7,REVIEW: Underperforming - Bundle or Phase Out
+478,Tata Salt Vacuum Evaporated Variant #80,Home & Kitchen,34.34,15.0,29.19,52,80,3.9,False,0.1,18.4,REVIEW: Underperforming - Bundle or Phase Out
+479,Cerelac Wheat Apple Baby Cereal Variant #96,Baby Care,337.35,12.5,295.18,124,5,3.7,False,1.0,3.6,REVIEW: Underperforming - Bundle or Phase Out
+480,Mutton Curry Cut Fresh Variant #96,Meat & Seafood,508.76,5.0,483.32,127,135,3.8,False,0.2,39.1,MAINTAIN: Stable Performance
+481,Fresh Organic Onion Variant #41,Fruits & Vegetables,97.99,15.0,83.29,117,123,3.8,False,0.0,25.0,REVIEW: Underperforming - Bundle or Phase Out
+482,Nestle A+ Slim Milk Variant #44,"Dairy, Bread & Eggs",123.23,0.0,123.23,93,114,4.6,False,0.2,34.4,MAINTAIN: Stable Performance
+483,Makaroo Roasted Makhana Salted Variant #44,Munchies & Snacks,129.97,0.0,129.97,0,89,4.1,True,91.7,30.9,CRITICAL: Urgent Restock & Dark Store Supply Boost
+484,Real Fruit Power Orange Juice Variant #49,Cold Drinks & Juices,154.9,15.0,131.66,24,51,3.8,False,0.5,13.8,REVIEW: Underperforming - Bundle or Phase Out
+485,MTR Ready to Eat Paneer Butter Masala Variant #61,Instant & Frozen Food,172.83,30.0,120.98,99,112,4.5,False,0.0,39.8,OPTIMIZE: Throttle Discount to Protect Margin
+486,Mamaearth Onion Hair Oil Variant #61,Personal Care,609.67,5.0,579.19,0,31,4.2,True,94.2,27.5,CRITICAL: Urgent Restock & Dark Store Supply Boost
+487,Surf Excel Easy Wash Detergent Powder Variant #82,Cleaning Essentials,206.3,30.0,144.41,98,180,4.8,False,4.2,58.3,OPTIMIZE: Throttle Discount to Protect Margin
+488,Fortune Sunlite Sunflower Oil 1L Variant #82,Home & Kitchen,229.09,10.0,206.18,125,117,3.8,False,0.0,26.7,REVIEW: Underperforming - Bundle or Phase Out
+489,Cerelac Wheat Apple Baby Cereal Variant #98,Baby Care,280.19,20.0,224.15,0,176,4.7,True,97.3,66.5,CRITICAL: Urgent Restock & Dark Store Supply Boost
+490,Mutton Curry Cut Fresh Variant #98,Meat & Seafood,686.39,5.0,652.07,64,174,4.5,False,0.2,69.4,MAINTAIN: Stable Performance
+491,Fresh Garlic Pack Variant #41,Fruits & Vegetables,85.55,40.0,51.33,14,134,4.7,False,0.1,46.9,MAINTAIN: Stable Performance
+492,Amul Processed Cheese Slices Variant #45,"Dairy, Bread & Eggs",223.41,10.0,201.07,0,66,4.1,True,91.9,30.6,CRITICAL: Urgent Restock & Dark Store Supply Boost
+493,Act II Butter Microwave Popcorn Variant #45,Munchies & Snacks,54.71,40.0,32.83,97,25,4.3,False,0.0,23.1,OPTIMIZE: Throttle Discount to Protect Margin
+494,Real Fruit Power Orange Juice Variant #50,Cold Drinks & Juices,190.52,30.0,133.36,0,85,3.8,True,97.9,33.4,CRITICAL: Urgent Restock & Dark Store Supply Boost
+495,Bambino Roasted Vermicelli Variant #62,Instant & Frozen Food,68.89,0.0,68.89,0,147,4.4,True,99.6,44.6,CRITICAL: Urgent Restock & Dark Store Supply Boost
+496,Lotus Herbals Sunscreen SPF 50 Variant #62,Personal Care,544.36,15.0,462.71,53,92,4.1,False,1.2,34.4,MAINTAIN: Stable Performance
+497,Comfort After Wash Fabric Conditioner Variant #83,Cleaning Essentials,217.88,12.5,190.64,85,173,4.1,False,0.0,42.7,MAINTAIN: Stable Performance
+498,Fortune Premium Kachi Ghani Mustard Oil Variant #83,Home & Kitchen,206.6,5.0,196.27,57,95,4.7,False,1.0,35.9,MAINTAIN: Stable Performance
+499,Cerelac Wheat Apple Baby Cereal Variant #100,Baby Care,420.4,15.0,357.34,96,16,4.8,False,2.2,25.4,REVIEW: Underperforming - Bundle or Phase Out
+500,Mutton Curry Cut Fresh Variant #100,Meat & Seafood,675.37,25.0,506.53,0,53,3.8,True,95.2,31.5,CRITICAL: Urgent Restock & Dark Store Supply Boost
+501,Coriander / Dhania Bundle Variant #42,Fruits & Vegetables,41.9,12.5,36.66,49,111,3.8,False,0.2,21.0,REVIEW: Underperforming - Bundle or Phase Out
+502,Amul Malai Paneer Block Variant #46,"Dairy, Bread & Eggs",136.76,5.0,129.92,116,132,3.7,False,0.0,24.0,REVIEW: Underperforming - Bundle or Phase Out
+503,NutriChoice Digestive Biscuits Variant #46,Munchies & Snacks,111.8,40.0,67.08,124,153,3.9,False,0.1,37.2,OPTIMIZE: Throttle Discount to Protect Margin
+504,Real Fruit Power Orange Juice Variant #51,Cold Drinks & Juices,191.89,5.0,182.3,83,112,4.9,False,0.2,42.0,MAINTAIN: Stable Performance
+505,Maggi 2-Minute Masala Noodles 4-Pack Variant #64,Instant & Frozen Food,98.0,12.5,85.75,88,39,3.9,False,0.0,12.2,REVIEW: Underperforming - Bundle or Phase Out
+506,Nivea Soft Moisturizing Cream Variant #64,Personal Care,293.22,40.0,175.93,81,56,4.0,False,0.2,24.9,OPTIMIZE: Throttle Discount to Protect Margin
+507,Harpic Power Plus Toilet Cleaner Variant #85,Cleaning Essentials,279.51,20.0,223.61,34,133,4.4,False,0.8,43.0,MAINTAIN: Stable Performance
+508,Tata Salt Vacuum Evaporated Variant #85,Home & Kitchen,34.88,5.0,33.14,123,177,4.6,False,0.3,42.4,MAINTAIN: Stable Performance
+509,Cerelac Wheat Apple Baby Cereal Variant #102,Baby Care,395.86,15.0,336.48,109,11,4.2,False,1.1,14.0,REVIEW: Underperforming - Bundle or Phase Out
+510,Mutton Curry Cut Fresh Variant #102,Meat & Seafood,493.92,0.0,493.92,42,42,4.7,False,1.0,27.6,REVIEW: Underperforming - Bundle or Phase Out
+511,Fresh Lemon 250g Variant #43,Fruits & Vegetables,57.75,15.0,49.09,139,120,3.8,False,0.2,23.4,REVIEW: Underperforming - Bundle or Phase Out
+512,Farm Fresh Eggs 6 Pack Variant #47,"Dairy, Bread & Eggs",91.5,40.0,54.9,100,175,3.8,False,0.0,38.5,OPTIMIZE: Throttle Discount to Protect Margin
+513,Bisk Farm Salted Biscuits Variant #47,Munchies & Snacks,48.02,25.0,36.02,81,8,4.6,False,1.7,21.9,REVIEW: Underperforming - Bundle or Phase Out
+514,Real Fruit Power Orange Juice Variant #52,Cold Drinks & Juices,131.9,30.0,92.33,95,54,4.1,False,0.0,22.5,OPTIMIZE: Throttle Discount to Protect Margin
+515,McCain French Fries Crispy Variant #65,Instant & Frozen Food,138.63,5.0,131.7,45,101,3.7,False,0.0,18.5,REVIEW: Underperforming - Bundle or Phase Out
+516,Colgate Strong Teeth Toothpaste Variant #65,Personal Care,124.42,15.0,105.76,0,6,4.1,True,89.6,19.7,CRITICAL: Urgent Restock & Dark Store Supply Boost
+517,Surf Excel Easy Wash Detergent Powder Variant #87,Cleaning Essentials,220.45,10.0,198.41,0,165,4.4,True,99.4,55.8,CRITICAL: Urgent Restock & Dark Store Supply Boost
+518,Fortune Sunlite Sunflower Oil 1L Variant #87,Home & Kitchen,221.08,30.0,154.76,92,139,4.0,False,0.1,37.4,OPTIMIZE: Throttle Discount to Protect Margin
+519,Cerelac Wheat Apple Baby Cereal Variant #104,Baby Care,264.68,5.0,251.45,41,28,4.1,False,0.1,13.1,REVIEW: Underperforming - Bundle or Phase Out
+520,Mutton Curry Cut Fresh Variant #104,Meat & Seafood,836.84,20.0,669.47,76,148,4.7,False,0.2,68.9,MAINTAIN: Stable Performance
+521,Royal Gala Apple Variant #44,Fruits & Vegetables,327.09,0.0,327.09,0,66,4.8,True,95.7,42.4,CRITICAL: Urgent Restock & Dark Store Supply Boost
+522,Brown Wheat Bread Variant #48,"Dairy, Bread & Eggs",67.63,12.5,59.18,83,103,4.0,False,0.2,23.8,REVIEW: Underperforming - Bundle or Phase Out
+523,Too Yumm Karare Variant #48,Munchies & Snacks,39.2,0.0,39.2,96,129,3.8,False,0.0,20.7,REVIEW: Underperforming - Bundle or Phase Out
+524,Real Fruit Power Orange Juice Variant #53,Cold Drinks & Juices,200.03,12.5,175.03,22,142,4.3,False,0.0,39.4,MAINTAIN: Stable Performance
+525,MTR Ready to Eat Paneer Butter Masala Variant #66,Instant & Frozen Food,198.22,12.5,173.44,55,31,3.9,False,0.1,11.6,REVIEW: Underperforming - Bundle or Phase Out
+526,Mamaearth Onion Hair Oil Variant #66,Personal Care,619.68,25.0,464.76,19,11,4.3,False,2.8,18.7,REVIEW: Underperforming - Bundle or Phase Out
+527,Comfort After Wash Fabric Conditioner Variant #88,Cleaning Essentials,268.37,5.0,254.95,0,147,3.8,True,99.2,43.2,CRITICAL: Urgent Restock & Dark Store Supply Boost
+528,Fortune Premium Kachi Ghani Mustard Oil Variant #88,Home & Kitchen,254.4,15.0,216.24,116,115,4.1,False,0.3,32.9,MAINTAIN: Stable Performance
+529,Cerelac Wheat Apple Baby Cereal Variant #106,Baby Care,305.71,5.0,290.42,17,23,4.1,False,0.1,12.3,REVIEW: Underperforming - Bundle or Phase Out
+530,Mutton Curry Cut Fresh Variant #106,Meat & Seafood,679.67,15.0,577.72,78,77,4.6,False,1.7,41.2,MAINTAIN: Stable Performance
+531,Hybrid Potato Variant #45,Fruits & Vegetables,55.32,25.0,41.49,8,141,4.0,False,0.8,32.3,MAINTAIN: Stable Performance
+532,White Sandwich Bread Variant #49,"Dairy, Bread & Eggs",59.52,40.0,35.71,37,7,4.4,False,1.9,22.2,REVIEW: Underperforming - Bundle or Phase Out
+533,Pringles Sour Cream & Onion Variant #49,Munchies & Snacks,172.34,5.0,163.72,0,142,4.4,True,96.3,48.4,CRITICAL: Urgent Restock & Dark Store Supply Boost
+534,Real Fruit Power Orange Juice Variant #54,Cold Drinks & Juices,120.34,12.5,105.3,89,170,4.7,False,0.2,48.2,MAINTAIN: Stable Performance
+535,Bambino Roasted Vermicelli Variant #67,Instant & Frozen Food,53.98,10.0,48.58,65,51,4.5,False,0.3,23.1,REVIEW: Underperforming - Bundle or Phase Out
+536,Lotus Herbals Sunscreen SPF 50 Variant #67,Personal Care,472.86,0.0,472.86,119,79,4.5,False,0.9,34.1,MAINTAIN: Stable Performance
+537,Harpic Power Plus Toilet Cleaner Variant #90,Cleaning Essentials,209.73,12.5,183.51,125,37,4.5,False,0.6,22.9,REVIEW: Underperforming - Bundle or Phase Out
+538,Tata Salt Vacuum Evaporated Variant #90,Home & Kitchen,27.0,15.0,22.95,50,120,4.1,False,0.1,27.6,REVIEW: Underperforming - Bundle or Phase Out
+539,Cerelac Wheat Apple Baby Cereal Variant #108,Baby Care,359.55,10.0,323.6,94,48,3.7,False,0.1,12.8,REVIEW: Underperforming - Bundle or Phase Out
+540,Mutton Curry Cut Fresh Variant #108,Meat & Seafood,573.67,12.5,501.96,112,39,4.5,False,0.3,26.6,REVIEW: Underperforming - Bundle or Phase Out
+541,Fresh Organic Onion Variant #46,Fruits & Vegetables,77.41,30.0,54.19,92,146,3.8,False,0.0,31.4,OPTIMIZE: Throttle Discount to Protect Margin
+542,Mother Dairy Dahi Variant #50,"Dairy, Bread & Eggs",56.33,5.0,53.51,36,72,4.6,False,0.6,26.9,REVIEW: Underperforming - Bundle or Phase Out
+543,Haldiram's Bhujia Sev Variant #50,Munchies & Snacks,161.02,5.0,152.97,130,153,4.4,False,0.0,40.4,MAINTAIN: Stable Performance
+544,Real Fruit Power Orange Juice Variant #55,Cold Drinks & Juices,187.38,12.5,163.96,67,172,4.6,False,0.5,49.6,MAINTAIN: Stable Performance
+545,Maggi 2-Minute Masala Noodles 4-Pack Variant #69,Instant & Frozen Food,71.81,12.5,62.83,75,133,4.3,False,0.6,33.7,MAINTAIN: Stable Performance
+546,Nivea Soft Moisturizing Cream Variant #69,Personal Care,258.66,40.0,155.2,0,136,3.9,True,95.0,47.2,CRITICAL: Urgent Restock & Dark Store Supply Boost
+547,Surf Excel Easy Wash Detergent Powder Variant #92,Cleaning Essentials,154.95,10.0,139.45,124,61,4.6,False,0.6,27.8,REVIEW: Underperforming - Bundle or Phase Out
+548,Fortune Sunlite Sunflower Oil 1L Variant #92,Home & Kitchen,168.39,15.0,143.13,11,137,4.8,False,2.5,46.5,MAINTAIN: Stable Performance
+549,Cerelac Wheat Apple Baby Cereal Variant #110,Baby Care,300.07,30.0,210.05,12,31,4.5,False,1.3,26.4,REVIEW: Underperforming - Bundle or Phase Out
+550,Mutton Curry Cut Fresh Variant #110,Meat & Seafood,687.33,15.0,584.23,68,101,4.5,False,0.4,46.8,MAINTAIN: Stable Performance
+551,Fresh Garlic Pack Variant #46,Fruits & Vegetables,84.46,5.0,80.24,97,95,4.7,False,0.3,32.8,MAINTAIN: Stable Performance
+552,Amul Butter Pasteurized Variant #51,"Dairy, Bread & Eggs",62.49,30.0,43.74,2,117,3.9,False,8.4,29.0,REVIEW: Underperforming - Bundle or Phase Out
+553,Doritos Cheese Nachos Variant #51,Munchies & Snacks,42.7,15.0,36.3,48,159,4.6,False,0.0,42.3,MAINTAIN: Stable Performance
+554,Real Fruit Power Orange Juice Variant #56,Cold Drinks & Juices,123.6,12.5,108.15,85,177,4.3,False,0.0,42.8,MAINTAIN: Stable Performance
+555,McCain French Fries Crispy Variant #70,Instant & Frozen Food,142.12,10.0,127.91,106,16,3.9,False,0.0,7.9,REVIEW: Underperforming - Bundle or Phase Out
+556,Colgate Strong Teeth Toothpaste Variant #70,Personal Care,151.83,10.0,136.65,11,19,3.9,False,1.0,8.6,REVIEW: Underperforming - Bundle or Phase Out
+557,Comfort After Wash Fabric Conditioner Variant #93,Cleaning Essentials,375.89,40.0,225.53,5,26,4.0,False,1.7,19.7,REVIEW: Underperforming - Bundle or Phase Out
+558,Fortune Premium Kachi Ghani Mustard Oil Variant #93,Home & Kitchen,226.55,30.0,158.59,44,158,3.9,False,0.3,39.5,MAINTAIN: Stable Performance
+559,Cerelac Wheat Apple Baby Cereal Variant #112,Baby Care,344.24,10.0,309.82,131,180,4.1,False,1.7,49.4,MAINTAIN: Stable Performance
+560,Mutton Curry Cut Fresh Variant #112,Meat & Seafood,659.28,5.0,626.32,99,9,3.9,False,0.1,6.7,REVIEW: Underperforming - Bundle or Phase Out
+561,Coriander / Dhania Bundle Variant #47,Fruits & Vegetables,42.05,40.0,25.23,39,50,4.3,False,0.8,26.8,REVIEW: Underperforming - Bundle or Phase Out
+562,Amul Taaza Fresh Toned Milk Variant #52,"Dairy, Bread & Eggs",36.91,0.0,36.91,137,28,4.3,False,2.3,13.8,REVIEW: Underperforming - Bundle or Phase Out
+563,Kurkure Masala Munch Variant #52,Munchies & Snacks,17.82,40.0,10.69,111,99,4.7,False,2.5,40.6,OPTIMIZE: Throttle Discount to Protect Margin
+564,Real Fruit Power Orange Juice Variant #57,Cold Drinks & Juices,180.37,25.0,135.28,124,155,4.7,False,0.2,50.0,MAINTAIN: Stable Performance
+565,MTR Ready to Eat Paneer Butter Masala Variant #71,Instant & Frozen Food,229.68,5.0,218.2,66,26,4.0,False,0.1,10.8,REVIEW: Underperforming - Bundle or Phase Out
+566,Mamaearth Onion Hair Oil Variant #71,Personal Care,634.77,25.0,476.08,2,152,4.3,False,10.4,57.8,MAINTAIN: Stable Performance
+567,Harpic Power Plus Toilet Cleaner Variant #95,Cleaning Essentials,250.22,25.0,187.66,81,32,3.9,False,0.8,15.1,REVIEW: Underperforming - Bundle or Phase Out
+568,Tata Salt Vacuum Evaporated Variant #95,Home & Kitchen,35.17,15.0,29.89,138,161,4.0,False,0.1,32.3,MAINTAIN: Stable Performance
+569,Cerelac Wheat Apple Baby Cereal Variant #114,Baby Care,363.78,12.5,318.31,124,148,4.4,False,1.1,48.0,MAINTAIN: Stable Performance
+570,Mutton Curry Cut Fresh Variant #114,Meat & Seafood,576.81,15.0,490.29,102,63,4.2,False,0.9,28.8,REVIEW: Underperforming - Bundle or Phase Out
+571,Fresh Lemon 250g Variant #48,Fruits & Vegetables,58.03,10.0,52.23,0,91,4.7,True,98.1,42.5,CRITICAL: Urgent Restock & Dark Store Supply Boost
+572,Nutralite Garlic Butter Spread Variant #52,"Dairy, Bread & Eggs",79.94,0.0,79.94,2,125,4.8,False,14.1,39.6,MAINTAIN: Stable Performance
+573,Lays Potato Chips India's Magic Masala Variant #53,Munchies & Snacks,22.1,5.0,21.0,95,103,4.8,False,0.8,34.2,MAINTAIN: Stable Performance
+574,Real Fruit Power Orange Juice Variant #58,Cold Drinks & Juices,151.26,40.0,90.76,15,117,3.7,False,1.3,29.0,REVIEW: Underperforming - Bundle or Phase Out
+575,Bambino Roasted Vermicelli Variant #72,Instant & Frozen Food,83.72,40.0,50.23,9,162,3.9,False,0.8,38.0,MAINTAIN: Stable Performance
+576,Lotus Herbals Sunscreen SPF 50 Variant #72,Personal Care,325.97,12.5,285.22,41,107,4.1,False,0.4,32.6,MAINTAIN: Stable Performance
+577,Surf Excel Easy Wash Detergent Powder Variant #97,Cleaning Essentials,183.02,12.5,160.14,18,148,4.8,False,1.6,48.4,MAINTAIN: Stable Performance
+578,Fortune Sunlite Sunflower Oil 1L Variant #97,Home & Kitchen,182.64,15.0,155.24,50,152,3.7,False,0.5,31.1,MAINTAIN: Stable Performance
+579,Cerelac Wheat Apple Baby Cereal Variant #116,Baby Care,262.92,40.0,157.75,0,92,4.8,True,94.1,54.1,CRITICAL: Urgent Restock & Dark Store Supply Boost
+580,Mutton Curry Cut Fresh Variant #116,Meat & Seafood,803.62,15.0,683.08,65,101,4.4,False,0.1,47.8,MAINTAIN: Stable Performance
+581,Royal Gala Apple Variant #49,Fruits & Vegetables,294.57,20.0,235.66,118,155,4.7,False,2.0,53.1,MAINTAIN: Stable Performance
+582,Epigamia Greek Yogurt Blueberries Variant #53,"Dairy, Bread & Eggs",79.62,15.0,67.68,0,178,4.5,True,92.5,54.3,CRITICAL: Urgent Restock & Dark Store Supply Boost
+583,Haldiram's Soan Papdi Box Variant #53,Munchies & Snacks,244.82,25.0,183.62,133,72,4.0,False,0.1,24.4,REVIEW: Underperforming - Bundle or Phase Out
+584,Real Fruit Power Orange Juice Variant #59,Cold Drinks & Juices,121.11,20.0,96.89,0,85,4.1,True,98.2,35.1,CRITICAL: Urgent Restock & Dark Store Supply Boost
+585,Maggi 2-Minute Masala Noodles 4-Pack Variant #74,Instant & Frozen Food,96.97,15.0,82.42,49,65,4.6,False,0.3,28.8,REVIEW: Underperforming - Bundle or Phase Out
+586,Nivea Soft Moisturizing Cream Variant #74,Personal Care,338.62,12.5,296.29,64,44,4.6,False,0.4,27.2,REVIEW: Underperforming - Bundle or Phase Out
+587,Comfort After Wash Fabric Conditioner Variant #98,Cleaning Essentials,229.82,5.0,218.33,127,143,4.8,False,0.2,47.7,MAINTAIN: Stable Performance
+588,Fortune Premium Kachi Ghani Mustard Oil Variant #98,Home & Kitchen,257.82,20.0,206.26,127,130,3.9,False,0.1,33.4,MAINTAIN: Stable Performance
+589,Cerelac Wheat Apple Baby Cereal Variant #118,Baby Care,380.47,40.0,228.28,57,18,4.3,False,0.2,23.0,REVIEW: Underperforming - Bundle or Phase Out
+590,Mutton Curry Cut Fresh Variant #118,Meat & Seafood,646.77,40.0,388.06,0,180,4.6,True,91.6,78.0,CRITICAL: Urgent Restock & Dark Store Supply Boost
+591,Hybrid Potato Variant #50,Fruits & Vegetables,56.0,5.0,53.2,118,8,4.5,False,2.7,15.4,REVIEW: Underperforming - Bundle or Phase Out
+592,Nestle A+ Slim Milk Variant #54,"Dairy, Bread & Eggs",95.9,5.0,91.11,67,65,4.0,False,0.0,16.4,REVIEW: Underperforming - Bundle or Phase Out
+593,Makaroo Roasted Makhana Salted Variant #54,Munchies & Snacks,220.65,20.0,176.52,128,112,4.5,False,0.1,38.9,MAINTAIN: Stable Performance
+594,Real Fruit Power Orange Juice Variant #60,Cold Drinks & Juices,148.49,25.0,111.37,47,152,4.5,False,0.2,45.2,MAINTAIN: Stable Performance
+595,McCain French Fries Crispy Variant #75,Instant & Frozen Food,205.49,15.0,174.67,111,42,4.7,False,1.2,27.8,REVIEW: Underperforming - Bundle or Phase Out
+596,Colgate Strong Teeth Toothpaste Variant #75,Personal Care,164.62,30.0,115.23,46,39,4.9,False,0.7,33.6,MAINTAIN: Stable Performance
+597,Harpic Power Plus Toilet Cleaner Variant #100,Cleaning Essentials,299.83,40.0,179.9,81,69,4.4,False,0.0,34.1,OPTIMIZE: Throttle Discount to Protect Margin
+598,Tata Salt Vacuum Evaporated Variant #100,Home & Kitchen,33.53,25.0,25.15,0,60,4.7,True,96.6,40.8,CRITICAL: Urgent Restock & Dark Store Supply Boost
+599,Cerelac Wheat Apple Baby Cereal Variant #120,Baby Care,323.07,5.0,306.92,86,97,4.4,False,1.1,34.2,MAINTAIN: Stable Performance
+600,Mutton Curry Cut Fresh Variant #120,Meat & Seafood,856.85,15.0,728.32,106,178,4.9,False,0.2,83.5,SCALE: Expand Shelf Space & Priority Marketing
+601,Fresh Organic Onion Variant #51,Fruits & Vegetables,70.45,40.0,42.27,73,177,4.3,False,0.0,46.6,OPTIMIZE: Throttle Discount to Protect Margin
+602,Amul Processed Cheese Slices Variant #55,"Dairy, Bread & Eggs",214.77,30.0,150.34,98,123,4.5,False,0.7,42.7,OPTIMIZE: Throttle Discount to Protect Margin
+603,Act II Butter Microwave Popcorn Variant #55,Munchies & Snacks,49.58,10.0,44.62,87,23,3.8,False,2.6,7.2,REVIEW: Underperforming - Bundle or Phase Out
+604,Real Fruit Power Orange Juice Variant #61,Cold Drinks & Juices,145.68,20.0,116.54,75,159,4.5,False,0.2,45.3,MAINTAIN: Stable Performance
+605,MTR Ready to Eat Paneer Butter Masala Variant #76,Instant & Frozen Food,158.38,30.0,110.87,93,110,3.9,False,0.0,29.1,OPTIMIZE: Throttle Discount to Protect Margin
+606,Mamaearth Onion Hair Oil Variant #76,Personal Care,627.68,10.0,564.91,65,58,3.9,False,2.4,22.5,REVIEW: Underperforming - Bundle or Phase Out
+607,Surf Excel Easy Wash Detergent Powder Variant #102,Cleaning Essentials,148.26,5.0,140.85,122,11,4.6,False,1.4,17.6,REVIEW: Underperforming - Bundle or Phase Out
+608,Fortune Sunlite Sunflower Oil 1L Variant #102,Home & Kitchen,204.19,5.0,193.98,0,26,4.5,True,95.5,28.5,CRITICAL: Urgent Restock & Dark Store Supply Boost
+609,Cerelac Wheat Apple Baby Cereal Variant #122,Baby Care,404.65,15.0,343.95,73,38,4.3,False,0.3,22.0,REVIEW: Underperforming - Bundle or Phase Out
+610,Mutton Curry Cut Fresh Variant #122,Meat & Seafood,542.46,0.0,542.46,84,143,4.8,False,0.2,59.0,MAINTAIN: Stable Performance
+611,Fresh Garlic Pack Variant #51,Fruits & Vegetables,94.72,10.0,85.25,139,166,4.6,False,0.7,44.4,MAINTAIN: Stable Performance
+612,Amul Malai Paneer Block Variant #56,"Dairy, Bread & Eggs",155.55,25.0,116.66,137,128,4.3,False,0.6,37.9,MAINTAIN: Stable Performance
+613,NutriChoice Digestive Biscuits Variant #56,Munchies & Snacks,115.88,30.0,81.12,106,82,3.7,False,0.1,20.3,OPTIMIZE: Throttle Discount to Protect Margin
+614,Real Fruit Power Orange Juice Variant #62,Cold Drinks & Juices,163.28,10.0,146.95,121,130,4.8,False,0.2,43.8,MAINTAIN: Stable Performance
+615,Bambino Roasted Vermicelli Variant #77,Instant & Frozen Food,68.04,0.0,68.04,75,6,4.4,False,2.2,12.1,REVIEW: Underperforming - Bundle or Phase Out
+616,Lotus Herbals Sunscreen SPF 50 Variant #77,Personal Care,368.14,40.0,220.88,64,101,4.0,False,0.2,34.7,MAINTAIN: Stable Performance
+617,Comfort After Wash Fabric Conditioner Variant #103,Cleaning Essentials,222.42,12.5,194.62,70,110,3.9,False,0.0,27.2,REVIEW: Underperforming - Bundle or Phase Out
+618,Fortune Premium Kachi Ghani Mustard Oil Variant #103,Home & Kitchen,156.87,10.0,141.18,117,74,4.5,False,0.5,28.5,REVIEW: Underperforming - Bundle or Phase Out
+619,Cerelac Wheat Apple Baby Cereal Variant #124,Baby Care,326.15,20.0,260.92,0,52,4.9,True,94.9,44.8,CRITICAL: Urgent Restock & Dark Store Supply Boost
+620,Mutton Curry Cut Fresh Variant #124,Meat & Seafood,588.51,10.0,529.66,3,43,3.7,False,6.2,14.7,REVIEW: Underperforming - Bundle or Phase Out
+621,Coriander / Dhania Bundle Variant #52,Fruits & Vegetables,28.56,25.0,21.42,128,13,4.1,False,0.2,14.1,REVIEW: Underperforming - Bundle or Phase Out
+622,Farm Fresh Eggs 6 Pack Variant #57,"Dairy, Bread & Eggs",90.38,10.0,81.34,0,144,4.3,True,99.1,45.4,CRITICAL: Urgent Restock & Dark Store Supply Boost
+623,Bisk Farm Salted Biscuits Variant #57,Munchies & Snacks,42.05,15.0,35.74,4,103,4.6,False,3.5,34.1,MAINTAIN: Stable Performance
+624,Real Fruit Power Orange Juice Variant #63,Cold Drinks & Juices,155.41,0.0,155.41,25,126,4.2,False,0.1,30.9,MAINTAIN: Stable Performance
+625,Maggi 2-Minute Masala Noodles 4-Pack Variant #79,Instant & Frozen Food,100.15,20.0,80.12,11,69,4.3,False,0.2,25.6,REVIEW: Underperforming - Bundle or Phase Out
+626,Nivea Soft Moisturizing Cream Variant #79,Personal Care,242.2,20.0,193.76,56,167,4.2,False,0.2,45.2,MAINTAIN: Stable Performance
+627,Harpic Power Plus Toilet Cleaner Variant #105,Cleaning Essentials,174.27,15.0,148.13,102,15,4.4,False,0.0,17.4,REVIEW: Underperforming - Bundle or Phase Out
+628,Tata Salt Vacuum Evaporated Variant #105,Home & Kitchen,35.94,10.0,32.35,23,132,3.8,False,0.0,23.4,REVIEW: Underperforming - Bundle or Phase Out
+629,Cerelac Wheat Apple Baby Cereal Variant #126,Baby Care,351.42,0.0,351.42,0,142,4.6,True,97.9,57.8,CRITICAL: Urgent Restock & Dark Store Supply Boost
+630,Mutton Curry Cut Fresh Variant #126,Meat & Seafood,523.97,12.5,458.47,89,10,4.5,False,1.1,18.5,REVIEW: Underperforming - Bundle or Phase Out
+631,Fresh Lemon 250g Variant #53,Fruits & Vegetables,47.28,10.0,42.55,11,148,4.1,False,0.0,31.3,MAINTAIN: Stable Performance
+632,Brown Wheat Bread Variant #58,"Dairy, Bread & Eggs",70.84,12.5,61.98,140,124,4.0,False,0.2,27.2,REVIEW: Underperforming - Bundle or Phase Out
+633,Too Yumm Karare Variant #58,Munchies & Snacks,41.46,40.0,24.88,136,80,4.7,False,0.0,37.9,OPTIMIZE: Throttle Discount to Protect Margin
+634,Real Fruit Power Orange Juice Variant #64,Cold Drinks & Juices,165.08,30.0,115.56,0,52,4.8,True,98.0,43.9,CRITICAL: Urgent Restock & Dark Store Supply Boost
+635,McCain French Fries Crispy Variant #80,Instant & Frozen Food,185.07,20.0,148.06,62,173,4.9,False,0.2,55.9,MAINTAIN: Stable Performance
+636,Colgate Strong Teeth Toothpaste Variant #80,Personal Care,171.67,12.5,150.21,128,161,4.0,False,0.9,37.0,MAINTAIN: Stable Performance
+637,Surf Excel Easy Wash Detergent Powder Variant #107,Cleaning Essentials,184.77,20.0,147.82,0,16,4.7,True,79.9,31.8,CRITICAL: Urgent Restock & Dark Store Supply Boost
+638,Fortune Sunlite Sunflower Oil 1L Variant #107,Home & Kitchen,155.9,0.0,155.9,125,13,4.4,False,0.5,13.4,REVIEW: Underperforming - Bundle or Phase Out
+639,Cerelac Wheat Apple Baby Cereal Variant #128,Baby Care,394.84,30.0,276.39,66,61,4.4,False,0.7,31.8,MAINTAIN: Stable Performance
+640,Mutton Curry Cut Fresh Variant #128,Meat & Seafood,501.27,12.5,438.61,21,97,4.4,False,1.2,39.5,MAINTAIN: Stable Performance
+641,Royal Gala Apple Variant #54,Fruits & Vegetables,320.49,25.0,240.37,15,140,3.7,False,1.0,34.7,MAINTAIN: Stable Performance
+642,White Sandwich Bread Variant #59,"Dairy, Bread & Eggs",38.22,15.0,32.49,0,30,4.6,True,93.8,31.9,CRITICAL: Urgent Restock & Dark Store Supply Boost
+643,Pringles Sour Cream & Onion Variant #59,Munchies & Snacks,169.96,12.5,148.72,64,147,4.6,False,0.0,44.3,MAINTAIN: Stable Performance
+644,Real Fruit Power Orange Juice Variant #65,Cold Drinks & Juices,152.69,5.0,145.06,92,175,4.2,False,0.1,40.7,MAINTAIN: Stable Performance
+645,MTR Ready to Eat Paneer Butter Masala Variant #81,Instant & Frozen Food,139.66,10.0,125.69,130,141,4.9,False,1.0,46.8,MAINTAIN: Stable Performance
+646,Mamaearth Onion Hair Oil Variant #81,Personal Care,498.44,20.0,398.75,84,167,4.2,False,1.1,54.6,MAINTAIN: Stable Performance
+647,Comfort After Wash Fabric Conditioner Variant #108,Cleaning Essentials,340.11,12.5,297.6,55,97,4.9,False,0.9,44.1,MAINTAIN: Stable Performance
+648,Fortune Premium Kachi Ghani Mustard Oil Variant #108,Home & Kitchen,205.95,25.0,154.46,0,157,3.7,True,94.0,43.9,CRITICAL: Urgent Restock & Dark Store Supply Boost
+649,Cerelac Wheat Apple Baby Cereal Variant #130,Baby Care,254.95,15.0,216.71,0,85,3.7,True,98.4,30.0,CRITICAL: Urgent Restock & Dark Store Supply Boost
+650,Mutton Curry Cut Fresh Variant #130,Meat & Seafood,811.46,15.0,689.74,131,29,3.7,False,0.2,12.6,REVIEW: Underperforming - Bundle or Phase Out
+651,Hybrid Potato Variant #55,Fruits & Vegetables,52.45,10.0,47.21,64,81,3.8,False,0.0,16.0,REVIEW: Underperforming - Bundle or Phase Out
+652,Mother Dairy Dahi Variant #60,"Dairy, Bread & Eggs",48.59,12.5,42.52,84,129,4.7,False,0.4,39.0,MAINTAIN: Stable Performance
+653,Haldiram's Bhujia Sev Variant #60,Munchies & Snacks,166.75,5.0,158.41,77,25,4.6,False,0.0,20.2,REVIEW: Underperforming - Bundle or Phase Out
+654,Real Fruit Power Orange Juice Variant #66,Cold Drinks & Juices,202.34,20.0,161.87,112,63,4.6,False,1.0,31.1,MAINTAIN: Stable Performance
+655,Bambino Roasted Vermicelli Variant #82,Instant & Frozen Food,83.68,0.0,83.68,98,139,3.7,False,0.0,22.3,REVIEW: Underperforming - Bundle or Phase Out
+656,Lotus Herbals Sunscreen SPF 50 Variant #82,Personal Care,465.29,10.0,418.76,57,177,4.6,False,1.0,62.2,MAINTAIN: Stable Performance
+657,Harpic Power Plus Toilet Cleaner Variant #110,Cleaning Essentials,231.13,30.0,161.79,130,115,4.0,False,0.0,33.2,OPTIMIZE: Throttle Discount to Protect Margin
+658,Tata Salt Vacuum Evaporated Variant #110,Home & Kitchen,30.13,10.0,27.12,122,145,4.2,False,0.1,31.9,MAINTAIN: Stable Performance
+659,Cerelac Wheat Apple Baby Cereal Variant #132,Baby Care,244.97,40.0,146.98,34,148,3.9,False,1.0,39.7,MAINTAIN: Stable Performance
+660,Mutton Curry Cut Fresh Variant #132,Meat & Seafood,635.27,12.5,555.86,135,23,4.0,False,0.8,14.2,REVIEW: Underperforming - Bundle or Phase Out
+661,Fresh Organic Onion Variant #56,Fruits & Vegetables,82.58,5.0,78.45,0,98,4.1,True,95.9,32.8,CRITICAL: Urgent Restock & Dark Store Supply Boost
+662,Amul Butter Pasteurized Variant #61,"Dairy, Bread & Eggs",61.47,0.0,61.47,44,164,3.9,False,0.0,28.7,REVIEW: Underperforming - Bundle or Phase Out
+663,Doritos Cheese Nachos Variant #61,Munchies & Snacks,41.57,12.5,36.37,96,33,4.6,False,0.6,22.5,REVIEW: Underperforming - Bundle or Phase Out
+664,Real Fruit Power Orange Juice Variant #67,Cold Drinks & Juices,135.82,10.0,122.24,74,33,4.1,False,0.0,14.2,REVIEW: Underperforming - Bundle or Phase Out
+665,Maggi 2-Minute Masala Noodles 4-Pack Variant #84,Instant & Frozen Food,76.83,20.0,61.46,138,144,4.3,False,0.2,37.2,MAINTAIN: Stable Performance
+666,Nivea Soft Moisturizing Cream Variant #84,Personal Care,235.45,30.0,164.81,37,101,4.4,False,1.0,37.5,MAINTAIN: Stable Performance
+667,Surf Excel Easy Wash Detergent Powder Variant #112,Cleaning Essentials,214.96,0.0,214.96,16,163,4.0,False,2.5,37.3,MAINTAIN: Stable Performance
+668,Fortune Sunlite Sunflower Oil 1L Variant #112,Home & Kitchen,196.96,0.0,196.96,0,174,4.7,True,97.5,59.8,CRITICAL: Urgent Restock & Dark Store Supply Boost
+669,Cerelac Wheat Apple Baby Cereal Variant #134,Baby Care,359.69,5.0,341.71,0,64,4.9,True,97.4,45.3,CRITICAL: Urgent Restock & Dark Store Supply Boost
+670,Mutton Curry Cut Fresh Variant #134,Meat & Seafood,682.03,5.0,647.93,125,52,3.9,False,0.6,20.4,REVIEW: Underperforming - Bundle or Phase Out
+671,Fresh Garlic Pack Variant #56,Fruits & Vegetables,118.14,40.0,70.88,6,140,4.1,False,5.9,39.2,MAINTAIN: Stable Performance
+672,Amul Taaza Fresh Toned Milk Variant #62,"Dairy, Bread & Eggs",34.29,10.0,30.86,0,95,4.5,True,98.7,39.3,CRITICAL: Urgent Restock & Dark Store Supply Boost
+673,Kurkure Masala Munch Variant #62,Munchies & Snacks,19.31,40.0,11.59,16,104,4.8,False,4.2,43.2,MAINTAIN: Stable Performance
+674,Real Fruit Power Orange Juice Variant #68,Cold Drinks & Juices,191.86,0.0,191.86,72,92,4.8,False,0.2,35.5,MAINTAIN: Stable Performance
+675,McCain French Fries Crispy Variant #85,Instant & Frozen Food,188.98,5.0,179.53,134,111,4.0,False,0.1,26.8,REVIEW: Underperforming - Bundle or Phase Out
+676,Colgate Strong Teeth Toothpaste Variant #85,Personal Care,113.37,15.0,96.36,85,57,4.5,False,0.7,26.0,REVIEW: Underperforming - Bundle or Phase Out
+677,Comfort After Wash Fabric Conditioner Variant #113,Cleaning Essentials,313.75,12.5,274.53,80,115,4.9,False,0.2,47.4,MAINTAIN: Stable Performance
+678,Fortune Premium Kachi Ghani Mustard Oil Variant #113,Home & Kitchen,274.36,10.0,246.92,41,147,4.3,False,0.1,42.6,MAINTAIN: Stable Performance
+679,Cerelac Wheat Apple Baby Cereal Variant #136,Baby Care,371.53,10.0,334.38,38,110,4.9,False,0.2,47.4,MAINTAIN: Stable Performance
+680,Mutton Curry Cut Fresh Variant #136,Meat & Seafood,597.28,15.0,507.69,49,52,3.7,False,0.8,17.7,REVIEW: Underperforming - Bundle or Phase Out
+681,Coriander / Dhania Bundle Variant #57,Fruits & Vegetables,44.71,15.0,38.0,60,64,4.5,False,1.3,26.3,REVIEW: Underperforming - Bundle or Phase Out
+682,Nutralite Garlic Butter Spread Variant #62,"Dairy, Bread & Eggs",68.35,30.0,47.84,0,171,4.1,True,92.4,49.3,CRITICAL: Urgent Restock & Dark Store Supply Boost
+683,Lays Potato Chips India's Magic Masala Variant #63,Munchies & Snacks,27.93,30.0,19.55,42,13,4.2,False,0.8,17.1,REVIEW: Underperforming - Bundle or Phase Out
+684,Real Fruit Power Orange Juice Variant #69,Cold Drinks & Juices,206.94,15.0,175.9,57,57,3.8,False,0.0,15.5,REVIEW: Underperforming - Bundle or Phase Out
+685,MTR Ready to Eat Paneer Butter Masala Variant #86,Instant & Frozen Food,231.84,30.0,162.29,126,122,4.8,False,2.9,48.2,OPTIMIZE: Throttle Discount to Protect Margin
+686,Mamaearth Onion Hair Oil Variant #86,Personal Care,493.58,0.0,493.58,98,161,4.8,False,1.5,62.2,MAINTAIN: Stable Performance
+687,Harpic Power Plus Toilet Cleaner Variant #115,Cleaning Essentials,258.08,40.0,154.85,10,120,4.2,False,0.0,39.8,MAINTAIN: Stable Performance
+688,Tata Salt Vacuum Evaporated Variant #115,Home & Kitchen,39.6,12.5,34.65,102,137,4.6,False,1.1,38.3,MAINTAIN: Stable Performance
+689,Cerelac Wheat Apple Baby Cereal Variant #138,Baby Care,420.04,12.5,367.54,102,123,3.9,False,1.3,35.6,MAINTAIN: Stable Performance
+690,Mutton Curry Cut Fresh Variant #138,Meat & Seafood,593.6,0.0,593.6,37,28,4.6,False,0.2,22.8,REVIEW: Underperforming - Bundle or Phase Out
+691,Fresh Lemon 250g Variant #58,Fruits & Vegetables,39.56,40.0,23.74,0,120,3.7,True,97.4,36.9,CRITICAL: Urgent Restock & Dark Store Supply Boost
+692,Epigamia Greek Yogurt Blueberries Variant #63,"Dairy, Bread & Eggs",78.23,12.5,68.45,24,171,4.8,False,1.6,48.5,MAINTAIN: Stable Performance
+693,Haldiram's Soan Papdi Box Variant #63,Munchies & Snacks,244.36,5.0,232.14,0,167,4.1,True,94.0,50.9,CRITICAL: Urgent Restock & Dark Store Supply Boost
+694,Real Fruit Power Orange Juice Variant #70,Cold Drinks & Juices,163.33,25.0,122.5,131,101,4.4,False,0.0,34.9,MAINTAIN: Stable Performance
+695,Bambino Roasted Vermicelli Variant #87,Instant & Frozen Food,49.84,10.0,44.86,39,50,4.6,False,0.3,24.5,REVIEW: Underperforming - Bundle or Phase Out
+696,Lotus Herbals Sunscreen SPF 50 Variant #87,Personal Care,330.19,15.0,280.66,115,35,4.8,False,0.4,29.0,REVIEW: Underperforming - Bundle or Phase Out
+697,Surf Excel Easy Wash Detergent Powder Variant #117,Cleaning Essentials,250.29,0.0,250.29,65,132,4.7,False,0.5,43.8,MAINTAIN: Stable Performance
+698,Fortune Sunlite Sunflower Oil 1L Variant #117,Home & Kitchen,206.58,0.0,206.58,127,155,4.5,False,0.2,43.4,MAINTAIN: Stable Performance
+699,Cerelac Wheat Apple Baby Cereal Variant #140,Baby Care,318.52,30.0,222.96,0,67,4.8,True,97.3,48.4,CRITICAL: Urgent Restock & Dark Store Supply Boost
+700,Mutton Curry Cut Fresh Variant #140,Meat & Seafood,586.86,40.0,352.12,54,42,3.8,False,0.1,20.9,REVIEW: Underperforming - Bundle or Phase Out
+701,Royal Gala Apple Variant #59,Fruits & Vegetables,229.75,10.0,206.78,77,17,3.8,False,0.2,6.8,REVIEW: Underperforming - Bundle or Phase Out
+702,Nestle A+ Slim Milk Variant #64,"Dairy, Bread & Eggs",134.61,10.0,121.15,46,14,3.8,False,0.0,5.9,REVIEW: Underperforming - Bundle or Phase Out
+703,Makaroo Roasted Makhana Salted Variant #64,Munchies & Snacks,151.43,20.0,121.14,18,79,4.3,False,0.0,28.1,REVIEW: Underperforming - Bundle or Phase Out
+704,Real Fruit Power Orange Juice Variant #71,Cold Drinks & Juices,123.96,15.0,105.37,106,58,4.4,False,0.0,24.6,REVIEW: Underperforming - Bundle or Phase Out
+705,Maggi 2-Minute Masala Noodles 4-Pack Variant #89,Instant & Frozen Food,59.6,40.0,35.76,124,114,4.4,False,0.8,38.4,OPTIMIZE: Throttle Discount to Protect Margin
+706,Nivea Soft Moisturizing Cream Variant #89,Personal Care,245.17,40.0,147.1,91,138,4.6,False,0.2,49.5,OPTIMIZE: Throttle Discount to Protect Margin
+707,Comfort After Wash Fabric Conditioner Variant #118,Cleaning Essentials,298.59,10.0,268.73,60,54,3.7,False,0.0,13.4,REVIEW: Underperforming - Bundle or Phase Out
+708,Fortune Premium Kachi Ghani Mustard Oil Variant #118,Home & Kitchen,151.11,5.0,143.55,54,110,3.8,False,0.7,22.2,REVIEW: Underperforming - Bundle or Phase Out
+709,Cerelac Wheat Apple Baby Cereal Variant #142,Baby Care,297.76,12.5,260.54,0,70,4.6,True,96.7,42.0,CRITICAL: Urgent Restock & Dark Store Supply Boost
+710,Mutton Curry Cut Fresh Variant #142,Meat & Seafood,599.11,40.0,359.47,2,92,4.2,False,10.0,40.7,MAINTAIN: Stable Performance
+711,Hybrid Potato Variant #60,Fruits & Vegetables,59.91,0.0,59.91,50,177,4.3,False,0.1,37.4,MAINTAIN: Stable Performance
+712,Amul Processed Cheese Slices Variant #65,"Dairy, Bread & Eggs",181.14,0.0,181.14,124,142,4.8,False,0.5,44.9,MAINTAIN: Stable Performance
+713,Act II Butter Microwave Popcorn Variant #65,Munchies & Snacks,61.81,25.0,46.36,15,149,4.6,False,0.0,43.7,MAINTAIN: Stable Performance
+714,Real Fruit Power Orange Juice Variant #72,Cold Drinks & Juices,142.92,40.0,85.75,0,95,3.8,True,96.2,36.3,CRITICAL: Urgent Restock & Dark Store Supply Boost
+715,McCain French Fries Crispy Variant #90,Instant & Frozen Food,135.68,0.0,135.68,97,151,4.4,False,0.0,38.0,MAINTAIN: Stable Performance
+716,Colgate Strong Teeth Toothpaste Variant #90,Personal Care,116.4,5.0,110.58,79,13,4.0,False,1.3,7.9,REVIEW: Underperforming - Bundle or Phase Out
+717,Harpic Power Plus Toilet Cleaner Variant #120,Cleaning Essentials,185.06,12.5,161.93,78,49,3.8,False,0.5,13.2,REVIEW: Underperforming - Bundle or Phase Out
+718,Tata Salt Vacuum Evaporated Variant #120,Home & Kitchen,37.78,12.5,33.06,114,128,4.8,False,0.2,40.2,MAINTAIN: Stable Performance
+719,Cerelac Wheat Apple Baby Cereal Variant #144,Baby Care,258.74,20.0,206.99,135,41,4.6,False,0.5,27.5,REVIEW: Underperforming - Bundle or Phase Out
+720,Mutton Curry Cut Fresh Variant #144,Meat & Seafood,512.58,40.0,307.55,34,122,4.2,False,1.0,45.3,MAINTAIN: Stable Performance
+721,Fresh Organic Onion Variant #61,Fruits & Vegetables,105.4,5.0,100.13,0,90,4.3,True,98.2,35.6,CRITICAL: Urgent Restock & Dark Store Supply Boost
+722,Amul Malai Paneer Block Variant #66,"Dairy, Bread & Eggs",91.55,40.0,54.93,80,168,4.8,False,0.7,54.2,OPTIMIZE: Throttle Discount to Protect Margin
+723,NutriChoice Digestive Biscuits Variant #66,Munchies & Snacks,87.09,12.5,76.2,137,176,3.8,False,0.0,32.8,MAINTAIN: Stable Performance
+724,Real Fruit Power Orange Juice Variant #73,Cold Drinks & Juices,126.63,15.0,107.64,0,57,4.4,True,99.0,34.4,CRITICAL: Urgent Restock & Dark Store Supply Boost
+725,MTR Ready to Eat Paneer Butter Masala Variant #91,Instant & Frozen Food,189.53,15.0,161.1,73,48,3.8,False,1.0,13.7,REVIEW: Underperforming - Bundle or Phase Out
+726,Mamaearth Onion Hair Oil Variant #91,Personal Care,551.95,20.0,441.56,13,125,4.8,False,1.2,55.5,MAINTAIN: Stable Performance
+727,Surf Excel Easy Wash Detergent Powder Variant #122,Cleaning Essentials,142.0,25.0,106.5,0,50,4.5,True,92.5,36.7,CRITICAL: Urgent Restock & Dark Store Supply Boost
+728,Fortune Sunlite Sunflower Oil 1L Variant #122,Home & Kitchen,249.18,30.0,174.43,80,176,4.7,False,2.5,57.1,OPTIMIZE: Throttle Discount to Protect Margin
+729,Cerelac Wheat Apple Baby Cereal Variant #146,Baby Care,243.67,30.0,170.57,24,29,4.2,False,0.1,20.6,REVIEW: Underperforming - Bundle or Phase Out
+730,Mutton Curry Cut Fresh Variant #146,Meat & Seafood,754.69,30.0,528.28,58,98,4.2,False,1.2,43.2,MAINTAIN: Stable Performance
+731,Fresh Garlic Pack Variant #61,Fruits & Vegetables,103.18,20.0,82.54,84,12,3.8,False,0.1,7.9,REVIEW: Underperforming - Bundle or Phase Out
+732,Farm Fresh Eggs 6 Pack Variant #67,"Dairy, Bread & Eggs",57.14,30.0,40.0,44,159,4.4,False,0.2,42.9,MAINTAIN: Stable Performance
+733,Bisk Farm Salted Biscuits Variant #67,Munchies & Snacks,52.0,25.0,39.0,28,82,4.3,False,0.8,28.2,REVIEW: Underperforming - Bundle or Phase Out
+734,Real Fruit Power Orange Juice Variant #74,Cold Drinks & Juices,151.28,25.0,113.46,63,128,4.2,False,0.0,36.1,MAINTAIN: Stable Performance
+735,Bambino Roasted Vermicelli Variant #92,Instant & Frozen Food,62.31,25.0,46.73,112,144,4.5,False,0.2,41.3,MAINTAIN: Stable Performance
+736,Lotus Herbals Sunscreen SPF 50 Variant #92,Personal Care,363.86,5.0,345.67,125,88,4.4,False,0.8,33.0,MAINTAIN: Stable Performance
+737,Comfort After Wash Fabric Conditioner Variant #123,Cleaning Essentials,357.61,10.0,321.85,104,180,4.7,False,3.4,60.1,MAINTAIN: Stable Performance
+738,Fortune Premium Kachi Ghani Mustard Oil Variant #123,Home & Kitchen,247.89,25.0,185.92,16,40,4.8,False,0.5,31.6,MAINTAIN: Stable Performance
+739,Cerelac Wheat Apple Baby Cereal Variant #148,Baby Care,408.2,0.0,408.2,39,104,4.4,False,1.2,37.4,MAINTAIN: Stable Performance
+740,Mutton Curry Cut Fresh Variant #148,Meat & Seafood,656.68,12.5,574.59,82,116,4.6,False,0.4,52.0,MAINTAIN: Stable Performance
+741,Coriander / Dhania Bundle Variant #62,Fruits & Vegetables,43.22,5.0,41.06,131,80,3.8,False,0.2,14.5,REVIEW: Underperforming - Bundle or Phase Out
+742,Brown Wheat Bread Variant #68,"Dairy, Bread & Eggs",78.69,0.0,78.69,0,33,4.7,True,97.9,31.1,CRITICAL: Urgent Restock & Dark Store Supply Boost
+743,Too Yumm Karare Variant #68,Munchies & Snacks,42.18,12.5,36.91,101,102,4.2,False,0.2,26.3,REVIEW: Underperforming - Bundle or Phase Out
+744,Real Fruit Power Orange Juice Variant #75,Cold Drinks & Juices,154.65,12.5,135.32,122,147,4.2,False,0.0,37.1,MAINTAIN: Stable Performance
+745,Maggi 2-Minute Masala Noodles 4-Pack Variant #94,Instant & Frozen Food,98.41,25.0,73.81,33,23,4.5,False,0.3,22.6,REVIEW: Underperforming - Bundle or Phase Out
+746,Nivea Soft Moisturizing Cream Variant #94,Personal Care,216.19,30.0,151.33,35,169,4.7,False,0.2,54.5,MAINTAIN: Stable Performance
+747,Harpic Power Plus Toilet Cleaner Variant #125,Cleaning Essentials,301.45,25.0,226.09,117,146,4.7,False,1.3,52.1,MAINTAIN: Stable Performance
+748,Tata Salt Vacuum Evaporated Variant #125,Home & Kitchen,29.94,12.5,26.2,2,65,4.6,False,11.0,28.2,REVIEW: Underperforming - Bundle or Phase Out
+749,Cerelac Wheat Apple Baby Cereal Variant #150,Baby Care,281.72,40.0,169.03,9,99,3.8,False,1.8,29.8,REVIEW: Underperforming - Bundle or Phase Out
+750,Mutton Curry Cut Fresh Variant #150,Meat & Seafood,670.87,5.0,637.33,135,137,3.8,False,0.2,45.4,MAINTAIN: Stable Performance
+751,Fresh Lemon 250g Variant #63,Fruits & Vegetables,64.03,5.0,60.83,20,161,3.8,False,0.8,27.9,REVIEW: Underperforming - Bundle or Phase Out
+752,White Sandwich Bread Variant #69,"Dairy, Bread & Eggs",46.82,0.0,46.82,132,112,4.1,False,0.2,23.4,REVIEW: Underperforming - Bundle or Phase Out
+753,Pringles Sour Cream & Onion Variant #69,Munchies & Snacks,215.24,15.0,182.95,10,149,4.0,False,1.8,36.8,MAINTAIN: Stable Performance
+754,Real Fruit Power Orange Juice Variant #76,Cold Drinks & Juices,173.67,10.0,156.3,75,78,4.3,False,0.0,26.2,REVIEW: Underperforming - Bundle or Phase Out
+755,McCain French Fries Crispy Variant #95,Instant & Frozen Food,133.32,5.0,126.65,72,162,4.0,False,0.0,34.2,MAINTAIN: Stable Performance
+756,Colgate Strong Teeth Toothpaste Variant #95,Personal Care,175.06,0.0,175.06,45,173,4.2,False,0.9,40.6,MAINTAIN: Stable Performance
+757,Surf Excel Easy Wash Detergent Powder Variant #127,Cleaning Essentials,232.13,15.0,197.31,61,140,4.7,False,0.1,47.1,MAINTAIN: Stable Performance
+758,Fortune Sunlite Sunflower Oil 1L Variant #127,Home & Kitchen,182.0,5.0,172.9,40,103,4.0,False,0.1,25.0,REVIEW: Underperforming - Bundle or Phase Out
+759,Cerelac Wheat Apple Baby Cereal Variant #152,Baby Care,315.82,10.0,284.24,89,34,3.8,False,1.1,11.0,REVIEW: Underperforming - Bundle or Phase Out
+760,Mutton Curry Cut Fresh Variant #152,Meat & Seafood,663.64,30.0,464.55,137,179,4.5,False,0.3,68.2,OPTIMIZE: Throttle Discount to Protect Margin
+761,Royal Gala Apple Variant #64,Fruits & Vegetables,249.09,10.0,224.18,112,119,4.2,False,0.3,34.3,MAINTAIN: Stable Performance
+762,Mother Dairy Dahi Variant #70,"Dairy, Bread & Eggs",45.94,40.0,27.56,11,115,4.4,False,2.7,38.5,MAINTAIN: Stable Performance
+763,Haldiram's Bhujia Sev Variant #70,Munchies & Snacks,163.34,15.0,138.84,69,172,4.4,False,0.0,45.7,MAINTAIN: Stable Performance
+764,Real Fruit Power Orange Juice Variant #77,Cold Drinks & Juices,157.19,12.5,137.54,50,178,4.5,False,0.2,47.8,MAINTAIN: Stable Performance
+765,MTR Ready to Eat Paneer Butter Masala Variant #96,Instant & Frozen Food,148.15,40.0,88.89,0,8,4.2,True,93.4,28.3,CRITICAL: Urgent Restock & Dark Store Supply Boost
+766,Mamaearth Onion Hair Oil Variant #96,Personal Care,524.29,30.0,367.0,73,13,3.7,False,0.2,9.9,OPTIMIZE: Throttle Discount to Protect Margin
+767,Comfort After Wash Fabric Conditioner Variant #128,Cleaning Essentials,224.73,12.5,196.64,32,27,4.7,False,0.2,24.4,REVIEW: Underperforming - Bundle or Phase Out
+768,Fortune Premium Kachi Ghani Mustard Oil Variant #128,Home & Kitchen,164.82,10.0,148.34,48,124,4.5,False,0.3,37.8,MAINTAIN: Stable Performance
+769,Cerelac Wheat Apple Baby Cereal Variant #154,Baby Care,243.1,30.0,170.17,71,70,3.9,False,1.0,23.4,OPTIMIZE: Throttle Discount to Protect Margin
+770,Mutton Curry Cut Fresh Variant #154,Meat & Seafood,502.56,0.0,502.56,86,72,3.9,False,1.2,22.8,REVIEW: Underperforming - Bundle or Phase Out
+771,Hybrid Potato Variant #65,Fruits & Vegetables,42.43,12.5,37.13,46,32,3.9,False,0.0,10.6,REVIEW: Underperforming - Bundle or Phase Out
+772,Amul Butter Pasteurized Variant #71,"Dairy, Bread & Eggs",80.29,12.5,70.25,28,31,3.7,False,0.9,7.5,REVIEW: Underperforming - Bundle or Phase Out
+773,Doritos Cheese Nachos Variant #71,Munchies & Snacks,42.46,15.0,36.09,5,172,4.5,False,6.7,43.3,MAINTAIN: Stable Performance
+774,Real Fruit Power Orange Juice Variant #78,Cold Drinks & Juices,203.42,25.0,152.56,85,136,4.5,False,0.2,43.9,MAINTAIN: Stable Performance
+775,Bambino Roasted Vermicelli Variant #97,Instant & Frozen Food,80.38,30.0,56.27,18,5,4.2,False,3.3,16.2,REVIEW: Underperforming - Bundle or Phase Out
+776,Lotus Herbals Sunscreen SPF 50 Variant #97,Personal Care,506.58,30.0,354.61,0,90,4.5,True,95.8,51.2,CRITICAL: Urgent Restock & Dark Store Supply Boost
+777,Harpic Power Plus Toilet Cleaner Variant #130,Cleaning Essentials,232.29,5.0,220.68,88,79,4.5,False,0.5,29.9,REVIEW: Underperforming - Bundle or Phase Out
+778,Tata Salt Vacuum Evaporated Variant #130,Home & Kitchen,25.86,0.0,25.86,49,32,4.5,False,1.8,17.6,REVIEW: Underperforming - Bundle or Phase Out
+779,Cerelac Wheat Apple Baby Cereal Variant #156,Baby Care,299.67,5.0,284.69,113,14,3.9,False,0.1,6.9,REVIEW: Underperforming - Bundle or Phase Out
+780,Mutton Curry Cut Fresh Variant #156,Meat & Seafood,769.25,12.5,673.09,17,132,4.3,False,0.2,55.3,MAINTAIN: Stable Performance
+781,Fresh Organic Onion Variant #66,Fruits & Vegetables,103.8,30.0,72.66,5,19,4.1,False,0.8,16.6,REVIEW: Underperforming - Bundle or Phase Out
+782,Amul Taaza Fresh Toned Milk Variant #72,"Dairy, Bread & Eggs",39.14,25.0,29.36,0,178,4.7,True,96.0,58.6,CRITICAL: Urgent Restock & Dark Store Supply Boost
+783,Kurkure Masala Munch Variant #72,Munchies & Snacks,23.51,12.5,20.57,10,172,3.7,False,7.5,28.7,REVIEW: Underperforming - Bundle or Phase Out
+784,Real Fruit Power Orange Juice Variant #79,Cold Drinks & Juices,200.9,0.0,200.9,34,166,3.8,False,0.0,33.7,MAINTAIN: Stable Performance
+785,Maggi 2-Minute Masala Noodles 4-Pack Variant #99,Instant & Frozen Food,69.03,5.0,65.58,44,32,3.8,False,0.1,7.3,REVIEW: Underperforming - Bundle or Phase Out
+786,Nivea Soft Moisturizing Cream Variant #99,Personal Care,291.96,12.5,255.46,0,91,4.7,True,97.1,48.0,CRITICAL: Urgent Restock & Dark Store Supply Boost
+787,Surf Excel Easy Wash Detergent Powder Variant #132,Cleaning Essentials,252.88,25.0,189.66,140,59,4.6,False,1.0,32.1,MAINTAIN: Stable Performance
+788,Fortune Sunlite Sunflower Oil 1L Variant #132,Home & Kitchen,212.65,20.0,170.12,0,111,3.9,True,97.4,38.3,CRITICAL: Urgent Restock & Dark Store Supply Boost
+789,Cerelac Wheat Apple Baby Cereal Variant #158,Baby Care,301.8,10.0,271.62,11,166,4.4,False,3.3,49.7,MAINTAIN: Stable Performance
+790,Mutton Curry Cut Fresh Variant #158,Meat & Seafood,793.17,0.0,793.17,21,50,4.8,False,1.4,35.6,MAINTAIN: Stable Performance
+791,Fresh Garlic Pack Variant #66,Fruits & Vegetables,103.58,15.0,88.04,122,57,3.9,False,0.1,15.9,REVIEW: Underperforming - Bundle or Phase Out
+792,Nutralite Garlic Butter Spread Variant #72,"Dairy, Bread & Eggs",64.33,30.0,45.03,45,157,3.9,False,1.7,34.6,MAINTAIN: Stable Performance
+793,Lays Potato Chips India's Magic Masala Variant #73,Munchies & Snacks,23.0,5.0,21.85,78,6,4.4,False,0.8,13.1,REVIEW: Underperforming - Bundle or Phase Out
+794,Real Fruit Power Orange Juice Variant #80,Cold Drinks & Juices,130.81,40.0,78.49,93,123,4.6,False,0.0,44.4,OPTIMIZE: Throttle Discount to Protect Margin
+795,McCain French Fries Crispy Variant #100,Instant & Frozen Food,189.23,15.0,160.85,0,180,4.7,True,97.3,62.9,CRITICAL: Urgent Restock & Dark Store Supply Boost
+796,Colgate Strong Teeth Toothpaste Variant #100,Personal Care,179.75,30.0,125.82,12,77,4.0,False,0.9,25.5,REVIEW: Underperforming - Bundle or Phase Out
+797,Comfort After Wash Fabric Conditioner Variant #133,Cleaning Essentials,253.75,30.0,177.62,0,45,4.6,True,98.2,40.2,CRITICAL: Urgent Restock & Dark Store Supply Boost
+798,Fortune Premium Kachi Ghani Mustard Oil Variant #133,Home & Kitchen,210.82,5.0,200.28,0,156,4.4,True,97.4,52.6,CRITICAL: Urgent Restock & Dark Store Supply Boost
+799,Cerelac Wheat Apple Baby Cereal Variant #160,Baby Care,311.6,20.0,249.28,29,30,4.0,False,0.3,15.6,REVIEW: Underperforming - Bundle or Phase Out
+800,Mutton Curry Cut Fresh Variant #160,Meat & Seafood,642.4,12.5,562.1,57,154,4.3,False,0.1,57.8,MAINTAIN: Stable Performance
+801,Coriander / Dhania Bundle Variant #67,Fruits & Vegetables,42.7,10.0,38.43,117,100,3.9,False,1.0,20.5,REVIEW: Underperforming - Bundle or Phase Out
+802,Epigamia Greek Yogurt Blueberries Variant #73,"Dairy, Bread & Eggs",91.27,20.0,73.02,52,13,4.5,False,1.6,19.9,REVIEW: Underperforming - Bundle or Phase Out
+803,Haldiram's Soan Papdi Box Variant #73,Munchies & Snacks,151.52,10.0,136.37,0,112,3.9,True,97.4,35.0,CRITICAL: Urgent Restock & Dark Store Supply Boost
+804,Real Fruit Power Orange Juice Variant #81,Cold Drinks & Juices,145.67,15.0,123.82,44,27,4.2,False,0.2,16.1,REVIEW: Underperforming - Bundle or Phase Out
+805,MTR Ready to Eat Paneer Butter Masala Variant #101,Instant & Frozen Food,186.44,12.5,163.13,119,114,4.6,False,0.3,38.7,MAINTAIN: Stable Performance
+806,Mamaearth Onion Hair Oil Variant #101,Personal Care,436.72,20.0,349.38,57,151,4.8,False,0.3,58.4,MAINTAIN: Stable Performance
+807,Harpic Power Plus Toilet Cleaner Variant #135,Cleaning Essentials,234.87,0.0,234.87,0,113,4.3,True,98.8,42.5,CRITICAL: Urgent Restock & Dark Store Supply Boost
+808,Tata Salt Vacuum Evaporated Variant #135,Home & Kitchen,31.79,5.0,30.2,62,109,4.8,False,0.0,35.3,MAINTAIN: Stable Performance
+809,Cerelac Wheat Apple Baby Cereal Variant #162,Baby Care,254.48,15.0,216.31,24,176,4.1,False,0.1,45.1,MAINTAIN: Stable Performance
+810,Mutton Curry Cut Fresh Variant #162,Meat & Seafood,762.46,0.0,762.46,119,52,4.6,False,0.3,32.4,MAINTAIN: Stable Performance
+811,Fresh Lemon 250g Variant #68,Fruits & Vegetables,47.67,30.0,33.37,1,103,4.8,False,29.0,43.6,MAINTAIN: Stable Performance
+812,Nestle A+ Slim Milk Variant #74,"Dairy, Bread & Eggs",92.97,0.0,92.97,70,180,3.8,False,1.7,31.3,MAINTAIN: Stable Performance
+813,Makaroo Roasted Makhana Salted Variant #74,Munchies & Snacks,212.49,0.0,212.49,94,103,4.1,False,0.3,26.6,REVIEW: Underperforming - Bundle or Phase Out
+814,Real Fruit Power Orange Juice Variant #82,Cold Drinks & Juices,172.68,20.0,138.14,18,40,4.9,False,1.0,31.6,MAINTAIN: Stable Performance
+815,Bambino Roasted Vermicelli Variant #102,Instant & Frozen Food,58.02,5.0,55.12,54,95,4.8,False,0.2,33.8,MAINTAIN: Stable Performance
+816,Lotus Herbals Sunscreen SPF 50 Variant #102,Personal Care,455.24,25.0,341.43,17,120,4.3,False,0.2,43.7,MAINTAIN: Stable Performance
+817,Surf Excel Easy Wash Detergent Powder Variant #137,Cleaning Essentials,198.68,5.0,188.75,137,120,4.4,False,0.1,35.4,MAINTAIN: Stable Performance
+818,Fortune Sunlite Sunflower Oil 1L Variant #137,Home & Kitchen,237.99,5.0,226.09,118,105,4.8,False,0.3,40.3,MAINTAIN: Stable Performance
+819,Cerelac Wheat Apple Baby Cereal Variant #164,Baby Care,285.53,5.0,271.25,0,42,4.3,True,93.1,28.9,CRITICAL: Urgent Restock & Dark Store Supply Boost
+820,Mutton Curry Cut Fresh Variant #164,Meat & Seafood,833.37,40.0,500.02,6,179,4.3,False,3.6,69.4,HIGH PRIORITY: Emergency Reorder Trigger
+821,Royal Gala Apple Variant #69,Fruits & Vegetables,196.33,20.0,157.06,6,21,3.7,False,1.8,8.3,REVIEW: Underperforming - Bundle or Phase Out
+822,Amul Processed Cheese Slices Variant #75,"Dairy, Bread & Eggs",217.82,40.0,130.69,106,172,4.5,False,0.7,53.3,OPTIMIZE: Throttle Discount to Protect Margin
+823,Act II Butter Microwave Popcorn Variant #75,Munchies & Snacks,56.56,40.0,33.94,114,150,3.9,False,1.7,35.6,OPTIMIZE: Throttle Discount to Protect Margin
+824,Real Fruit Power Orange Juice Variant #83,Cold Drinks & Juices,189.36,10.0,170.42,59,78,4.6,False,0.2,31.5,MAINTAIN: Stable Performance
+825,Maggi 2-Minute Masala Noodles 4-Pack Variant #104,Instant & Frozen Food,56.65,20.0,45.32,43,142,4.0,False,0.0,31.3,MAINTAIN: Stable Performance
+826,Nivea Soft Moisturizing Cream Variant #104,Personal Care,355.5,10.0,319.95,30,152,3.9,False,1.0,40.0,MAINTAIN: Stable Performance
+827,Comfort After Wash Fabric Conditioner Variant #138,Cleaning Essentials,255.39,10.0,229.85,9,93,3.9,False,3.3,24.5,REVIEW: Underperforming - Bundle or Phase Out
+828,Fortune Premium Kachi Ghani Mustard Oil Variant #138,Home & Kitchen,206.07,10.0,185.46,32,132,4.6,False,0.5,42.3,MAINTAIN: Stable Performance
+829,Cerelac Wheat Apple Baby Cereal Variant #166,Baby Care,417.08,20.0,333.66,140,170,4.5,False,0.3,57.2,MAINTAIN: Stable Performance
+830,Mutton Curry Cut Fresh Variant #166,Meat & Seafood,667.73,15.0,567.57,38,91,4.5,False,0.2,43.3,MAINTAIN: Stable Performance
+831,Hybrid Potato Variant #70,Fruits & Vegetables,65.61,0.0,65.61,0,83,3.7,True,99.0,22.5,CRITICAL: Urgent Restock & Dark Store Supply Boost
+832,Amul Malai Paneer Block Variant #76,"Dairy, Bread & Eggs",135.55,12.5,118.61,24,160,4.5,False,0.8,43.8,MAINTAIN: Stable Performance
+833,NutriChoice Digestive Biscuits Variant #76,Munchies & Snacks,102.71,12.5,89.87,72,26,4.3,False,0.5,16.8,REVIEW: Underperforming - Bundle or Phase Out
+834,Real Fruit Power Orange Juice Variant #84,Cold Drinks & Juices,155.65,5.0,147.87,101,86,4.4,False,0.1,27.9,REVIEW: Underperforming - Bundle or Phase Out
+835,McCain French Fries Crispy Variant #105,Instant & Frozen Food,173.71,0.0,173.71,93,114,4.1,False,0.0,27.6,REVIEW: Underperforming - Bundle or Phase Out
+836,Colgate Strong Teeth Toothpaste Variant #105,Personal Care,132.62,15.0,112.73,79,60,4.6,False,0.3,28.4,REVIEW: Underperforming - Bundle or Phase Out
+837,Harpic Power Plus Toilet Cleaner Variant #140,Cleaning Essentials,238.86,25.0,179.15,74,111,3.9,False,0.0,30.1,MAINTAIN: Stable Performance
+838,Tata Salt Vacuum Evaporated Variant #140,Home & Kitchen,33.91,5.0,32.21,78,21,4.8,False,1.3,22.2,REVIEW: Underperforming - Bundle or Phase Out
+839,Cerelac Wheat Apple Baby Cereal Variant #168,Baby Care,345.84,25.0,259.38,0,111,3.9,True,99.0,42.4,CRITICAL: Urgent Restock & Dark Store Supply Boost
+840,Mutton Curry Cut Fresh Variant #168,Meat & Seafood,662.86,10.0,596.57,98,15,4.7,False,0.2,23.0,REVIEW: Underperforming - Bundle or Phase Out
+841,Fresh Organic Onion Variant #71,Fruits & Vegetables,75.85,15.0,64.47,119,5,3.9,False,1.7,7.3,REVIEW: Underperforming - Bundle or Phase Out
+842,Farm Fresh Eggs 6 Pack Variant #77,"Dairy, Bread & Eggs",65.66,30.0,45.96,0,111,3.9,True,94.0,36.7,CRITICAL: Urgent Restock & Dark Store Supply Boost
+843,Bisk Farm Salted Biscuits Variant #77,Munchies & Snacks,64.56,12.5,56.49,0,22,4.4,True,95.3,27.1,CRITICAL: Urgent Restock & Dark Store Supply Boost
+844,Real Fruit Power Orange Juice Variant #85,Cold Drinks & Juices,147.45,30.0,103.21,67,35,4.1,False,0.0,19.4,REVIEW: Underperforming - Bundle or Phase Out
+845,MTR Ready to Eat Paneer Butter Masala Variant #106,Instant & Frozen Food,210.09,0.0,210.09,42,42,4.1,False,0.2,14.3,REVIEW: Underperforming - Bundle or Phase Out
+846,Mamaearth Onion Hair Oil Variant #106,Personal Care,635.26,10.0,571.73,14,112,4.5,False,1.3,48.5,MAINTAIN: Stable Performance
+847,Surf Excel Easy Wash Detergent Powder Variant #142,Cleaning Essentials,249.66,0.0,249.66,136,136,3.9,False,0.1,31.2,MAINTAIN: Stable Performance
+848,Fortune Sunlite Sunflower Oil 1L Variant #142,Home & Kitchen,216.93,5.0,206.08,43,85,4.7,False,1.0,34.2,MAINTAIN: Stable Performance
+849,Cerelac Wheat Apple Baby Cereal Variant #170,Baby Care,364.65,15.0,309.95,93,41,3.7,False,0.2,12.3,REVIEW: Underperforming - Bundle or Phase Out
+850,Mutton Curry Cut Fresh Variant #170,Meat & Seafood,686.0,20.0,548.8,106,31,4.0,False,2.4,18.5,REVIEW: Underperforming - Bundle or Phase Out
+851,Fresh Garlic Pack Variant #71,Fruits & Vegetables,92.19,12.5,80.67,135,111,4.3,False,1.1,30.8,MAINTAIN: Stable Performance
+852,Brown Wheat Bread Variant #78,"Dairy, Bread & Eggs",46.94,10.0,42.25,123,97,3.9,False,0.2,20.1,REVIEW: Underperforming - Bundle or Phase Out
+853,Too Yumm Karare Variant #78,Munchies & Snacks,33.28,40.0,19.97,88,12,4.6,False,0.0,26.0,OPTIMIZE: Throttle Discount to Protect Margin
+854,Real Fruit Power Orange Juice Variant #86,Cold Drinks & Juices,123.62,10.0,111.26,37,83,3.9,False,0.0,19.4,REVIEW: Underperforming - Bundle or Phase Out
+855,Bambino Roasted Vermicelli Variant #107,Instant & Frozen Food,53.47,5.0,50.8,29,128,4.6,False,0.2,35.6,MAINTAIN: Stable Performance
+856,Lotus Herbals Sunscreen SPF 50 Variant #107,Personal Care,327.76,5.0,311.37,0,125,3.8,True,93.5,39.9,CRITICAL: Urgent Restock & Dark Store Supply Boost
+857,Comfort After Wash Fabric Conditioner Variant #143,Cleaning Essentials,254.05,5.0,241.35,3,159,3.9,False,21.6,39.1,MAINTAIN: Stable Performance
+858,Fortune Premium Kachi Ghani Mustard Oil Variant #143,Home & Kitchen,264.7,10.0,238.23,8,76,4.8,False,4.3,36.3,MAINTAIN: Stable Performance
+859,Cerelac Wheat Apple Baby Cereal Variant #172,Baby Care,297.39,10.0,267.65,62,30,4.7,False,1.2,25.0,REVIEW: Underperforming - Bundle or Phase Out
+860,Mutton Curry Cut Fresh Variant #172,Meat & Seafood,787.22,40.0,472.33,50,142,3.7,False,2.0,47.9,MAINTAIN: Stable Performance
+861,Coriander / Dhania Bundle Variant #72,Fruits & Vegetables,39.23,12.5,34.33,122,117,4.5,False,1.2,33.6,MAINTAIN: Stable Performance
+862,White Sandwich Bread Variant #79,"Dairy, Bread & Eggs",39.38,20.0,31.5,109,109,3.8,False,0.8,22.5,REVIEW: Underperforming - Bundle or Phase Out
+863,Pringles Sour Cream & Onion Variant #79,Munchies & Snacks,215.94,5.0,205.14,134,97,4.5,False,1.1,33.2,MAINTAIN: Stable Performance
+864,Real Fruit Power Orange Juice Variant #87,Cold Drinks & Juices,166.6,0.0,166.6,0,103,4.0,True,98.2,33.4,CRITICAL: Urgent Restock & Dark Store Supply Boost
+865,Maggi 2-Minute Masala Noodles 4-Pack Variant #109,Instant & Frozen Food,82.98,15.0,70.53,114,79,4.9,False,1.0,35.9,MAINTAIN: Stable Performance
+866,Nivea Soft Moisturizing Cream Variant #109,Personal Care,263.9,5.0,250.7,122,50,3.7,False,1.0,11.1,REVIEW: Underperforming - Bundle or Phase Out
+867,Harpic Power Plus Toilet Cleaner Variant #145,Cleaning Essentials,273.46,5.0,259.79,134,35,3.9,False,0.1,11.3,REVIEW: Underperforming - Bundle or Phase Out
+868,Tata Salt Vacuum Evaporated Variant #145,Home & Kitchen,30.25,5.0,28.74,44,55,4.1,False,1.0,15.6,REVIEW: Underperforming - Bundle or Phase Out
+869,Cerelac Wheat Apple Baby Cereal Variant #174,Baby Care,346.69,25.0,260.02,0,76,4.6,True,97.8,46.5,CRITICAL: Urgent Restock & Dark Store Supply Boost
+870,Mutton Curry Cut Fresh Variant #174,Meat & Seafood,788.35,15.0,670.1,103,175,4.4,False,0.1,71.4,MAINTAIN: Stable Performance
+871,Fresh Lemon 250g Variant #73,Fruits & Vegetables,48.74,30.0,34.12,38,36,4.0,False,0.2,17.3,REVIEW: Underperforming - Bundle or Phase Out
+872,Mother Dairy Dahi Variant #80,"Dairy, Bread & Eggs",51.66,10.0,46.49,0,132,4.5,True,96.9,45.3,CRITICAL: Urgent Restock & Dark Store Supply Boost
+873,Haldiram's Bhujia Sev Variant #80,Munchies & Snacks,192.46,25.0,144.34,84,164,4.4,False,0.1,47.0,MAINTAIN: Stable Performance
+874,Real Fruit Power Orange Juice Variant #88,Cold Drinks & Juices,186.5,40.0,111.9,120,174,4.3,False,0.0,49.4,OPTIMIZE: Throttle Discount to Protect Margin
+875,McCain French Fries Crispy Variant #110,Instant & Frozen Food,173.0,40.0,103.8,139,13,4.9,False,2.6,31.7,OPTIMIZE: Throttle Discount to Protect Margin
+876,Colgate Strong Teeth Toothpaste Variant #110,Personal Care,177.01,5.0,168.16,81,122,3.7,False,0.2,23.5,REVIEW: Underperforming - Bundle or Phase Out
+877,Surf Excel Easy Wash Detergent Powder Variant #147,Cleaning Essentials,157.05,15.0,133.49,43,39,4.1,False,0.1,16.7,REVIEW: Underperforming - Bundle or Phase Out
+878,Fortune Sunlite Sunflower Oil 1L Variant #147,Home & Kitchen,187.66,5.0,178.28,126,126,4.4,False,0.1,36.3,MAINTAIN: Stable Performance
+879,Cerelac Wheat Apple Baby Cereal Variant #176,Baby Care,259.18,0.0,259.18,127,162,4.5,False,0.3,47.1,MAINTAIN: Stable Performance
+880,Mutton Curry Cut Fresh Variant #176,Meat & Seafood,788.55,15.0,670.27,8,37,4.7,False,3.2,32.0,MAINTAIN: Stable Performance
+881,Royal Gala Apple Variant #74,Fruits & Vegetables,229.73,0.0,229.73,88,114,4.1,False,0.3,29.3,REVIEW: Underperforming - Bundle or Phase Out
+882,Amul Butter Pasteurized Variant #81,"Dairy, Bread & Eggs",63.01,20.0,50.41,0,65,4.5,True,97.8,37.5,CRITICAL: Urgent Restock & Dark Store Supply Boost
+883,Doritos Cheese Nachos Variant #81,Munchies & Snacks,60.74,5.0,57.7,30,10,4.3,False,1.9,12.3,REVIEW: Underperforming - Bundle or Phase Out
+884,Real Fruit Power Orange Juice Variant #89,Cold Drinks & Juices,115.66,25.0,86.75,108,125,4.4,False,0.0,38.0,MAINTAIN: Stable Performance
+885,MTR Ready to Eat Paneer Butter Masala Variant #111,Instant & Frozen Food,238.41,25.0,178.81,83,130,3.8,False,1.8,32.2,MAINTAIN: Stable Performance
+886,Mamaearth Onion Hair Oil Variant #111,Personal Care,571.39,20.0,457.11,87,98,4.9,False,0.4,50.4,MAINTAIN: Stable Performance
+887,Comfort After Wash Fabric Conditioner Variant #148,Cleaning Essentials,244.72,5.0,232.48,138,72,3.8,False,0.0,17.0,REVIEW: Underperforming - Bundle or Phase Out
+888,Fortune Premium Kachi Ghani Mustard Oil Variant #148,Home & Kitchen,277.01,25.0,207.76,24,156,4.1,False,0.1,43.2,MAINTAIN: Stable Performance
+889,Cerelac Wheat Apple Baby Cereal Variant #178,Baby Care,241.42,40.0,144.85,54,171,4.7,False,0.1,57.1,MAINTAIN: Stable Performance
+890,Mutton Curry Cut Fresh Variant #178,Meat & Seafood,680.42,15.0,578.36,139,111,4.2,False,0.4,44.6,MAINTAIN: Stable Performance
+891,Hybrid Potato Variant #75,Fruits & Vegetables,61.87,30.0,43.31,47,152,4.3,False,0.0,40.3,MAINTAIN: Stable Performance
+892,Amul Taaza Fresh Toned Milk Variant #82,"Dairy, Bread & Eggs",37.88,30.0,26.52,137,149,4.6,False,0.2,44.1,OPTIMIZE: Throttle Discount to Protect Margin
+893,Kurkure Masala Munch Variant #82,Munchies & Snacks,16.84,12.5,14.73,38,180,4.6,False,0.0,43.8,MAINTAIN: Stable Performance
+894,Real Fruit Power Orange Juice Variant #90,Cold Drinks & Juices,194.72,25.0,146.04,17,110,4.0,False,0.0,30.6,MAINTAIN: Stable Performance
+895,Bambino Roasted Vermicelli Variant #112,Instant & Frozen Food,60.06,10.0,54.05,61,34,3.9,False,0.0,10.4,REVIEW: Underperforming - Bundle or Phase Out
+896,Lotus Herbals Sunscreen SPF 50 Variant #112,Personal Care,323.66,15.0,275.11,112,56,3.9,False,0.2,18.5,REVIEW: Underperforming - Bundle or Phase Out
+897,Harpic Power Plus Toilet Cleaner Variant #150,Cleaning Essentials,192.53,15.0,163.65,72,169,4.7,False,0.5,51.3,MAINTAIN: Stable Performance
+898,Tata Salt Vacuum Evaporated Variant #150,Home & Kitchen,41.29,30.0,28.9,15,159,4.1,False,0.1,37.4,MAINTAIN: Stable Performance
+899,Cerelac Wheat Apple Baby Cereal Variant #180,Baby Care,240.68,25.0,180.51,24,65,3.8,False,0.1,19.6,REVIEW: Underperforming - Bundle or Phase Out
+900,Mutton Curry Cut Fresh Variant #180,Meat & Seafood,775.34,5.0,736.57,135,28,4.0,False,0.1,15.1,REVIEW: Underperforming - Bundle or Phase Out
+901,Fresh Organic Onion Variant #76,Fruits & Vegetables,66.42,20.0,53.14,100,60,3.9,False,0.0,17.0,REVIEW: Underperforming - Bundle or Phase Out
+902,Nutralite Garlic Butter Spread Variant #82,"Dairy, Bread & Eggs",59.97,15.0,50.97,66,130,4.3,False,0.2,33.4,MAINTAIN: Stable Performance
+903,Lays Potato Chips India's Magic Masala Variant #83,Munchies & Snacks,25.79,5.0,24.5,109,76,4.8,False,0.8,30.3,MAINTAIN: Stable Performance
+904,Real Fruit Power Orange Juice Variant #91,Cold Drinks & Juices,203.82,20.0,163.06,95,170,4.9,False,0.2,56.1,MAINTAIN: Stable Performance
+905,Maggi 2-Minute Masala Noodles 4-Pack Variant #114,Instant & Frozen Food,83.24,0.0,83.24,62,84,4.5,False,0.2,26.5,REVIEW: Underperforming - Bundle or Phase Out
+906,Nivea Soft Moisturizing Cream Variant #114,Personal Care,309.7,5.0,294.21,61,7,4.8,False,4.1,20.8,REVIEW: Underperforming - Bundle or Phase Out
+907,Surf Excel Easy Wash Detergent Powder Variant #152,Cleaning Essentials,182.76,15.0,155.35,61,46,4.8,False,1.3,30.0,MAINTAIN: Stable Performance
+908,Fortune Sunlite Sunflower Oil 1L Variant #152,Home & Kitchen,217.34,25.0,163.0,71,125,4.6,False,0.3,43.9,MAINTAIN: Stable Performance
+909,Cerelac Wheat Apple Baby Cereal Variant #182,Baby Care,412.84,20.0,330.27,26,134,3.8,False,1.1,37.1,MAINTAIN: Stable Performance
+910,Mutton Curry Cut Fresh Variant #182,Meat & Seafood,645.82,40.0,387.49,117,18,4.5,False,1.0,27.1,OPTIMIZE: Throttle Discount to Protect Margin
+911,Fresh Garlic Pack Variant #76,Fruits & Vegetables,74.29,30.0,52.0,35,56,4.5,False,1.1,29.0,REVIEW: Underperforming - Bundle or Phase Out
+912,Epigamia Greek Yogurt Blueberries Variant #83,"Dairy, Bread & Eggs",71.37,5.0,67.8,0,157,4.5,True,95.4,48.7,CRITICAL: Urgent Restock & Dark Store Supply Boost
+913,Haldiram's Soan Papdi Box Variant #83,Munchies & Snacks,243.87,20.0,195.1,35,180,4.4,False,4.2,51.5,MAINTAIN: Stable Performance
+914,Real Fruit Power Orange Juice Variant #92,Cold Drinks & Juices,144.1,15.0,122.48,107,105,4.8,False,0.2,39.8,MAINTAIN: Stable Performance
+915,McCain French Fries Crispy Variant #115,Instant & Frozen Food,219.2,12.5,191.8,0,27,4.9,True,95.1,37.2,CRITICAL: Urgent Restock & Dark Store Supply Boost
+916,Colgate Strong Teeth Toothpaste Variant #115,Personal Care,117.35,10.0,105.61,0,158,4.0,True,98.7,43.7,CRITICAL: Urgent Restock & Dark Store Supply Boost
+917,Comfort After Wash Fabric Conditioner Variant #153,Cleaning Essentials,224.21,20.0,179.37,31,121,4.7,False,0.5,44.1,MAINTAIN: Stable Performance
+918,Fortune Premium Kachi Ghani Mustard Oil Variant #153,Home & Kitchen,211.99,12.5,185.49,49,131,4.2,False,0.1,36.0,MAINTAIN: Stable Performance
+919,Cerelac Wheat Apple Baby Cereal Variant #184,Baby Care,314.05,12.5,274.79,73,112,3.9,False,0.3,30.1,MAINTAIN: Stable Performance
+920,Mutton Curry Cut Fresh Variant #184,Meat & Seafood,799.29,0.0,799.29,68,68,4.1,False,0.3,30.4,MAINTAIN: Stable Performance
+921,Coriander / Dhania Bundle Variant #77,Fruits & Vegetables,38.37,30.0,26.86,0,87,4.9,True,99.9,49.8,CRITICAL: Urgent Restock & Dark Store Supply Boost
+922,Nestle A+ Slim Milk Variant #84,"Dairy, Bread & Eggs",97.05,12.5,84.92,109,23,3.8,False,0.0,7.9,REVIEW: Underperforming - Bundle or Phase Out
+923,Makaroo Roasted Makhana Salted Variant #84,Munchies & Snacks,126.17,20.0,100.94,121,6,4.0,False,6.2,10.9,REVIEW: Underperforming - Bundle or Phase Out
+924,Real Fruit Power Orange Juice Variant #93,Cold Drinks & Juices,172.73,15.0,146.82,95,153,3.9,False,0.0,34.3,MAINTAIN: Stable Performance
+925,MTR Ready to Eat Paneer Butter Masala Variant #116,Instant & Frozen Food,147.03,30.0,102.92,120,86,4.6,False,0.8,36.5,OPTIMIZE: Throttle Discount to Protect Margin
+926,Mamaearth Onion Hair Oil Variant #116,Personal Care,495.27,15.0,420.98,0,132,4.7,True,92.2,62.8,CRITICAL: Urgent Restock & Dark Store Supply Boost
+927,Harpic Power Plus Toilet Cleaner Variant #155,Cleaning Essentials,297.64,20.0,238.11,73,137,4.1,False,0.8,39.4,MAINTAIN: Stable Performance
+928,Tata Salt Vacuum Evaporated Variant #155,Home & Kitchen,39.9,20.0,31.92,126,18,3.9,False,1.4,10.5,REVIEW: Underperforming - Bundle or Phase Out
+929,Cerelac Wheat Apple Baby Cereal Variant #186,Baby Care,238.89,10.0,215.0,0,124,4.2,True,97.6,44.8,CRITICAL: Urgent Restock & Dark Store Supply Boost
+930,Mutton Curry Cut Fresh Variant #186,Meat & Seafood,883.02,30.0,618.11,0,122,4.3,True,79.3,62.5,CRITICAL: Urgent Restock & Dark Store Supply Boost
+931,Fresh Lemon 250g Variant #78,Fruits & Vegetables,62.64,10.0,56.38,0,77,3.9,True,98.4,27.1,CRITICAL: Urgent Restock & Dark Store Supply Boost
+932,Amul Processed Cheese Slices Variant #85,"Dairy, Bread & Eggs",146.85,40.0,88.11,55,139,4.6,False,1.1,47.5,MAINTAIN: Stable Performance
+933,Act II Butter Microwave Popcorn Variant #85,Munchies & Snacks,50.95,5.0,48.4,128,89,3.7,False,1.8,14.6,REVIEW: Underperforming - Bundle or Phase Out
+934,Real Fruit Power Orange Juice Variant #94,Cold Drinks & Juices,178.77,5.0,169.83,28,12,3.8,False,0.5,4.5,REVIEW: Underperforming - Bundle or Phase Out
+935,Bambino Roasted Vermicelli Variant #117,Instant & Frozen Food,82.89,30.0,58.02,69,89,4.9,False,0.7,40.9,MAINTAIN: Stable Performance
+936,Lotus Herbals Sunscreen SPF 50 Variant #117,Personal Care,497.43,30.0,348.2,34,169,4.0,False,1.0,51.9,MAINTAIN: Stable Performance
+937,Surf Excel Easy Wash Detergent Powder Variant #157,Cleaning Essentials,230.98,5.0,219.43,98,70,3.9,False,0.1,18.0,REVIEW: Underperforming - Bundle or Phase Out
+938,Fortune Sunlite Sunflower Oil 1L Variant #157,Home & Kitchen,258.22,25.0,193.67,0,104,4.6,True,98.9,50.7,CRITICAL: Urgent Restock & Dark Store Supply Boost
+939,Cerelac Wheat Apple Baby Cereal Variant #188,Baby Care,284.84,10.0,256.36,0,84,4.8,True,97.3,47.6,CRITICAL: Urgent Restock & Dark Store Supply Boost
+940,Mutton Curry Cut Fresh Variant #188,Meat & Seafood,721.25,20.0,577.0,95,130,4.2,False,0.2,51.5,MAINTAIN: Stable Performance
+941,Royal Gala Apple Variant #79,Fruits & Vegetables,235.77,15.0,200.4,109,99,4.4,False,0.3,34.2,MAINTAIN: Stable Performance
+942,Amul Malai Paneer Block Variant #86,"Dairy, Bread & Eggs",121.43,25.0,91.07,0,123,4.5,True,98.4,49.3,CRITICAL: Urgent Restock & Dark Store Supply Boost
+943,NutriChoice Digestive Biscuits Variant #86,Munchies & Snacks,106.53,10.0,95.88,135,79,4.3,False,1.1,25.2,REVIEW: Underperforming - Bundle or Phase Out
+944,Real Fruit Power Orange Juice Variant #95,Cold Drinks & Juices,119.76,30.0,83.83,33,68,4.3,False,0.0,28.0,REVIEW: Underperforming - Bundle or Phase Out
+945,Maggi 2-Minute Masala Noodles 4-Pack Variant #119,Instant & Frozen Food,68.46,0.0,68.46,12,135,4.2,False,1.7,29.5,REVIEW: Underperforming - Bundle or Phase Out
+946,Nivea Soft Moisturizing Cream Variant #119,Personal Care,207.87,15.0,176.69,21,34,4.6,False,0.5,24.5,REVIEW: Underperforming - Bundle or Phase Out
+947,Comfort After Wash Fabric Conditioner Variant #158,Cleaning Essentials,292.24,10.0,263.02,12,81,4.1,False,1.7,25.9,REVIEW: Underperforming - Bundle or Phase Out
+948,Fortune Premium Kachi Ghani Mustard Oil Variant #158,Home & Kitchen,241.77,30.0,169.24,68,59,3.9,False,0.1,21.2,REVIEW: Underperforming - Bundle or Phase Out
+949,Cerelac Wheat Apple Baby Cereal Variant #190,Baby Care,377.03,15.0,320.48,28,6,4.2,False,3.5,13.1,REVIEW: Underperforming - Bundle or Phase Out
+950,Mutton Curry Cut Fresh Variant #190,Meat & Seafood,477.49,30.0,334.24,104,82,4.4,False,1.0,37.6,OPTIMIZE: Throttle Discount to Protect Margin
+951,Hybrid Potato Variant #80,Fruits & Vegetables,74.09,20.0,59.27,102,37,3.9,False,0.0,13.5,REVIEW: Underperforming - Bundle or Phase Out
+952,Farm Fresh Eggs 6 Pack Variant #87,"Dairy, Bread & Eggs",60.68,0.0,60.68,49,128,4.5,False,0.7,33.0,MAINTAIN: Stable Performance
+953,Bisk Farm Salted Biscuits Variant #87,Munchies & Snacks,56.47,25.0,42.35,138,82,4.6,False,0.8,33.2,MAINTAIN: Stable Performance
+954,Real Fruit Power Orange Juice Variant #96,Cold Drinks & Juices,126.52,25.0,94.89,0,118,4.9,True,97.5,55.1,CRITICAL: Urgent Restock & Dark Store Supply Boost
+955,McCain French Fries Crispy Variant #120,Instant & Frozen Food,169.51,30.0,118.66,52,18,4.1,False,0.0,16.6,REVIEW: Underperforming - Bundle or Phase Out
+956,Colgate Strong Teeth Toothpaste Variant #120,Personal Care,108.98,25.0,81.73,127,14,4.3,False,0.1,17.8,REVIEW: Underperforming - Bundle or Phase Out
+957,Harpic Power Plus Toilet Cleaner Variant #160,Cleaning Essentials,245.16,30.0,171.61,16,113,4.4,False,1.5,40.0,MAINTAIN: Stable Performance
+958,Tata Salt Vacuum Evaporated Variant #160,Home & Kitchen,33.24,15.0,28.25,107,131,4.4,False,0.1,34.4,MAINTAIN: Stable Performance
+959,Cerelac Wheat Apple Baby Cereal Variant #192,Baby Care,356.91,30.0,249.84,6,54,4.3,False,4.7,28.6,REVIEW: Underperforming - Bundle or Phase Out
+960,Mutton Curry Cut Fresh Variant #192,Meat & Seafood,652.94,40.0,391.76,87,38,4.8,False,2.1,37.3,OPTIMIZE: Throttle Discount to Protect Margin
+961,Fresh Organic Onion Variant #81,Fruits & Vegetables,97.96,25.0,73.47,93,164,3.9,False,0.0,35.5,MAINTAIN: Stable Performance
+962,Brown Wheat Bread Variant #88,"Dairy, Bread & Eggs",70.59,5.0,67.06,34,45,4.4,False,1.7,19.6,REVIEW: Underperforming - Bundle or Phase Out
+963,Too Yumm Karare Variant #88,Munchies & Snacks,26.12,25.0,19.59,127,58,4.4,False,0.5,25.8,REVIEW: Underperforming - Bundle or Phase Out
+964,Real Fruit Power Orange Juice Variant #97,Cold Drinks & Juices,209.93,20.0,167.94,92,49,4.7,False,0.2,30.2,MAINTAIN: Stable Performance
+965,MTR Ready to Eat Paneer Butter Masala Variant #121,Instant & Frozen Food,228.18,0.0,228.18,87,163,4.0,False,0.1,37.6,MAINTAIN: Stable Performance
+966,Mamaearth Onion Hair Oil Variant #121,Personal Care,535.83,30.0,375.08,88,147,4.0,False,0.2,47.7,OPTIMIZE: Throttle Discount to Protect Margin
+967,Surf Excel Easy Wash Detergent Powder Variant #162,Cleaning Essentials,153.99,40.0,92.39,27,117,4.7,False,0.8,45.6,MAINTAIN: Stable Performance
+968,Fortune Sunlite Sunflower Oil 1L Variant #162,Home & Kitchen,257.92,5.0,245.02,27,134,3.8,False,0.1,30.2,MAINTAIN: Stable Performance
+969,Cerelac Wheat Apple Baby Cereal Variant #194,Baby Care,353.67,12.5,309.46,41,134,4.3,False,0.9,42.8,MAINTAIN: Stable Performance
+970,Mutton Curry Cut Fresh Variant #194,Meat & Seafood,831.51,10.0,748.36,86,56,4.2,False,0.7,29.5,REVIEW: Underperforming - Bundle or Phase Out
+971,Fresh Garlic Pack Variant #81,Fruits & Vegetables,87.28,0.0,87.28,122,134,3.9,False,0.5,24.9,REVIEW: Underperforming - Bundle or Phase Out
+972,White Sandwich Bread Variant #89,"Dairy, Bread & Eggs",44.38,25.0,33.29,63,63,3.9,False,0.0,18.4,REVIEW: Underperforming - Bundle or Phase Out
+973,Pringles Sour Cream & Onion Variant #89,Munchies & Snacks,159.53,25.0,119.65,133,12,4.2,False,0.8,16.0,REVIEW: Underperforming - Bundle or Phase Out
+974,Real Fruit Power Orange Juice Variant #98,Cold Drinks & Juices,187.47,40.0,112.48,22,107,4.9,False,0.0,47.8,MAINTAIN: Stable Performance
+975,Bambino Roasted Vermicelli Variant #122,Instant & Frozen Food,54.9,0.0,54.9,10,152,3.8,False,0.8,25.0,REVIEW: Underperforming - Bundle or Phase Out
+976,Lotus Herbals Sunscreen SPF 50 Variant #122,Personal Care,490.64,40.0,294.38,108,85,4.8,False,1.0,46.6,OPTIMIZE: Throttle Discount to Protect Margin
+977,Comfort After Wash Fabric Conditioner Variant #163,Cleaning Essentials,209.44,15.0,178.02,38,119,4.5,False,0.5,39.1,MAINTAIN: Stable Performance
+978,Fortune Premium Kachi Ghani Mustard Oil Variant #163,Home & Kitchen,262.94,30.0,184.06,104,26,3.7,False,0.0,11.8,OPTIMIZE: Throttle Discount to Protect Margin
+979,Cerelac Wheat Apple Baby Cereal Variant #196,Baby Care,294.73,10.0,265.26,139,28,4.3,False,1.0,17.9,REVIEW: Underperforming - Bundle or Phase Out
+980,Mutton Curry Cut Fresh Variant #196,Meat & Seafood,600.96,20.0,480.77,41,143,4.4,False,0.2,54.9,MAINTAIN: Stable Performance
+981,Coriander / Dhania Bundle Variant #82,Fruits & Vegetables,29.07,15.0,24.71,130,100,4.0,False,0.2,23.0,REVIEW: Underperforming - Bundle or Phase Out
+982,Mother Dairy Dahi Variant #90,"Dairy, Bread & Eggs",51.99,5.0,49.39,0,119,4.1,True,97.5,35.5,CRITICAL: Urgent Restock & Dark Store Supply Boost
+983,Haldiram's Bhujia Sev Variant #90,Munchies & Snacks,171.05,30.0,119.73,61,94,4.1,False,0.0,29.9,REVIEW: Underperforming - Bundle or Phase Out
+984,Real Fruit Power Orange Juice Variant #99,Cold Drinks & Juices,177.36,10.0,159.62,134,88,4.3,False,0.0,28.1,REVIEW: Underperforming - Bundle or Phase Out
+985,Maggi 2-Minute Masala Noodles 4-Pack Variant #124,Instant & Frozen Food,63.57,20.0,50.86,38,25,3.8,False,0.0,9.8,REVIEW: Underperforming - Bundle or Phase Out
+986,Nivea Soft Moisturizing Cream Variant #124,Personal Care,263.38,10.0,237.04,115,178,4.3,False,0.2,48.6,MAINTAIN: Stable Performance
+987,Harpic Power Plus Toilet Cleaner Variant #165,Cleaning Essentials,260.53,40.0,156.32,68,167,4.2,False,0.0,48.5,MAINTAIN: Stable Performance
+988,Tata Salt Vacuum Evaporated Variant #165,Home & Kitchen,31.03,30.0,21.72,107,134,3.9,False,0.1,30.0,OPTIMIZE: Throttle Discount to Protect Margin
+989,Cerelac Wheat Apple Baby Cereal Variant #198,Baby Care,369.87,10.0,332.88,132,59,4.2,False,0.3,23.9,REVIEW: Underperforming - Bundle or Phase Out
+990,Mutton Curry Cut Fresh Variant #198,Meat & Seafood,485.47,10.0,436.92,95,33,3.8,False,0.2,12.1,REVIEW: Underperforming - Bundle or Phase Out
+991,Fresh Lemon 250g Variant #83,Fruits & Vegetables,54.01,0.0,54.01,31,100,4.1,False,1.0,21.8,REVIEW: Underperforming - Bundle or Phase Out
+992,Amul Butter Pasteurized Variant #91,"Dairy, Bread & Eggs",68.41,10.0,61.57,108,77,4.0,False,0.2,19.1,REVIEW: Underperforming - Bundle or Phase Out
+993,Doritos Cheese Nachos Variant #91,Munchies & Snacks,68.67,30.0,48.07,0,22,4.7,True,96.6,36.5,CRITICAL: Urgent Restock & Dark Store Supply Boost
+994,Real Fruit Power Orange Juice Variant #100,Cold Drinks & Juices,152.92,15.0,129.98,87,160,3.9,False,0.0,34.8,MAINTAIN: Stable Performance
+995,McCain French Fries Crispy Variant #125,Instant & Frozen Food,134.54,30.0,94.18,115,27,4.7,False,0.7,28.0,OPTIMIZE: Throttle Discount to Protect Margin
+996,Colgate Strong Teeth Toothpaste Variant #125,Personal Care,158.14,25.0,118.6,102,176,4.8,False,1.3,54.8,MAINTAIN: Stable Performance
+997,Surf Excel Easy Wash Detergent Powder Variant #167,Cleaning Essentials,223.57,5.0,212.39,7,148,4.5,False,6.8,44.2,MAINTAIN: Stable Performance
+998,Fortune Sunlite Sunflower Oil 1L Variant #167,Home & Kitchen,218.88,5.0,207.94,139,150,4.3,False,1.0,40.5,MAINTAIN: Stable Performance
+999,Cerelac Wheat Apple Baby Cereal Variant #200,Baby Care,377.74,40.0,226.64,31,9,4.0,False,1.0,16.2,REVIEW: Underperforming - Bundle or Phase Out
+1000,Mutton Curry Cut Fresh Variant #200,Meat & Seafood,557.0,30.0,389.9,0,107,4.4,True,96.5,54.6,CRITICAL: Urgent Restock & Dark Store Supply Boost

@@ -1,0 +1,1001 @@
+sku_id,category,name,mrp,discountPercent,availableQuantity,discountedSellingPrice,weightInGms,outOfStock,quantity,daily_demand_units,customer_rating
+1,Fruits & Vegetables,Fresh Organic Onion,93.57,0.00,63,93.57,1000,FALSE,101,31,4.5
+2,"Dairy, Bread & Eggs",Amul Butter Pasteurized,85.47,5.00,9,81.20,80,FALSE,22,60,4.0
+3,Munchies & Snacks,Doritos Cheese Nachos,61.07,40.00,140,36.64,85,FALSE,203,119,4.4
+4,Cold Drinks & Juices,Real Fruit Power Orange Juice,191.32,0.00,41,191.32,1500,FALSE,140,92,4.0
+5,Instant & Frozen Food,MTR Ready to Eat Paneer Butter Masala,152.12,20.00,0,121.70,240,TRUE,58,96,4.7
+6,Personal Care,Mamaearth Onion Hair Oil,548.95,0.00,138,548.95,375,FALSE,163,25,4.4
+7,Cleaning Essentials,Surf Excel Easy Wash Detergent Powder Variant #2,234.70,20.00,18,187.76,1000,FALSE,33,79,4.9
+8,Home & Kitchen,Fortune Sunlite Sunflower Oil 1L Variant #2,244.78,5.00,117,232.54,1092,FALSE,208,46,4.1
+9,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #2,269.80,15.00,19,229.33,300,FALSE,106,141,4.6
+10,Meat & Seafood,Mutton Curry Cut Fresh Variant #2,539.49,25.00,57,404.62,600,FALSE,154,19,4.0
+11,Fruits & Vegetables,Fresh Garlic Pack,65.80,20.00,17,52.64,240,FALSE,54,59,4.5
+12,"Dairy, Bread & Eggs",Amul Taaza Fresh Toned Milk Variant #2,32.31,30.00,36,22.62,600,FALSE,77,154,4.2
+13,Munchies & Snacks,Kurkure Masala Munch Variant #2,24.17,20.00,36,19.34,135,FALSE,111,28,4.6
+14,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #2,196.39,10.00,109,176.75,800,FALSE,195,103,4.2
+15,Instant & Frozen Food,Bambino Roasted Vermicelli Variant #2,89.84,40.00,3,53.90,320,FALSE,100,179,4.8
+16,Personal Care,Lotus Herbals Sunscreen SPF 50 Variant #2,523.62,20.00,0,418.90,100,TRUE,65,121,3.7
+17,Cleaning Essentials,Comfort After Wash Fabric Conditioner Variant #3,339.42,15.00,46,288.51,688,FALSE,120,165,4.1
+18,Home & Kitchen,Fortune Premium Kachi Ghani Mustard Oil Variant #3,230.74,12.50,42,201.90,800,FALSE,121,158,4.1
+19,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #4,231.89,20.00,79,185.51,240,FALSE,119,66,4.8
+20,Meat & Seafood,Mutton Curry Cut Fresh Variant #4,863.09,5.00,18,819.94,500,FALSE,96,37,4.5
+21,Fruits & Vegetables,Coriander / Dhania Bundle Variant #2,43.88,10.00,109,39.49,100,FALSE,146,84,4.2
+22,"Dairy, Bread & Eggs",Nutralite Garlic Butter Spread Variant #2,82.56,20.00,133,66.05,80,FALSE,200,68,4.0
+23,Munchies & Snacks,Lays Potato Chips India's Magic Masala Variant #3,20.73,40.00,57,12.44,40,FALSE,67,166,3.8
+24,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #3,118.61,0.00,19,118.61,1000,FALSE,94,76,4.5
+25,Instant & Frozen Food,Maggi 2-Minute Masala Noodles 4-Pack Variant #4,64.60,10.00,122,58.14,420,FALSE,163,109,3.9
+26,Personal Care,Nivea Soft Moisturizing Cream Variant #4,208.28,25.00,106,156.21,80,FALSE,175,177,4.5
+27,Cleaning Essentials,Harpic Power Plus Toilet Cleaner Variant #5,269.25,0.00,87,269.25,1000,FALSE,110,54,3.9
+28,Home & Kitchen,Tata Salt Vacuum Evaporated Variant #5,31.19,25.00,119,23.39,800,FALSE,160,118,4.7
+29,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #6,398.77,5.00,0,378.83,240,TRUE,79,28,4.8
+30,Meat & Seafood,Mutton Curry Cut Fresh Variant #6,822.51,10.00,124,740.26,750,FALSE,161,20,3.9
+31,Fruits & Vegetables,Fresh Lemon 250g Variant #3,36.07,25.00,117,27.05,375,FALSE,163,147,4.5
+32,"Dairy, Bread & Eggs",Epigamia Greek Yogurt Blueberries Variant #3,79.85,12.50,15,69.87,80,FALSE,99,85,3.8
+33,Munchies & Snacks,Haldiram's Soan Papdi Box Variant #3,217.61,40.00,136,130.57,400,FALSE,166,135,3.8
+34,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #4,130.21,5.00,61,123.70,800,FALSE,122,150,4.0
+35,Instant & Frozen Food,McCain French Fries Crispy Variant #5,182.42,5.00,134,173.30,504,FALSE,184,57,4.5
+36,Personal Care,Colgate Strong Teeth Toothpaste Variant #5,127.49,15.00,77,108.37,240,FALSE,145,23,3.7
+37,Cleaning Essentials,Surf Excel Easy Wash Detergent Powder Variant #7,209.92,5.00,0,199.42,1200,TRUE,37,38,4.8
+38,Home & Kitchen,Fortune Sunlite Sunflower Oil 1L Variant #7,247.91,12.50,41,216.92,1092,FALSE,107,161,4.9
+39,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #8,389.02,40.00,0,233.41,360,TRUE,80,174,3.8
+40,Meat & Seafood,Mutton Curry Cut Fresh Variant #8,834.67,15.00,0,709.47,500,TRUE,23,74,4.0
+41,Fruits & Vegetables,Royal Gala Apple Variant #4,208.44,20.00,68,166.75,600,FALSE,142,69,4.8
+42,"Dairy, Bread & Eggs",Nestle A+ Slim Milk Variant #4,125.30,5.00,71,119.03,800,FALSE,86,90,4.6
+43,Munchies & Snacks,Makaroo Roasted Makhana Salted Variant #4,186.90,15.00,114,158.87,120,FALSE,194,148,3.7
+44,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #5,119.37,10.00,95,107.43,1000,FALSE,179,115,3.9
+45,Instant & Frozen Food,MTR Ready to Eat Paneer Butter Masala Variant #6,162.52,0.00,54,162.52,300,FALSE,151,175,3.8
+46,Personal Care,Mamaearth Onion Hair Oil Variant #6,604.39,25.00,40,453.29,250,FALSE,80,50,4.8
+47,Cleaning Essentials,Comfort After Wash Fabric Conditioner Variant #8,212.51,20.00,106,170.01,860,FALSE,201,73,3.9
+48,Home & Kitchen,Fortune Premium Kachi Ghani Mustard Oil Variant #8,238.82,25.00,121,179.12,1000,FALSE,159,122,4.1
+49,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #10,391.70,12.50,50,342.74,360,FALSE,111,76,4.7
+50,Meat & Seafood,Mutton Curry Cut Fresh Variant #10,871.33,15.00,131,740.63,600,FALSE,192,12,3.8
+51,Fruits & Vegetables,Hybrid Potato Variant #5,73.96,10.00,68,66.56,800,FALSE,82,157,4.2
+52,"Dairy, Bread & Eggs",Amul Processed Cheese Slices Variant #5,209.60,20.00,131,167.68,300,FALSE,155,152,3.9
+53,Munchies & Snacks,Act II Butter Microwave Popcorn Variant #5,45.71,25.00,0,34.28,80,TRUE,78,98,4.2
+54,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #6,204.99,20.00,32,163.99,1200,FALSE,80,175,4.2
+55,Instant & Frozen Food,Bambino Roasted Vermicelli Variant #7,64.90,15.00,50,55.17,600,FALSE,113,178,4.6
+56,Personal Care,Lotus Herbals Sunscreen SPF 50 Variant #7,364.12,15.00,1,309.50,120,FALSE,49,58,4.2
+57,Cleaning Essentials,Harpic Power Plus Toilet Cleaner Variant #10,259.29,20.00,114,207.43,1000,FALSE,210,135,4.3
+58,Home & Kitchen,Tata Salt Vacuum Evaporated Variant #10,40.06,10.00,73,36.05,1200,FALSE,148,28,4.7
+59,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #12,377.85,15.00,51,321.17,240,FALSE,79,16,4.0
+60,Meat & Seafood,Mutton Curry Cut Fresh Variant #12,668.23,5.00,50,634.82,750,FALSE,149,131,4.2
+61,Fruits & Vegetables,Fresh Organic Onion Variant #6,67.75,0.00,28,67.75,1000,FALSE,92,50,4.7
+62,"Dairy, Bread & Eggs",Amul Malai Paneer Block Variant #6,141.59,30.00,0,99.11,160,TRUE,41,121,3.9
+63,Munchies & Snacks,NutriChoice Digestive Biscuits Variant #6,95.65,40.00,82,57.39,375,FALSE,148,145,4.2
+64,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #7,127.60,30.00,64,89.32,1200,FALSE,155,138,4.3
+65,Instant & Frozen Food,Maggi 2-Minute Masala Noodles 4-Pack Variant #9,65.79,30.00,0,46.05,280,TRUE,46,74,4.1
+66,Personal Care,Nivea Soft Moisturizing Cream Variant #9,342.03,5.00,0,324.93,150,TRUE,39,44,4.5
+67,Cleaning Essentials,Surf Excel Easy Wash Detergent Powder Variant #12,143.64,25.00,120,107.73,800,FALSE,183,57,4.7
+68,Home & Kitchen,Fortune Sunlite Sunflower Oil 1L Variant #12,187.71,0.00,98,187.71,728,FALSE,169,95,4.1
+69,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #14,305.80,25.00,140,229.35,300,FALSE,227,129,4.0
+70,Meat & Seafood,Mutton Curry Cut Fresh Variant #14,652.00,0.00,104,652.00,750,FALSE,135,37,4.9
+71,Fruits & Vegetables,Fresh Garlic Pack Variant #6,93.91,25.00,7,70.43,300,FALSE,27,39,4.7
+72,"Dairy, Bread & Eggs",Farm Fresh Eggs 6 Pack Variant #7,60.27,15.00,55,51.23,420,FALSE,123,91,4.6
+73,Munchies & Snacks,Bisk Farm Salted Biscuits Variant #7,47.94,25.00,21,35.95,160,FALSE,91,143,3.8
+74,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #8,205.29,12.50,11,179.63,1000,FALSE,24,56,4.7
+75,Instant & Frozen Food,McCain French Fries Crispy Variant #10,185.24,12.50,0,162.09,336,TRUE,95,149,4.8
+76,Personal Care,Colgate Strong Teeth Toothpaste Variant #10,140.69,15.00,43,119.59,160,FALSE,130,46,4.9
+77,Cleaning Essentials,Comfort After Wash Fabric Conditioner Variant #13,227.67,0.00,97,227.67,860,FALSE,157,24,4.4
+78,Home & Kitchen,Fortune Premium Kachi Ghani Mustard Oil Variant #13,255.56,12.50,0,223.62,800,TRUE,48,149,4.6
+79,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #16,297.27,25.00,18,222.95,360,FALSE,92,8,4.7
+80,Meat & Seafood,Mutton Curry Cut Fresh Variant #16,811.62,5.00,93,771.04,750,FALSE,184,44,4.2
+81,Fruits & Vegetables,Coriander / Dhania Bundle Variant #7,39.41,15.00,138,33.50,150,FALSE,209,116,4.7
+82,"Dairy, Bread & Eggs",Brown Wheat Bread Variant #8,66.81,20.00,23,53.45,600,FALSE,68,67,4.6
+83,Munchies & Snacks,Too Yumm Karare Variant #8,35.97,25.00,127,26.98,75,FALSE,178,129,4.0
+84,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #9,190.19,20.00,71,152.15,800,FALSE,152,137,4.8
+85,Instant & Frozen Food,MTR Ready to Eat Paneer Butter Masala Variant #11,137.59,25.00,62,103.19,450,FALSE,160,170,4.6
+86,Personal Care,Mamaearth Onion Hair Oil Variant #11,500.06,0.00,0,500.06,375,TRUE,38,67,4.1
+87,Cleaning Essentials,Harpic Power Plus Toilet Cleaner Variant #15,259.52,30.00,89,181.66,1200,FALSE,153,95,4.5
+88,Home & Kitchen,Tata Salt Vacuum Evaporated Variant #15,27.71,15.00,50,23.55,800,FALSE,100,142,4.8
+89,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #18,365.69,12.50,124,319.98,360,FALSE,169,30,4.7
+90,Meat & Seafood,Mutton Curry Cut Fresh Variant #18,594.35,20.00,4,475.48,500,FALSE,104,75,3.8
+91,Fruits & Vegetables,Fresh Lemon 250g Variant #8,37.72,15.00,33,32.06,375,FALSE,124,31,4.7
+92,"Dairy, Bread & Eggs",White Sandwich Bread Variant #9,54.08,30.00,88,37.86,320,FALSE,121,69,4.8
+93,Munchies & Snacks,Pringles Sour Cream & Onion Variant #9,164.49,5.00,19,156.27,85,FALSE,102,43,3.9
+94,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #10,167.16,15.00,0,142.09,800,TRUE,41,147,4.6
+95,Instant & Frozen Food,Bambino Roasted Vermicelli Variant #12,73.47,12.50,98,64.29,600,FALSE,165,81,4.7
+96,Personal Care,Lotus Herbals Sunscreen SPF 50 Variant #12,589.74,15.00,16,501.28,80,FALSE,104,58,4.5
+97,Cleaning Essentials,Surf Excel Easy Wash Detergent Powder Variant #17,167.49,5.00,45,159.12,800,FALSE,125,45,3.7
+98,Home & Kitchen,Fortune Sunlite Sunflower Oil 1L Variant #17,195.19,30.00,60,136.63,1092,FALSE,106,121,3.8
+99,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #20,274.57,15.00,51,233.38,240,FALSE,115,144,4.0
+100,Meat & Seafood,Mutton Curry Cut Fresh Variant #20,533.53,15.00,19,453.50,500,FALSE,36,83,4.4
+101,Fruits & Vegetables,Royal Gala Apple Variant #9,302.93,15.00,120,257.49,480,FALSE,218,108,4.8
+102,"Dairy, Bread & Eggs",Mother Dairy Dahi Variant #10,51.76,30.00,11,36.23,480,FALSE,76,159,4.0
+103,Munchies & Snacks,Haldiram's Bhujia Sev Variant #10,112.31,0.00,69,112.31,320,FALSE,152,49,4.3
+104,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #11,175.85,15.00,112,149.47,1500,FALSE,203,28,4.3
+105,Instant & Frozen Food,Maggi 2-Minute Masala Noodles 4-Pack Variant #14,73.84,20.00,42,59.07,420,FALSE,94,131,4.0
+106,Personal Care,Nivea Soft Moisturizing Cream Variant #14,350.79,40.00,0,210.47,120,TRUE,21,69,4.1
+107,Cleaning Essentials,Comfort After Wash Fabric Conditioner Variant #18,384.57,25.00,1,288.43,1290,FALSE,95,110,3.8
+108,Home & Kitchen,Fortune Premium Kachi Ghani Mustard Oil Variant #18,215.14,30.00,14,150.60,1200,FALSE,50,145,3.9
+109,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #22,285.46,30.00,0,199.82,300,TRUE,90,45,4.1
+110,Meat & Seafood,Mutton Curry Cut Fresh Variant #22,477.65,25.00,0,358.24,750,TRUE,24,35,4.5
+111,Fruits & Vegetables,Hybrid Potato Variant #10,45.39,15.00,70,38.58,1500,FALSE,133,125,4.0
+112,"Dairy, Bread & Eggs",Amul Butter Pasteurized Variant #11,71.15,25.00,131,53.36,80,FALSE,158,75,4.6
+113,Munchies & Snacks,Doritos Cheese Nachos Variant #11,69.90,20.00,130,55.92,68,FALSE,174,77,4.6
+114,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #12,194.07,30.00,115,135.85,1500,FALSE,193,93,4.1
+115,Instant & Frozen Food,McCain French Fries Crispy Variant #15,200.10,25.00,83,150.07,420,FALSE,117,151,4.2
+116,Personal Care,Colgate Strong Teeth Toothpaste Variant #15,174.90,25.00,0,131.18,300,TRUE,70,103,4.9
+117,Cleaning Essentials,Harpic Power Plus Toilet Cleaner Variant #20,291.26,10.00,10,262.13,1200,FALSE,36,30,4.7
+118,Home & Kitchen,Tata Salt Vacuum Evaporated Variant #20,31.03,40.00,4,18.62,1500,FALSE,32,172,4.9
+119,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #24,242.93,15.00,102,206.49,240,FALSE,195,89,4.7
+120,Meat & Seafood,Mutton Curry Cut Fresh Variant #24,826.91,25.00,125,620.18,400,FALSE,204,163,3.8
+121,Fruits & Vegetables,Fresh Organic Onion Variant #11,93.14,15.00,24,79.17,800,FALSE,89,167,4.5
+122,"Dairy, Bread & Eggs",Amul Taaza Fresh Toned Milk Variant #12,26.11,10.00,8,23.50,600,FALSE,23,19,4.1
+123,Munchies & Snacks,Kurkure Masala Munch Variant #12,21.25,10.00,106,19.12,90,FALSE,188,48,3.9
+124,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #13,171.73,25.00,62,128.80,1000,FALSE,135,64,4.3
+125,Instant & Frozen Food,MTR Ready to Eat Paneer Butter Masala Variant #16,156.45,15.00,120,132.98,300,FALSE,166,23,4.2
+126,Personal Care,Mamaearth Onion Hair Oil Variant #16,467.81,15.00,109,397.64,300,FALSE,207,121,4.7
+127,Cleaning Essentials,Surf Excel Easy Wash Detergent Powder Variant #22,159.71,25.00,28,119.78,1500,FALSE,68,151,4.1
+128,Home & Kitchen,Fortune Sunlite Sunflower Oil 1L Variant #22,176.24,15.00,0,149.80,1365,TRUE,94,75,3.7
+129,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #26,400.58,0.00,128,400.58,300,FALSE,174,160,4.7
+130,Meat & Seafood,Mutton Curry Cut Fresh Variant #26,562.45,12.50,36,492.14,400,FALSE,126,165,4.5
+131,Fruits & Vegetables,Fresh Garlic Pack Variant #11,81.30,30.00,0,56.91,200,TRUE,56,28,4.8
+132,"Dairy, Bread & Eggs",Nutralite Garlic Butter Spread Variant #12,66.87,25.00,34,50.15,120,FALSE,113,140,4.3
+133,Munchies & Snacks,Lays Potato Chips India's Magic Masala Variant #13,19.82,10.00,124,17.84,60,FALSE,171,34,4.3
+134,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #14,119.38,12.50,102,104.46,1200,FALSE,183,28,4.6
+135,Instant & Frozen Food,Bambino Roasted Vermicelli Variant #17,48.58,40.00,0,29.15,480,TRUE,57,154,4.2
+136,Personal Care,Lotus Herbals Sunscreen SPF 50 Variant #17,492.56,20.00,0,394.05,150,TRUE,39,11,4.4
+137,Cleaning Essentials,Comfort After Wash Fabric Conditioner Variant #23,379.66,20.00,57,303.73,688,FALSE,149,167,4.7
+138,Home & Kitchen,Fortune Premium Kachi Ghani Mustard Oil Variant #23,265.77,15.00,30,225.90,800,FALSE,57,14,4.1
+139,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #28,326.28,5.00,138,309.97,450,FALSE,165,121,4.1
+140,Meat & Seafood,Mutton Curry Cut Fresh Variant #28,864.09,40.00,40,518.45,400,FALSE,103,130,4.4
+141,Fruits & Vegetables,Coriander / Dhania Bundle Variant #12,43.72,15.00,0,37.16,100,TRUE,57,118,4.2
+142,"Dairy, Bread & Eggs",Epigamia Greek Yogurt Blueberries Variant #13,67.57,20.00,0,54.06,120,TRUE,97,144,4.8
+143,Munchies & Snacks,Haldiram's Soan Papdi Box Variant #13,225.25,0.00,49,225.25,750,FALSE,74,28,4.5
+144,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #15,174.89,0.00,0,174.89,1000,TRUE,52,37,4.6
+145,Instant & Frozen Food,Maggi 2-Minute Masala Noodles 4-Pack Variant #19,64.17,40.00,56,38.50,336,FALSE,95,42,4.6
+146,Personal Care,Nivea Soft Moisturizing Cream Variant #19,292.12,15.00,38,248.30,120,FALSE,64,49,3.8
+147,Cleaning Essentials,Harpic Power Plus Toilet Cleaner Variant #25,302.40,10.00,0,272.16,1200,TRUE,40,9,3.9
+148,Home & Kitchen,Tata Salt Vacuum Evaporated Variant #25,23.43,25.00,17,17.57,1500,FALSE,87,97,4.3
+149,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #30,249.76,40.00,12,149.86,360,FALSE,106,122,4.5
+150,Meat & Seafood,Mutton Curry Cut Fresh Variant #30,484.87,30.00,110,339.41,400,FALSE,207,130,4.6
+151,Fruits & Vegetables,Fresh Lemon 250g Variant #13,49.97,5.00,38,47.47,250,FALSE,56,75,4.4
+152,"Dairy, Bread & Eggs",Nestle A+ Slim Milk Variant #14,108.88,20.00,136,87.10,1500,FALSE,183,134,4.4
+153,Munchies & Snacks,Makaroo Roasted Makhana Salted Variant #14,130.41,5.00,56,123.89,120,FALSE,121,63,4.2
+154,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #16,193.09,25.00,25,144.82,1500,FALSE,75,85,4.5
+155,Instant & Frozen Food,McCain French Fries Crispy Variant #20,159.30,10.00,122,143.37,336,FALSE,140,26,3.8
+156,Personal Care,Colgate Strong Teeth Toothpaste Variant #20,108.45,20.00,16,86.76,240,FALSE,101,176,3.8
+157,Cleaning Essentials,Surf Excel Easy Wash Detergent Powder Variant #27,178.08,25.00,14,133.56,1200,FALSE,60,95,3.8
+158,Home & Kitchen,Fortune Sunlite Sunflower Oil 1L Variant #27,202.16,10.00,58,181.94,1092,FALSE,81,147,4.1
+159,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #32,380.14,12.50,7,332.62,360,FALSE,94,12,3.9
+160,Meat & Seafood,Mutton Curry Cut Fresh Variant #32,762.21,15.00,90,647.88,500,FALSE,100,41,4.4
+161,Fruits & Vegetables,Royal Gala Apple Variant #14,237.72,10.00,8,213.95,400,FALSE,29,101,4.2
+162,"Dairy, Bread & Eggs",Amul Processed Cheese Slices Variant #15,166.18,20.00,84,132.94,160,FALSE,166,18,3.9
+163,Munchies & Snacks,Act II Butter Microwave Popcorn Variant #15,73.05,0.00,70,73.05,120,FALSE,136,129,4.4
+164,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #17,152.59,12.50,30,133.52,1500,FALSE,84,33,4.0
+165,Instant & Frozen Food,MTR Ready to Eat Paneer Butter Masala Variant #21,203.99,30.00,79,142.79,300,FALSE,94,106,4.9
+166,Personal Care,Mamaearth Onion Hair Oil Variant #21,376.42,12.50,55,329.37,300,FALSE,82,79,4.1
+167,Cleaning Essentials,Comfort After Wash Fabric Conditioner Variant #28,209.41,25.00,98,157.06,860,FALSE,176,133,4.4
+168,Home & Kitchen,Fortune Premium Kachi Ghani Mustard Oil Variant #28,234.51,20.00,0,187.61,1500,TRUE,15,9,4.3
+169,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #34,243.53,20.00,104,194.82,450,FALSE,204,79,3.8
+170,Meat & Seafood,Mutton Curry Cut Fresh Variant #34,480.61,20.00,118,384.49,600,FALSE,216,27,4.2
+171,Fruits & Vegetables,Hybrid Potato Variant #15,43.71,25.00,135,32.78,1500,FALSE,155,84,4.6
+172,"Dairy, Bread & Eggs",Amul Malai Paneer Block Variant #16,105.06,10.00,0,94.55,160,TRUE,91,140,4.3
+173,Munchies & Snacks,NutriChoice Digestive Biscuits Variant #16,121.90,20.00,38,97.52,200,FALSE,78,42,4.0
+174,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #18,129.00,10.00,20,116.10,1500,FALSE,52,123,4.6
+175,Instant & Frozen Food,Bambino Roasted Vermicelli Variant #22,79.91,30.00,83,55.94,480,FALSE,173,43,4.2
+176,Personal Care,Lotus Herbals Sunscreen SPF 50 Variant #22,445.66,15.00,15,378.81,80,FALSE,70,84,4.3
+177,Cleaning Essentials,Harpic Power Plus Toilet Cleaner Variant #30,177.66,20.00,20,142.13,800,FALSE,112,162,4.4
+178,Home & Kitchen,Tata Salt Vacuum Evaporated Variant #30,29.94,40.00,11,17.96,1000,FALSE,78,87,4.4
+179,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #36,328.02,0.00,88,328.02,300,FALSE,108,15,4.0
+180,Meat & Seafood,Mutton Curry Cut Fresh Variant #36,652.79,30.00,41,456.95,600,FALSE,97,77,4.2
+181,Fruits & Vegetables,Fresh Organic Onion Variant #16,100.66,0.00,86,100.66,1200,FALSE,104,29,4.4
+182,"Dairy, Bread & Eggs",Farm Fresh Eggs 6 Pack Variant #17,69.59,15.00,39,59.15,280,FALSE,91,154,4.5
+183,Munchies & Snacks,Bisk Farm Salted Biscuits Variant #17,64.88,15.00,101,55.15,160,FALSE,127,84,4.4
+184,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #19,175.06,20.00,135,140.05,1500,FALSE,156,135,4.1
+185,Instant & Frozen Food,Maggi 2-Minute Masala Noodles 4-Pack Variant #24,71.66,10.00,88,64.49,280,FALSE,160,62,4.9
+186,Personal Care,Nivea Soft Moisturizing Cream Variant #24,218.03,15.00,26,185.33,80,FALSE,100,174,4.1
+187,Cleaning Essentials,Surf Excel Easy Wash Detergent Powder Variant #32,227.19,10.00,40,204.47,1000,FALSE,70,164,4.7
+188,Home & Kitchen,Fortune Sunlite Sunflower Oil 1L Variant #32,160.28,30.00,0,112.20,910,TRUE,56,118,4.4
+189,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #38,378.10,30.00,62,264.67,450,FALSE,111,54,4.1
+190,Meat & Seafood,Mutton Curry Cut Fresh Variant #38,863.16,30.00,73,604.21,750,FALSE,131,46,4.7
+191,Fruits & Vegetables,Fresh Garlic Pack Variant #16,108.87,10.00,14,97.98,300,FALSE,106,100,4.4
+192,"Dairy, Bread & Eggs",Brown Wheat Bread Variant #18,47.95,40.00,73,28.77,400,FALSE,93,74,4.2
+193,Munchies & Snacks,Too Yumm Karare Variant #18,34.78,25.00,0,26.09,112,TRUE,38,94,4.8
+194,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #20,152.66,25.00,61,114.50,800,FALSE,120,100,4.0
+195,Instant & Frozen Food,McCain French Fries Crispy Variant #25,153.46,5.00,86,145.79,420,FALSE,114,14,4.0
+196,Personal Care,Colgate Strong Teeth Toothpaste Variant #25,172.60,10.00,121,155.34,160,FALSE,188,25,3.7
+197,Cleaning Essentials,Comfort After Wash Fabric Conditioner Variant #33,247.25,10.00,136,222.53,688,FALSE,200,78,4.0
+198,Home & Kitchen,Fortune Premium Kachi Ghani Mustard Oil Variant #33,163.78,12.50,118,143.31,800,FALSE,136,132,4.4
+199,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #40,231.28,40.00,37,138.77,450,FALSE,84,5,4.4
+200,Meat & Seafood,Mutton Curry Cut Fresh Variant #40,571.35,25.00,22,428.51,600,FALSE,99,22,4.8
+201,Fruits & Vegetables,Coriander / Dhania Bundle Variant #17,35.43,40.00,100,21.26,80,FALSE,170,167,4.2
+202,"Dairy, Bread & Eggs",White Sandwich Bread Variant #19,47.76,0.00,18,47.76,400,FALSE,72,173,4.5
+203,Munchies & Snacks,Pringles Sour Cream & Onion Variant #19,194.31,20.00,0,155.45,128,TRUE,55,169,3.9
+204,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #21,188.36,30.00,123,131.85,1000,FALSE,213,39,3.8
+205,Instant & Frozen Food,MTR Ready to Eat Paneer Butter Masala Variant #26,214.93,30.00,0,150.45,240,TRUE,35,56,4.8
+206,Personal Care,Mamaearth Onion Hair Oil Variant #26,458.39,15.00,140,389.63,300,FALSE,210,14,4.6
+207,Cleaning Essentials,Harpic Power Plus Toilet Cleaner Variant #35,200.76,20.00,13,160.61,1200,FALSE,106,74,3.8
+208,Home & Kitchen,Tata Salt Vacuum Evaporated Variant #35,29.61,25.00,99,22.21,1000,FALSE,152,132,4.5
+209,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #42,301.29,40.00,22,180.77,240,FALSE,86,115,4.4
+210,Meat & Seafood,Mutton Curry Cut Fresh Variant #42,811.63,40.00,27,486.98,600,FALSE,47,174,4.1
+211,Fruits & Vegetables,Fresh Lemon 250g Variant #18,50.05,25.00,114,37.54,375,FALSE,168,15,4.6
+212,"Dairy, Bread & Eggs",Mother Dairy Dahi Variant #20,64.72,25.00,15,48.54,600,FALSE,34,98,4.3
+213,Munchies & Snacks,Haldiram's Bhujia Sev Variant #20,172.24,10.00,37,155.02,600,FALSE,124,13,3.9
+214,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #22,135.13,20.00,9,108.10,1000,FALSE,96,178,4.2
+215,Instant & Frozen Food,Bambino Roasted Vermicelli Variant #27,63.58,30.00,36,44.51,480,FALSE,113,106,4.1
+216,Personal Care,Lotus Herbals Sunscreen SPF 50 Variant #27,393.06,5.00,0,373.41,150,TRUE,33,137,4.2
+217,Cleaning Essentials,Surf Excel Easy Wash Detergent Powder Variant #37,202.84,15.00,115,172.41,1200,FALSE,152,130,3.9
+218,Home & Kitchen,Fortune Sunlite Sunflower Oil 1L Variant #37,156.63,5.00,114,148.80,1092,FALSE,135,175,4.1
+219,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #44,240.96,40.00,77,144.58,300,FALSE,107,97,4.3
+220,Meat & Seafood,Mutton Curry Cut Fresh Variant #44,522.12,12.50,61,456.86,400,FALSE,134,97,4.4
+221,Fruits & Vegetables,Royal Gala Apple Variant #19,232.81,40.00,0,139.69,320,TRUE,21,84,4.2
+222,"Dairy, Bread & Eggs",Amul Butter Pasteurized Variant #21,78.11,30.00,105,54.68,80,FALSE,188,37,4.9
+223,Munchies & Snacks,Doritos Cheese Nachos Variant #21,62.48,30.00,133,43.74,85,FALSE,187,146,4.5
+224,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #23,129.83,10.00,15,116.85,1000,FALSE,40,82,3.9
+225,Instant & Frozen Food,Maggi 2-Minute Masala Noodles 4-Pack Variant #29,69.76,12.50,133,61.04,224,FALSE,179,69,3.9
+226,Personal Care,Nivea Soft Moisturizing Cream Variant #29,352.67,15.00,0,299.77,80,TRUE,48,133,4.5
+227,Cleaning Essentials,Comfort After Wash Fabric Conditioner Variant #38,315.71,10.00,87,284.14,688,FALSE,169,12,3.8
+228,Home & Kitchen,Fortune Premium Kachi Ghani Mustard Oil Variant #38,270.84,15.00,107,230.21,800,FALSE,196,132,4.8
+229,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #46,336.84,15.00,104,286.31,450,FALSE,152,23,4.5
+230,Meat & Seafood,Mutton Curry Cut Fresh Variant #46,537.29,25.00,53,402.97,500,FALSE,106,85,4.7
+231,Fruits & Vegetables,Hybrid Potato Variant #20,51.18,20.00,34,40.94,800,FALSE,91,86,4.0
+232,"Dairy, Bread & Eggs",Amul Taaza Fresh Toned Milk Variant #22,26.57,30.00,25,18.60,600,FALSE,41,103,4.7
+233,Munchies & Snacks,Kurkure Masala Munch Variant #22,21.85,10.00,81,19.67,90,FALSE,115,132,4.9
+234,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #24,157.75,15.00,24,134.09,1500,FALSE,84,66,4.0
+235,Instant & Frozen Food,McCain French Fries Crispy Variant #30,157.05,0.00,121,157.05,336,FALSE,167,32,4.2
+236,Personal Care,Colgate Strong Teeth Toothpaste Variant #30,177.21,20.00,94,141.77,300,FALSE,109,18,4.4
+237,Cleaning Essentials,Harpic Power Plus Toilet Cleaner Variant #40,201.30,40.00,99,120.78,1500,FALSE,173,145,4.0
+238,Home & Kitchen,Tata Salt Vacuum Evaporated Variant #40,41.79,5.00,0,39.70,1500,TRUE,22,100,4.7
+239,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #48,295.65,20.00,51,236.52,450,FALSE,138,133,3.7
+240,Meat & Seafood,Mutton Curry Cut Fresh Variant #48,488.07,20.00,133,390.46,500,FALSE,201,160,4.8
+241,Fruits & Vegetables,Fresh Organic Onion Variant #21,67.34,20.00,77,53.87,1200,FALSE,162,134,4.7
+242,"Dairy, Bread & Eggs",Nutralite Garlic Butter Spread Variant #22,76.22,15.00,5,64.79,120,FALSE,62,177,3.8
+243,Munchies & Snacks,Lays Potato Chips India's Magic Masala Variant #23,21.83,15.00,7,18.56,75,FALSE,93,72,4.9
+244,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #25,188.72,12.50,123,165.13,1500,FALSE,154,42,4.7
+245,Instant & Frozen Food,MTR Ready to Eat Paneer Butter Masala Variant #31,155.13,5.00,113,147.37,450,FALSE,163,43,4.2
+246,Personal Care,Mamaearth Onion Hair Oil Variant #31,423.28,40.00,121,253.97,250,FALSE,138,137,3.9
+247,Cleaning Essentials,Surf Excel Easy Wash Detergent Powder Variant #42,174.68,30.00,81,122.28,1500,FALSE,113,141,4.1
+248,Home & Kitchen,Fortune Sunlite Sunflower Oil 1L Variant #42,183.40,15.00,50,155.89,1092,FALSE,91,147,4.1
+249,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #50,415.83,15.00,54,353.46,450,FALSE,152,86,4.3
+250,Meat & Seafood,Mutton Curry Cut Fresh Variant #50,703.48,15.00,140,597.96,750,FALSE,198,93,4.8
+251,Fruits & Vegetables,Fresh Garlic Pack Variant #21,109.06,15.00,0,92.70,240,TRUE,20,118,4.5
+252,"Dairy, Bread & Eggs",Epigamia Greek Yogurt Blueberries Variant #23,92.62,12.50,138,81.04,120,FALSE,182,40,3.8
+253,Munchies & Snacks,Haldiram's Soan Papdi Box Variant #23,237.35,12.50,136,207.68,500,FALSE,174,18,3.8
+254,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #26,144.37,30.00,0,101.06,800,TRUE,27,145,4.9
+255,Instant & Frozen Food,Bambino Roasted Vermicelli Variant #32,54.63,30.00,52,38.24,480,FALSE,98,78,4.5
+256,Personal Care,Lotus Herbals Sunscreen SPF 50 Variant #32,567.04,5.00,60,538.69,80,FALSE,138,49,4.2
+257,Cleaning Essentials,Comfort After Wash Fabric Conditioner Variant #43,360.44,0.00,102,360.44,860,FALSE,175,79,4.8
+258,Home & Kitchen,Fortune Premium Kachi Ghani Mustard Oil Variant #43,149.20,5.00,86,141.74,1500,FALSE,132,169,4.4
+259,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #52,326.54,10.00,120,293.89,300,FALSE,164,33,4.1
+260,Meat & Seafood,Mutton Curry Cut Fresh Variant #52,773.95,15.00,4,657.86,600,FALSE,57,150,4.5
+261,Fruits & Vegetables,Coriander / Dhania Bundle Variant #22,28.06,25.00,132,21.04,80,FALSE,183,107,4.5
+262,"Dairy, Bread & Eggs",Nestle A+ Slim Milk Variant #24,83.64,10.00,64,75.28,1200,FALSE,74,103,4.0
+263,Munchies & Snacks,Makaroo Roasted Makhana Salted Variant #24,199.14,20.00,3,159.31,96,FALSE,46,65,3.8
+264,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #27,123.59,15.00,129,105.05,1200,FALSE,229,35,4.5
+265,Instant & Frozen Food,Maggi 2-Minute Masala Noodles 4-Pack Variant #34,99.17,20.00,57,79.34,420,FALSE,84,44,4.2
+266,Personal Care,Nivea Soft Moisturizing Cream Variant #34,358.12,20.00,121,286.50,100,FALSE,199,68,4.5
+267,Cleaning Essentials,Harpic Power Plus Toilet Cleaner Variant #45,261.67,5.00,136,248.59,1200,FALSE,236,24,4.8
+268,Home & Kitchen,Tata Salt Vacuum Evaporated Variant #45,24.60,40.00,52,14.76,1000,FALSE,135,47,4.1
+269,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #54,331.81,5.00,126,315.22,450,FALSE,147,19,4.2
+270,Meat & Seafood,Mutton Curry Cut Fresh Variant #54,683.97,30.00,119,478.78,600,FALSE,215,10,4.2
+271,Fruits & Vegetables,Fresh Lemon 250g Variant #23,61.72,12.50,12,54.00,300,FALSE,76,21,4.3
+272,"Dairy, Bread & Eggs",Amul Processed Cheese Slices Variant #25,134.75,5.00,121,128.01,240,FALSE,135,109,3.9
+273,Munchies & Snacks,Act II Butter Microwave Popcorn Variant #25,49.21,25.00,98,36.91,120,FALSE,165,101,3.8
+274,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #28,206.49,40.00,0,123.89,800,TRUE,54,50,4.9
+275,Instant & Frozen Food,McCain French Fries Crispy Variant #35,161.27,10.00,58,145.14,336,FALSE,68,81,4.3
+276,Personal Care,Colgate Strong Teeth Toothpaste Variant #35,162.92,25.00,59,122.19,300,FALSE,100,93,3.9
+277,Cleaning Essentials,Surf Excel Easy Wash Detergent Powder Variant #47,158.43,5.00,0,150.51,1500,TRUE,94,162,4.6
+278,Home & Kitchen,Fortune Sunlite Sunflower Oil 1L Variant #47,248.26,0.00,18,248.26,728,FALSE,40,119,4.4
+279,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #56,368.31,0.00,12,368.31,450,FALSE,73,64,4.3
+280,Meat & Seafood,Mutton Curry Cut Fresh Variant #56,783.56,0.00,75,783.56,600,FALSE,114,152,4.4
+281,Fruits & Vegetables,Royal Gala Apple Variant #24,279.57,20.00,37,223.66,400,FALSE,131,110,4.1
+282,"Dairy, Bread & Eggs",Amul Malai Paneer Block Variant #26,92.69,10.00,110,83.42,300,FALSE,191,17,4.9
+283,Munchies & Snacks,NutriChoice Digestive Biscuits Variant #26,124.02,25.00,82,93.02,375,FALSE,181,109,3.9
+284,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #29,148.89,40.00,58,89.33,1000,FALSE,106,123,4.8
+285,Instant & Frozen Food,MTR Ready to Eat Paneer Butter Masala Variant #36,190.99,25.00,35,143.24,300,FALSE,94,70,3.9
+286,Personal Care,Mamaearth Onion Hair Oil Variant #36,562.46,30.00,24,393.72,250,FALSE,102,18,4.0
+287,Cleaning Essentials,Comfort After Wash Fabric Conditioner Variant #48,330.61,0.00,49,330.61,860,FALSE,134,127,4.0
+288,Home & Kitchen,Fortune Premium Kachi Ghani Mustard Oil Variant #48,265.46,15.00,4,225.64,1000,FALSE,41,35,4.6
+289,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #58,378.49,12.50,53,331.18,300,FALSE,113,146,4.1
+290,Meat & Seafood,Mutton Curry Cut Fresh Variant #58,588.90,30.00,92,412.23,600,FALSE,141,97,4.3
+291,Fruits & Vegetables,Hybrid Potato Variant #25,57.40,5.00,121,54.53,1000,FALSE,171,99,4.1
+292,"Dairy, Bread & Eggs",Farm Fresh Eggs 6 Pack Variant #27,54.08,12.50,5,47.32,525,FALSE,48,80,3.9
+293,Munchies & Snacks,Bisk Farm Salted Biscuits Variant #27,46.39,25.00,63,34.79,240,FALSE,136,70,4.6
+294,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #30,159.88,30.00,91,111.92,1000,FALSE,122,144,4.3
+295,Instant & Frozen Food,Bambino Roasted Vermicelli Variant #37,86.51,40.00,16,51.91,320,FALSE,93,24,4.8
+296,Personal Care,Lotus Herbals Sunscreen SPF 50 Variant #37,500.76,0.00,60,500.76,100,FALSE,78,7,4.0
+297,Cleaning Essentials,Harpic Power Plus Toilet Cleaner Variant #50,240.63,0.00,124,240.63,1500,FALSE,218,9,3.7
+298,Home & Kitchen,Tata Salt Vacuum Evaporated Variant #50,33.21,0.00,0,33.21,1200,TRUE,45,9,4.3
+299,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #60,367.22,25.00,46,275.42,240,FALSE,69,139,3.9
+300,Meat & Seafood,Mutton Curry Cut Fresh Variant #60,551.27,40.00,91,330.76,750,FALSE,135,25,4.1
+301,Fruits & Vegetables,Fresh Organic Onion Variant #26,81.32,12.50,58,71.16,800,FALSE,106,172,4.9
+302,"Dairy, Bread & Eggs",Brown Wheat Bread Variant #28,69.02,0.00,0,69.02,600,TRUE,58,146,4.3
+303,Munchies & Snacks,Too Yumm Karare Variant #28,37.37,10.00,0,33.63,90,TRUE,65,149,4.9
+304,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #31,207.44,40.00,59,124.46,1500,FALSE,96,74,3.8
+305,Instant & Frozen Food,Maggi 2-Minute Masala Noodles 4-Pack Variant #39,57.94,15.00,9,49.25,336,FALSE,41,9,4.9
+306,Personal Care,Nivea Soft Moisturizing Cream Variant #39,290.62,25.00,77,217.97,100,FALSE,107,150,4.7
+307,Cleaning Essentials,Surf Excel Easy Wash Detergent Powder Variant #52,182.31,40.00,36,109.39,800,FALSE,134,133,4.6
+308,Home & Kitchen,Fortune Sunlite Sunflower Oil 1L Variant #52,182.37,5.00,20,173.25,1365,FALSE,73,88,3.7
+309,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #62,282.53,30.00,92,197.77,450,FALSE,172,115,3.9
+310,Meat & Seafood,Mutton Curry Cut Fresh Variant #62,713.97,25.00,0,535.48,600,TRUE,89,68,4.6
+311,Fruits & Vegetables,Fresh Garlic Pack Variant #26,68.59,10.00,40,61.73,240,FALSE,99,97,3.8
+312,"Dairy, Bread & Eggs",White Sandwich Bread Variant #29,36.16,15.00,70,30.74,400,FALSE,93,27,3.9
+313,Munchies & Snacks,Pringles Sour Cream & Onion Variant #29,161.56,40.00,27,96.94,85,FALSE,40,95,4.4
+314,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #32,170.50,20.00,4,136.40,1500,FALSE,51,104,4.6
+315,Instant & Frozen Food,McCain French Fries Crispy Variant #40,196.11,40.00,63,117.67,420,FALSE,146,180,4.2
+316,Personal Care,Colgate Strong Teeth Toothpaste Variant #40,112.15,15.00,38,95.33,200,FALSE,56,116,4.0
+317,Cleaning Essentials,Comfort After Wash Fabric Conditioner Variant #53,262.55,5.00,64,249.42,1290,FALSE,154,157,4.4
+318,Home & Kitchen,Fortune Premium Kachi Ghani Mustard Oil Variant #53,207.29,10.00,102,186.56,1500,FALSE,154,89,4.2
+319,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #64,313.91,10.00,52,282.52,360,FALSE,123,50,4.9
+320,Meat & Seafood,Mutton Curry Cut Fresh Variant #64,872.08,15.00,126,741.27,500,FALSE,209,88,4.2
+321,Fruits & Vegetables,Coriander / Dhania Bundle Variant #27,41.15,25.00,52,30.86,100,FALSE,137,179,4.6
+322,"Dairy, Bread & Eggs",Mother Dairy Dahi Variant #30,36.85,30.00,54,25.79,480,FALSE,120,22,4.7
+323,Munchies & Snacks,Haldiram's Bhujia Sev Variant #30,176.40,25.00,36,132.30,480,FALSE,127,66,4.0
+324,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #33,127.11,25.00,19,95.33,1500,FALSE,86,154,4.2
+325,Instant & Frozen Food,MTR Ready to Eat Paneer Butter Masala Variant #41,184.74,25.00,93,138.56,240,FALSE,192,32,4.6
+326,Personal Care,Mamaearth Onion Hair Oil Variant #41,565.88,20.00,12,452.70,375,FALSE,94,89,4.9
+327,Cleaning Essentials,Harpic Power Plus Toilet Cleaner Variant #55,236.78,0.00,0,236.78,1000,TRUE,38,119,4.1
+328,Home & Kitchen,Tata Salt Vacuum Evaporated Variant #55,31.48,40.00,7,18.89,800,FALSE,78,80,4.2
+329,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #66,419.86,5.00,37,398.87,360,FALSE,91,92,4.2
+330,Meat & Seafood,Mutton Curry Cut Fresh Variant #66,557.44,30.00,25,390.21,750,FALSE,91,86,3.8
+331,Fruits & Vegetables,Fresh Lemon 250g Variant #28,37.41,5.00,0,35.54,200,TRUE,53,178,4.7
+332,"Dairy, Bread & Eggs",Amul Butter Pasteurized Variant #31,87.06,12.50,41,76.18,150,FALSE,93,123,4.0
+333,Munchies & Snacks,Doritos Cheese Nachos Variant #31,54.18,10.00,111,48.76,68,FALSE,171,162,4.8
+334,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #34,156.06,25.00,55,117.05,1200,FALSE,91,21,4.4
+335,Instant & Frozen Food,Bambino Roasted Vermicelli Variant #42,81.58,40.00,84,48.95,600,FALSE,119,34,4.0
+336,Personal Care,Lotus Herbals Sunscreen SPF 50 Variant #42,554.52,40.00,81,332.71,150,FALSE,167,161,4.2
+337,Cleaning Essentials,Surf Excel Easy Wash Detergent Powder Variant #57,149.59,20.00,45,119.67,1200,FALSE,141,162,4.4
+338,Home & Kitchen,Fortune Sunlite Sunflower Oil 1L Variant #57,222.33,20.00,0,177.86,728,TRUE,49,51,4.1
+339,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #68,256.20,25.00,36,192.15,450,FALSE,119,113,3.9
+340,Meat & Seafood,Mutton Curry Cut Fresh Variant #68,734.46,10.00,126,661.01,500,FALSE,172,52,4.1
+341,Fruits & Vegetables,Royal Gala Apple Variant #29,245.45,0.00,3,245.45,400,FALSE,75,54,4.7
+342,"Dairy, Bread & Eggs",Amul Taaza Fresh Toned Milk Variant #32,44.24,40.00,105,26.54,750,FALSE,202,111,4.6
+343,Munchies & Snacks,Kurkure Masala Munch Variant #32,22.21,10.00,0,19.99,90,TRUE,13,79,3.7
+344,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #35,134.03,15.00,118,113.93,1500,FALSE,200,145,4.3
+345,Instant & Frozen Food,Maggi 2-Minute Masala Noodles 4-Pack Variant #44,81.66,15.00,94,69.41,224,FALSE,173,117,4.4
+346,Personal Care,Nivea Soft Moisturizing Cream Variant #44,358.28,5.00,64,340.37,80,FALSE,112,120,4.0
+347,Cleaning Essentials,Comfort After Wash Fabric Conditioner Variant #58,364.92,5.00,31,346.67,860,FALSE,71,155,4.5
+348,Home & Kitchen,Fortune Premium Kachi Ghani Mustard Oil Variant #58,259.51,25.00,36,194.63,1000,FALSE,72,20,4.4
+349,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #70,334.19,40.00,75,200.51,360,FALSE,122,136,4.9
+350,Meat & Seafood,Mutton Curry Cut Fresh Variant #70,752.55,5.00,0,714.92,400,TRUE,62,75,4.7
+351,Fruits & Vegetables,Hybrid Potato Variant #30,44.44,10.00,83,40.00,1500,FALSE,124,130,3.9
+352,"Dairy, Bread & Eggs",Nutralite Garlic Butter Spread Variant #32,80.77,25.00,20,60.58,80,FALSE,111,108,4.3
+353,Munchies & Snacks,Lays Potato Chips India's Magic Masala Variant #33,19.90,20.00,125,15.92,40,FALSE,176,28,4.6
+354,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #36,156.93,20.00,137,125.54,1000,FALSE,197,114,4.7
+355,Instant & Frozen Food,McCain French Fries Crispy Variant #45,171.95,20.00,87,137.56,420,FALSE,167,149,4.7
+356,Personal Care,Colgate Strong Teeth Toothpaste Variant #45,168.98,0.00,0,168.98,300,TRUE,90,9,3.8
+357,Cleaning Essentials,Harpic Power Plus Toilet Cleaner Variant #60,301.08,30.00,110,210.76,1000,FALSE,145,171,4.1
+358,Home & Kitchen,Tata Salt Vacuum Evaporated Variant #60,39.54,15.00,0,33.61,1200,TRUE,56,26,4.1
+359,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #72,408.31,10.00,0,367.48,360,TRUE,90,64,4.2
+360,Meat & Seafood,Mutton Curry Cut Fresh Variant #72,509.67,5.00,0,484.19,400,TRUE,71,38,4.4
+361,Fruits & Vegetables,Fresh Organic Onion Variant #31,87.27,30.00,0,61.09,1200,TRUE,99,35,4.9
+362,"Dairy, Bread & Eggs",Epigamia Greek Yogurt Blueberries Variant #33,76.69,10.00,59,69.02,80,FALSE,118,31,3.8
+363,Munchies & Snacks,Haldiram's Soan Papdi Box Variant #33,190.31,15.00,0,161.76,500,TRUE,27,22,4.3
+364,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #37,112.83,10.00,55,101.55,1000,FALSE,145,110,4.4
+365,Instant & Frozen Food,MTR Ready to Eat Paneer Butter Masala Variant #46,177.55,12.50,0,155.36,300,TRUE,22,36,4.4
+366,Personal Care,Mamaearth Onion Hair Oil Variant #46,479.90,25.00,36,359.92,300,FALSE,77,170,3.8
+367,Cleaning Essentials,Surf Excel Easy Wash Detergent Powder Variant #62,201.85,15.00,7,171.57,1200,FALSE,101,57,4.3
+368,Home & Kitchen,Fortune Sunlite Sunflower Oil 1L Variant #62,202.42,25.00,14,151.81,1365,FALSE,54,103,3.8
+369,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #74,327.67,5.00,4,311.29,360,FALSE,60,38,4.2
+370,Meat & Seafood,Mutton Curry Cut Fresh Variant #74,818.50,25.00,45,613.88,400,FALSE,115,9,4.4
+371,Fruits & Vegetables,Fresh Garlic Pack Variant #31,64.77,12.50,0,56.67,300,TRUE,17,134,4.0
+372,"Dairy, Bread & Eggs",Nestle A+ Slim Milk Variant #34,116.90,25.00,103,87.68,1000,FALSE,123,76,3.8
+373,Munchies & Snacks,Makaroo Roasted Makhana Salted Variant #34,128.30,12.50,40,112.26,96,FALSE,118,105,4.4
+374,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #38,186.80,5.00,112,177.46,800,FALSE,152,67,3.8
+375,Instant & Frozen Food,Bambino Roasted Vermicelli Variant #47,66.25,30.00,15,46.38,400,FALSE,64,35,3.7
+376,Personal Care,Lotus Herbals Sunscreen SPF 50 Variant #47,353.94,0.00,89,353.94,120,FALSE,165,47,4.1
+377,Cleaning Essentials,Comfort After Wash Fabric Conditioner Variant #63,344.46,15.00,31,292.79,1032,FALSE,44,114,4.0
+378,Home & Kitchen,Fortune Premium Kachi Ghani Mustard Oil Variant #63,156.27,5.00,131,148.46,800,FALSE,187,132,4.7
+379,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #76,261.29,10.00,27,235.16,240,FALSE,110,63,4.6
+380,Meat & Seafood,Mutton Curry Cut Fresh Variant #76,473.06,0.00,121,473.06,750,FALSE,177,43,3.9
+381,Fruits & Vegetables,Coriander / Dhania Bundle Variant #32,44.17,0.00,108,44.17,120,FALSE,146,68,4.2
+382,"Dairy, Bread & Eggs",Amul Processed Cheese Slices Variant #35,208.67,15.00,96,177.37,160,FALSE,121,50,4.0
+383,Munchies & Snacks,Act II Butter Microwave Popcorn Variant #35,63.86,0.00,18,63.86,96,FALSE,87,84,4.1
+384,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #39,166.20,0.00,75,166.20,1200,FALSE,157,164,4.0
+385,Instant & Frozen Food,Maggi 2-Minute Masala Noodles 4-Pack Variant #49,71.93,30.00,51,50.35,280,FALSE,130,43,3.7
+386,Personal Care,Nivea Soft Moisturizing Cream Variant #49,260.89,12.50,3,228.28,80,FALSE,55,173,4.2
+387,Cleaning Essentials,Harpic Power Plus Toilet Cleaner Variant #65,283.08,15.00,0,240.62,1000,TRUE,77,112,4.3
+388,Home & Kitchen,Tata Salt Vacuum Evaporated Variant #65,23.57,10.00,24,21.21,1000,FALSE,39,138,4.2
+389,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #78,406.67,30.00,22,284.67,240,FALSE,106,134,3.9
+390,Meat & Seafood,Mutton Curry Cut Fresh Variant #78,810.64,5.00,16,770.11,500,FALSE,81,65,4.1
+391,Fruits & Vegetables,Fresh Lemon 250g Variant #33,62.80,25.00,84,47.10,375,FALSE,134,74,4.0
+392,"Dairy, Bread & Eggs",Amul Malai Paneer Block Variant #36,160.65,10.00,28,144.59,160,FALSE,57,47,4.2
+393,Munchies & Snacks,NutriChoice Digestive Biscuits Variant #36,86.68,5.00,54,82.35,300,FALSE,121,123,4.0
+394,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #40,123.75,10.00,78,111.38,800,FALSE,178,60,4.7
+395,Instant & Frozen Food,McCain French Fries Crispy Variant #50,154.42,5.00,92,146.70,336,FALSE,152,178,4.1
+396,Personal Care,Colgate Strong Teeth Toothpaste Variant #50,171.76,10.00,0,154.58,300,TRUE,61,147,4.6
+397,Cleaning Essentials,Surf Excel Easy Wash Detergent Powder Variant #67,165.73,30.00,0,116.01,800,TRUE,27,8,3.8
+398,Home & Kitchen,Fortune Sunlite Sunflower Oil 1L Variant #67,235.67,12.50,0,206.21,1092,TRUE,61,180,4.5
+399,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #80,356.61,15.00,20,303.12,240,FALSE,32,55,4.8
+400,Meat & Seafood,Mutton Curry Cut Fresh Variant #80,655.14,10.00,0,589.63,400,TRUE,52,15,4.8
+401,Fruits & Vegetables,Royal Gala Apple Variant #34,183.80,25.00,102,137.85,320,FALSE,175,102,4.5
+402,"Dairy, Bread & Eggs",Farm Fresh Eggs 6 Pack Variant #37,59.86,12.50,71,52.38,525,FALSE,116,43,3.7
+403,Munchies & Snacks,Bisk Farm Salted Biscuits Variant #37,55.50,12.50,128,48.56,300,FALSE,190,20,3.8
+404,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #41,149.54,25.00,135,112.16,800,FALSE,176,102,4.6
+405,Instant & Frozen Food,MTR Ready to Eat Paneer Butter Masala Variant #51,168.22,40.00,89,100.93,360,FALSE,171,104,4.0
+406,Personal Care,Mamaearth Onion Hair Oil Variant #51,367.39,12.50,0,321.47,200,TRUE,45,125,4.3
+407,Cleaning Essentials,Comfort After Wash Fabric Conditioner Variant #68,347.57,12.50,26,304.12,860,FALSE,67,73,4.3
+408,Home & Kitchen,Fortune Premium Kachi Ghani Mustard Oil Variant #68,250.47,0.00,57,250.47,1500,FALSE,140,95,4.8
+409,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #82,425.81,10.00,82,383.23,360,FALSE,181,156,3.7
+410,Meat & Seafood,Mutton Curry Cut Fresh Variant #82,761.33,10.00,49,685.20,600,FALSE,122,49,4.3
+411,Fruits & Vegetables,Hybrid Potato Variant #35,43.16,12.50,6,37.77,1500,FALSE,83,5,4.1
+412,"Dairy, Bread & Eggs",Brown Wheat Bread Variant #38,67.64,10.00,46,60.88,320,FALSE,97,10,3.9
+413,Munchies & Snacks,Too Yumm Karare Variant #38,38.80,10.00,135,34.92,60,FALSE,191,100,4.5
+414,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #42,176.89,5.00,83,168.05,1000,FALSE,110,116,4.7
+415,Instant & Frozen Food,Bambino Roasted Vermicelli Variant #52,88.35,20.00,92,70.68,400,FALSE,130,101,4.1
+416,Personal Care,Lotus Herbals Sunscreen SPF 50 Variant #52,506.37,10.00,1,455.73,150,FALSE,100,150,3.7
+417,Cleaning Essentials,Harpic Power Plus Toilet Cleaner Variant #70,262.66,12.50,27,229.83,1000,FALSE,100,89,4.6
+418,Home & Kitchen,Tata Salt Vacuum Evaporated Variant #70,27.06,20.00,23,21.65,1200,FALSE,123,119,3.7
+419,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #84,269.83,5.00,28,256.34,240,FALSE,38,103,4.2
+420,Meat & Seafood,Mutton Curry Cut Fresh Variant #84,645.32,10.00,127,580.79,600,FALSE,185,144,4.2
+421,Fruits & Vegetables,Fresh Organic Onion Variant #36,103.51,12.50,19,90.57,1200,FALSE,33,10,4.1
+422,"Dairy, Bread & Eggs",White Sandwich Bread Variant #39,65.98,5.00,97,62.68,320,FALSE,127,145,4.8
+423,Munchies & Snacks,Pringles Sour Cream & Onion Variant #39,215.27,20.00,124,172.22,85,FALSE,224,115,4.8
+424,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #43,128.17,25.00,26,96.13,1000,FALSE,78,53,4.2
+425,Instant & Frozen Food,Maggi 2-Minute Masala Noodles 4-Pack Variant #54,80.78,40.00,73,48.47,280,FALSE,121,29,3.8
+426,Personal Care,Nivea Soft Moisturizing Cream Variant #54,288.06,30.00,93,201.64,150,FALSE,103,27,4.1
+427,Cleaning Essentials,Surf Excel Easy Wash Detergent Powder Variant #72,214.78,30.00,7,150.35,1000,FALSE,43,168,4.1
+428,Home & Kitchen,Fortune Sunlite Sunflower Oil 1L Variant #72,150.04,5.00,102,142.54,1365,FALSE,172,174,4.0
+429,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #86,356.05,25.00,98,267.04,300,FALSE,155,119,3.8
+430,Meat & Seafood,Mutton Curry Cut Fresh Variant #86,653.61,15.00,69,555.57,400,FALSE,151,43,4.6
+431,Fruits & Vegetables,Fresh Garlic Pack Variant #36,101.38,5.00,139,96.31,200,FALSE,201,146,3.8
+432,"Dairy, Bread & Eggs",Mother Dairy Dahi Variant #40,48.19,40.00,138,28.91,600,FALSE,235,151,4.8
+433,Munchies & Snacks,Haldiram's Bhujia Sev Variant #40,147.34,5.00,9,139.97,400,FALSE,83,35,4.8
+434,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #44,156.01,10.00,50,140.41,800,FALSE,76,113,3.8
+435,Instant & Frozen Food,McCain French Fries Crispy Variant #55,191.73,12.50,38,167.76,504,FALSE,124,86,4.8
+436,Personal Care,Colgate Strong Teeth Toothpaste Variant #55,179.99,5.00,0,170.99,300,TRUE,81,146,4.1
+437,Cleaning Essentials,Comfort After Wash Fabric Conditioner Variant #73,258.27,30.00,4,180.79,1290,FALSE,103,33,4.2
+438,Home & Kitchen,Fortune Premium Kachi Ghani Mustard Oil Variant #73,167.19,5.00,26,158.83,1200,FALSE,72,110,4.0
+439,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #88,358.63,30.00,0,251.04,450,TRUE,45,41,4.4
+440,Meat & Seafood,Mutton Curry Cut Fresh Variant #88,753.18,25.00,0,564.88,500,TRUE,52,17,4.6
+441,Fruits & Vegetables,Coriander / Dhania Bundle Variant #37,43.34,20.00,0,34.67,120,TRUE,48,76,4.7
+442,"Dairy, Bread & Eggs",Amul Butter Pasteurized Variant #41,84.05,5.00,59,79.85,120,FALSE,86,118,4.6
+443,Munchies & Snacks,Doritos Cheese Nachos Variant #41,51.23,25.00,23,38.42,127,FALSE,57,59,4.8
+444,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #45,151.90,30.00,96,106.33,1000,FALSE,113,21,4.1
+445,Instant & Frozen Food,MTR Ready to Eat Paneer Butter Masala Variant #56,184.76,10.00,135,166.28,240,FALSE,217,49,3.9
+446,Personal Care,Mamaearth Onion Hair Oil Variant #56,620.99,0.00,117,620.99,300,FALSE,133,55,4.0
+447,Cleaning Essentials,Harpic Power Plus Toilet Cleaner Variant #75,295.94,40.00,32,177.56,800,FALSE,129,66,4.1
+448,Home & Kitchen,Tata Salt Vacuum Evaporated Variant #75,34.04,10.00,122,30.64,1200,FALSE,207,93,3.9
+449,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #90,406.45,5.00,99,386.13,300,FALSE,115,151,4.6
+450,Meat & Seafood,Mutton Curry Cut Fresh Variant #90,560.51,12.50,53,490.45,750,FALSE,97,136,3.7
+451,Fruits & Vegetables,Fresh Lemon 250g Variant #38,60.58,0.00,34,60.58,250,FALSE,126,158,4.7
+452,"Dairy, Bread & Eggs",Amul Taaza Fresh Toned Milk Variant #42,28.70,15.00,71,24.39,750,FALSE,135,94,4.3
+453,Munchies & Snacks,Kurkure Masala Munch Variant #42,19.05,15.00,102,16.19,72,FALSE,186,6,4.3
+454,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #46,176.91,20.00,73,141.53,800,FALSE,121,128,3.8
+455,Instant & Frozen Food,Bambino Roasted Vermicelli Variant #57,89.51,20.00,67,71.61,480,FALSE,160,53,3.9
+456,Personal Care,Lotus Herbals Sunscreen SPF 50 Variant #57,527.65,0.00,104,527.65,120,FALSE,198,179,3.9
+457,Cleaning Essentials,Surf Excel Easy Wash Detergent Powder Variant #77,139.03,30.00,67,97.32,1500,FALSE,130,104,4.6
+458,Home & Kitchen,Fortune Sunlite Sunflower Oil 1L Variant #77,211.42,12.50,57,184.99,1365,FALSE,154,176,4.1
+459,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #92,287.89,10.00,47,259.10,240,FALSE,94,125,3.9
+460,Meat & Seafood,Mutton Curry Cut Fresh Variant #92,578.82,40.00,47,347.29,600,FALSE,144,172,3.8
+461,Fruits & Vegetables,Royal Gala Apple Variant #39,230.71,15.00,85,196.10,480,FALSE,142,154,4.1
+462,"Dairy, Bread & Eggs",Nutralite Garlic Butter Spread Variant #42,90.73,30.00,0,63.51,80,TRUE,91,125,4.8
+463,Munchies & Snacks,Lays Potato Chips India's Magic Masala Variant #43,23.01,25.00,106,17.26,50,FALSE,122,40,4.9
+464,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #47,145.58,30.00,47,101.91,1500,FALSE,67,90,4.5
+465,Instant & Frozen Food,Maggi 2-Minute Masala Noodles 4-Pack Variant #59,62.82,0.00,0,62.82,280,TRUE,45,48,4.4
+466,Personal Care,Nivea Soft Moisturizing Cream Variant #59,218.62,5.00,0,207.69,150,TRUE,65,108,4.2
+467,Cleaning Essentials,Comfort After Wash Fabric Conditioner Variant #78,294.89,0.00,0,294.89,1032,TRUE,35,8,4.8
+468,Home & Kitchen,Fortune Premium Kachi Ghani Mustard Oil Variant #78,246.01,40.00,2,147.61,1000,FALSE,92,62,4.5
+469,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #94,296.70,10.00,0,267.03,360,TRUE,74,47,3.8
+470,Meat & Seafood,Mutton Curry Cut Fresh Variant #94,490.88,15.00,134,417.25,600,FALSE,220,116,4.8
+471,Fruits & Vegetables,Hybrid Potato Variant #40,74.84,20.00,126,59.87,1000,FALSE,181,47,4.8
+472,"Dairy, Bread & Eggs",Epigamia Greek Yogurt Blueberries Variant #43,100.99,25.00,0,75.74,100,TRUE,38,59,4.6
+473,Munchies & Snacks,Haldiram's Soan Papdi Box Variant #43,218.30,10.00,0,196.47,400,TRUE,93,101,4.8
+474,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #48,137.07,40.00,13,82.24,800,FALSE,107,172,4.7
+475,Instant & Frozen Food,McCain French Fries Crispy Variant #60,125.06,5.00,98,118.81,504,FALSE,123,126,4.5
+476,Personal Care,Colgate Strong Teeth Toothpaste Variant #60,117.98,0.00,26,117.98,240,FALSE,120,164,4.4
+477,Cleaning Essentials,Harpic Power Plus Toilet Cleaner Variant #80,192.64,5.00,31,183.01,800,FALSE,77,32,4.3
+478,Home & Kitchen,Tata Salt Vacuum Evaporated Variant #80,34.34,15.00,52,29.19,1500,FALSE,107,80,3.9
+479,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #96,337.35,12.50,124,295.18,300,FALSE,176,5,3.7
+480,Meat & Seafood,Mutton Curry Cut Fresh Variant #96,508.76,5.00,127,483.32,400,FALSE,156,135,3.8
+481,Fruits & Vegetables,Fresh Organic Onion Variant #41,97.99,15.00,117,83.29,1200,FALSE,164,123,3.8
+482,"Dairy, Bread & Eggs",Nestle A+ Slim Milk Variant #44,123.23,0.00,93,123.23,1200,FALSE,189,114,4.6
+483,Munchies & Snacks,Makaroo Roasted Makhana Salted Variant #44,129.97,0.00,0,129.97,80,TRUE,27,89,4.1
+484,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #49,154.90,15.00,24,131.66,1200,FALSE,81,51,3.8
+485,Instant & Frozen Food,MTR Ready to Eat Paneer Butter Masala Variant #61,172.83,30.00,99,120.98,450,FALSE,197,112,4.5
+486,Personal Care,Mamaearth Onion Hair Oil Variant #61,609.67,5.00,0,579.19,250,TRUE,17,31,4.2
+487,Cleaning Essentials,Surf Excel Easy Wash Detergent Powder Variant #82,206.30,30.00,98,144.41,800,FALSE,153,180,4.8
+488,Home & Kitchen,Fortune Sunlite Sunflower Oil 1L Variant #82,229.09,10.00,125,206.18,1365,FALSE,149,117,3.8
+489,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #98,280.19,20.00,0,224.15,300,TRUE,96,176,4.7
+490,Meat & Seafood,Mutton Curry Cut Fresh Variant #98,686.39,5.00,64,652.07,600,FALSE,135,174,4.5
+491,Fruits & Vegetables,Fresh Garlic Pack Variant #41,85.55,40.00,14,51.33,200,FALSE,25,134,4.7
+492,"Dairy, Bread & Eggs",Amul Processed Cheese Slices Variant #45,223.41,10.00,0,201.07,240,TRUE,72,66,4.1
+493,Munchies & Snacks,Act II Butter Microwave Popcorn Variant #45,54.71,40.00,97,32.83,80,FALSE,158,25,4.3
+494,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #50,190.52,30.00,0,133.36,1500,TRUE,73,85,3.8
+495,Instant & Frozen Food,Bambino Roasted Vermicelli Variant #62,68.89,0.00,0,68.89,320,TRUE,62,147,4.4
+496,Personal Care,Lotus Herbals Sunscreen SPF 50 Variant #62,544.36,15.00,53,462.71,150,FALSE,146,92,4.1
+497,Cleaning Essentials,Comfort After Wash Fabric Conditioner Variant #83,217.88,12.50,85,190.64,1290,FALSE,166,173,4.1
+498,Home & Kitchen,Fortune Premium Kachi Ghani Mustard Oil Variant #83,206.60,5.00,57,196.27,1200,FALSE,67,95,4.7
+499,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #100,420.40,15.00,96,357.34,240,FALSE,195,16,4.8
+500,Meat & Seafood,Mutton Curry Cut Fresh Variant #100,675.37,25.00,0,506.53,500,TRUE,88,53,3.8
+501,Fruits & Vegetables,Coriander / Dhania Bundle Variant #42,41.90,12.50,49,36.66,80,FALSE,102,111,3.8
+502,"Dairy, Bread & Eggs",Amul Malai Paneer Block Variant #46,136.76,5.00,116,129.92,200,FALSE,184,132,3.7
+503,Munchies & Snacks,NutriChoice Digestive Biscuits Variant #46,111.80,40.00,124,67.08,250,FALSE,199,153,3.9
+504,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #51,191.89,5.00,83,182.30,1500,FALSE,157,112,4.9
+505,Instant & Frozen Food,Maggi 2-Minute Masala Noodles 4-Pack Variant #64,98.00,12.50,88,85.75,420,FALSE,135,39,3.9
+506,Personal Care,Nivea Soft Moisturizing Cream Variant #64,293.22,40.00,81,175.93,100,FALSE,161,56,4.0
+507,Cleaning Essentials,Harpic Power Plus Toilet Cleaner Variant #85,279.51,20.00,34,223.61,1000,FALSE,134,133,4.4
+508,Home & Kitchen,Tata Salt Vacuum Evaporated Variant #85,34.88,5.00,123,33.14,1500,FALSE,207,177,4.6
+509,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #102,395.86,15.00,109,336.48,240,FALSE,120,11,4.2
+510,Meat & Seafood,Mutton Curry Cut Fresh Variant #102,493.92,0.00,42,493.92,600,FALSE,88,42,4.7
+511,Fruits & Vegetables,Fresh Lemon 250g Variant #43,57.75,15.00,139,49.09,300,FALSE,153,120,3.8
+512,"Dairy, Bread & Eggs",Farm Fresh Eggs 6 Pack Variant #47,91.50,40.00,100,54.90,420,FALSE,140,175,3.8
+513,Munchies & Snacks,Bisk Farm Salted Biscuits Variant #47,48.02,25.00,81,36.02,160,FALSE,161,8,4.6
+514,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #52,131.90,30.00,95,92.33,1000,FALSE,180,54,4.1
+515,Instant & Frozen Food,McCain French Fries Crispy Variant #65,138.63,5.00,45,131.70,336,FALSE,120,101,3.7
+516,Personal Care,Colgate Strong Teeth Toothpaste Variant #65,124.42,15.00,0,105.76,240,TRUE,84,6,4.1
+517,Cleaning Essentials,Surf Excel Easy Wash Detergent Powder Variant #87,220.45,10.00,0,198.41,800,TRUE,51,165,4.4
+518,Home & Kitchen,Fortune Sunlite Sunflower Oil 1L Variant #87,221.08,30.00,92,154.76,1092,FALSE,111,139,4.0
+519,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #104,264.68,5.00,41,251.45,450,FALSE,104,28,4.1
+520,Meat & Seafood,Mutton Curry Cut Fresh Variant #104,836.84,20.00,76,669.47,750,FALSE,113,148,4.7
+521,Fruits & Vegetables,Royal Gala Apple Variant #44,327.09,0.00,0,327.09,600,TRUE,54,66,4.8
+522,"Dairy, Bread & Eggs",Brown Wheat Bread Variant #48,67.63,12.50,83,59.18,320,FALSE,141,103,4.0
+523,Munchies & Snacks,Too Yumm Karare Variant #48,39.20,0.00,96,39.20,112,FALSE,171,129,3.8
+524,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #53,200.03,12.50,22,175.03,1000,FALSE,44,142,4.3
+525,Instant & Frozen Food,MTR Ready to Eat Paneer Butter Masala Variant #66,198.22,12.50,55,173.44,450,FALSE,152,31,3.9
+526,Personal Care,Mamaearth Onion Hair Oil Variant #66,619.68,25.00,19,464.76,250,FALSE,116,11,4.3
+527,Cleaning Essentials,Comfort After Wash Fabric Conditioner Variant #88,268.37,5.00,0,254.95,1032,TRUE,32,147,3.8
+528,Home & Kitchen,Fortune Premium Kachi Ghani Mustard Oil Variant #88,254.40,15.00,116,216.24,1500,FALSE,206,115,4.1
+529,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #106,305.71,5.00,17,290.42,240,FALSE,101,23,4.1
+530,Meat & Seafood,Mutton Curry Cut Fresh Variant #106,679.67,15.00,78,577.72,400,FALSE,165,77,4.6
+531,Fruits & Vegetables,Hybrid Potato Variant #45,55.32,25.00,8,41.49,1000,FALSE,78,141,4.0
+532,"Dairy, Bread & Eggs",White Sandwich Bread Variant #49,59.52,40.00,37,35.71,480,FALSE,85,7,4.4
+533,Munchies & Snacks,Pringles Sour Cream & Onion Variant #49,172.34,5.00,0,163.72,160,TRUE,83,142,4.4
+534,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #54,120.34,12.50,89,105.30,1500,FALSE,126,170,4.7
+535,Instant & Frozen Food,Bambino Roasted Vermicelli Variant #67,53.98,10.00,65,48.58,320,FALSE,99,51,4.5
+536,Personal Care,Lotus Herbals Sunscreen SPF 50 Variant #67,472.86,0.00,119,472.86,80,FALSE,211,79,4.5
+537,Cleaning Essentials,Harpic Power Plus Toilet Cleaner Variant #90,209.73,12.50,125,183.51,1200,FALSE,177,37,4.5
+538,Home & Kitchen,Tata Salt Vacuum Evaporated Variant #90,27.00,15.00,50,22.95,1500,FALSE,100,120,4.1
+539,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #108,359.55,10.00,94,323.60,450,FALSE,144,48,3.7
+540,Meat & Seafood,Mutton Curry Cut Fresh Variant #108,573.67,12.50,112,501.96,600,FALSE,157,39,4.5
+541,Fruits & Vegetables,Fresh Organic Onion Variant #46,77.41,30.00,92,54.19,1500,FALSE,141,146,3.8
+542,"Dairy, Bread & Eggs",Mother Dairy Dahi Variant #50,56.33,5.00,36,53.51,400,FALSE,114,72,4.6
+543,Munchies & Snacks,Haldiram's Bhujia Sev Variant #50,161.02,5.00,130,152.97,320,FALSE,220,153,4.4
+544,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #55,187.38,12.50,67,163.96,1500,FALSE,146,172,4.6
+545,Instant & Frozen Food,Maggi 2-Minute Masala Noodles 4-Pack Variant #69,71.81,12.50,75,62.83,420,FALSE,102,133,4.3
+546,Personal Care,Nivea Soft Moisturizing Cream Variant #69,258.66,40.00,0,155.20,100,TRUE,40,136,3.9
+547,Cleaning Essentials,Surf Excel Easy Wash Detergent Powder Variant #92,154.95,10.00,124,139.45,800,FALSE,179,61,4.6
+548,Home & Kitchen,Fortune Sunlite Sunflower Oil 1L Variant #92,168.39,15.00,11,143.13,910,FALSE,106,137,4.8
+549,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #110,300.07,30.00,12,210.05,360,FALSE,27,31,4.5
+550,Meat & Seafood,Mutton Curry Cut Fresh Variant #110,687.33,15.00,68,584.23,500,FALSE,152,101,4.5
+551,Fruits & Vegetables,Fresh Garlic Pack Variant #46,84.46,5.00,97,80.24,300,FALSE,135,95,4.7
+552,"Dairy, Bread & Eggs",Amul Butter Pasteurized Variant #51,62.49,30.00,2,43.74,100,FALSE,76,117,3.9
+553,Munchies & Snacks,Doritos Cheese Nachos Variant #51,42.70,15.00,48,36.30,102,FALSE,78,159,4.6
+554,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #56,123.60,12.50,85,108.15,1500,FALSE,109,177,4.3
+555,Instant & Frozen Food,McCain French Fries Crispy Variant #70,142.12,10.00,106,127.91,420,FALSE,118,16,3.9
+556,Personal Care,Colgate Strong Teeth Toothpaste Variant #70,151.83,10.00,11,136.65,200,FALSE,94,19,3.9
+557,Cleaning Essentials,Comfort After Wash Fabric Conditioner Variant #93,375.89,40.00,5,225.53,1032,FALSE,99,26,4.0
+558,Home & Kitchen,Fortune Premium Kachi Ghani Mustard Oil Variant #93,226.55,30.00,44,158.59,1500,FALSE,82,158,3.9
+559,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #112,344.24,10.00,131,309.82,300,FALSE,174,180,4.1
+560,Meat & Seafood,Mutton Curry Cut Fresh Variant #112,659.28,5.00,99,626.32,400,FALSE,125,9,3.9
+561,Fruits & Vegetables,Coriander / Dhania Bundle Variant #47,42.05,40.00,39,25.23,80,FALSE,126,50,4.3
+562,"Dairy, Bread & Eggs",Amul Taaza Fresh Toned Milk Variant #52,36.91,0.00,137,36.91,400,FALSE,211,28,4.3
+563,Munchies & Snacks,Kurkure Masala Munch Variant #52,17.82,40.00,111,10.69,135,FALSE,187,99,4.7
+564,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #57,180.37,25.00,124,135.28,1200,FALSE,182,155,4.7
+565,Instant & Frozen Food,MTR Ready to Eat Paneer Butter Masala Variant #71,229.68,5.00,66,218.20,300,FALSE,137,26,4.0
+566,Personal Care,Mamaearth Onion Hair Oil Variant #71,634.77,25.00,2,476.08,200,FALSE,102,152,4.3
+567,Cleaning Essentials,Harpic Power Plus Toilet Cleaner Variant #95,250.22,25.00,81,187.66,1200,FALSE,143,32,3.9
+568,Home & Kitchen,Tata Salt Vacuum Evaporated Variant #95,35.17,15.00,138,29.89,1200,FALSE,202,161,4.0
+569,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #114,363.78,12.50,124,318.31,360,FALSE,156,148,4.4
+570,Meat & Seafood,Mutton Curry Cut Fresh Variant #114,576.81,15.00,102,490.29,400,FALSE,129,63,4.2
+571,Fruits & Vegetables,Fresh Lemon 250g Variant #48,58.03,10.00,0,52.23,375,TRUE,75,91,4.7
+572,"Dairy, Bread & Eggs",Nutralite Garlic Butter Spread Variant #52,79.94,0.00,2,79.94,100,FALSE,23,125,4.8
+573,Munchies & Snacks,Lays Potato Chips India's Magic Masala Variant #53,22.10,5.00,95,21.00,40,FALSE,115,103,4.8
+574,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #58,151.26,40.00,15,90.76,1500,FALSE,47,117,3.7
+575,Instant & Frozen Food,Bambino Roasted Vermicelli Variant #72,83.72,40.00,9,50.23,400,FALSE,95,162,3.9
+576,Personal Care,Lotus Herbals Sunscreen SPF 50 Variant #72,325.97,12.50,41,285.22,120,FALSE,62,107,4.1
+577,Cleaning Essentials,Surf Excel Easy Wash Detergent Powder Variant #97,183.02,12.50,18,160.14,1200,FALSE,39,148,4.8
+578,Home & Kitchen,Fortune Sunlite Sunflower Oil 1L Variant #97,182.64,15.00,50,155.24,1365,FALSE,118,152,3.7
+579,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #116,262.92,40.00,0,157.75,360,TRUE,19,92,4.8
+580,Meat & Seafood,Mutton Curry Cut Fresh Variant #116,803.62,15.00,65,683.08,750,FALSE,163,101,4.4
+581,Fruits & Vegetables,Royal Gala Apple Variant #49,294.57,20.00,118,235.66,600,FALSE,215,155,4.7
+582,"Dairy, Bread & Eggs",Epigamia Greek Yogurt Blueberries Variant #53,79.62,15.00,0,67.68,100,TRUE,91,178,4.5
+583,Munchies & Snacks,Haldiram's Soan Papdi Box Variant #53,244.82,25.00,133,183.62,400,FALSE,211,72,4.0
+584,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #59,121.11,20.00,0,96.89,1500,TRUE,32,85,4.1
+585,Instant & Frozen Food,Maggi 2-Minute Masala Noodles 4-Pack Variant #74,96.97,15.00,49,82.42,280,FALSE,122,65,4.6
+586,Personal Care,Nivea Soft Moisturizing Cream Variant #74,338.62,12.50,64,296.29,120,FALSE,153,44,4.6
+587,Cleaning Essentials,Comfort After Wash Fabric Conditioner Variant #98,229.82,5.00,127,218.33,688,FALSE,215,143,4.8
+588,Home & Kitchen,Fortune Premium Kachi Ghani Mustard Oil Variant #98,257.82,20.00,127,206.26,1200,FALSE,210,130,3.9
+589,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #118,380.47,40.00,57,228.28,300,FALSE,140,18,4.3
+590,Meat & Seafood,Mutton Curry Cut Fresh Variant #118,646.77,40.00,0,388.06,750,TRUE,54,180,4.6
+591,Fruits & Vegetables,Hybrid Potato Variant #50,56.00,5.00,118,53.20,800,FALSE,168,8,4.5
+592,"Dairy, Bread & Eggs",Nestle A+ Slim Milk Variant #54,95.90,5.00,67,91.11,1200,FALSE,100,65,4.0
+593,Munchies & Snacks,Makaroo Roasted Makhana Salted Variant #54,220.65,20.00,128,176.52,80,FALSE,192,112,4.5
+594,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #60,148.49,25.00,47,111.37,1000,FALSE,130,152,4.5
+595,Instant & Frozen Food,McCain French Fries Crispy Variant #75,205.49,15.00,111,174.67,420,FALSE,169,42,4.7
+596,Personal Care,Colgate Strong Teeth Toothpaste Variant #75,164.62,30.00,46,115.23,300,FALSE,109,39,4.9
+597,Cleaning Essentials,Harpic Power Plus Toilet Cleaner Variant #100,299.83,40.00,81,179.90,1200,FALSE,153,69,4.4
+598,Home & Kitchen,Tata Salt Vacuum Evaporated Variant #100,33.53,25.00,0,25.15,800,TRUE,30,60,4.7
+599,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #120,323.07,5.00,86,306.92,360,FALSE,129,97,4.4
+600,Meat & Seafood,Mutton Curry Cut Fresh Variant #120,856.85,15.00,106,728.32,600,FALSE,131,178,4.9
+601,Fruits & Vegetables,Fresh Organic Onion Variant #51,70.45,40.00,73,42.27,1200,FALSE,128,177,4.3
+602,"Dairy, Bread & Eggs",Amul Processed Cheese Slices Variant #55,214.77,30.00,98,150.34,240,FALSE,186,123,4.5
+603,Munchies & Snacks,Act II Butter Microwave Popcorn Variant #55,49.58,10.00,87,44.62,120,FALSE,150,23,3.8
+604,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #61,145.68,20.00,75,116.54,1200,FALSE,175,159,4.5
+605,Instant & Frozen Food,MTR Ready to Eat Paneer Butter Masala Variant #76,158.38,30.00,93,110.87,450,FALSE,178,110,3.9
+606,Personal Care,Mamaearth Onion Hair Oil Variant #76,627.68,10.00,65,564.91,200,FALSE,164,58,3.9
+607,Cleaning Essentials,Surf Excel Easy Wash Detergent Powder Variant #102,148.26,5.00,122,140.85,800,FALSE,202,11,4.6
+608,Home & Kitchen,Fortune Sunlite Sunflower Oil 1L Variant #102,204.19,5.00,0,193.98,910,TRUE,89,26,4.5
+609,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #122,404.65,15.00,73,343.95,300,FALSE,139,38,4.3
+610,Meat & Seafood,Mutton Curry Cut Fresh Variant #122,542.46,0.00,84,542.46,750,FALSE,154,143,4.8
+611,Fruits & Vegetables,Fresh Garlic Pack Variant #51,94.72,10.00,139,85.25,300,FALSE,171,166,4.6
+612,"Dairy, Bread & Eggs",Amul Malai Paneer Block Variant #56,155.55,25.00,137,116.66,240,FALSE,186,128,4.3
+613,Munchies & Snacks,NutriChoice Digestive Biscuits Variant #56,115.88,30.00,106,81.12,250,FALSE,149,82,3.7
+614,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #62,163.28,10.00,121,146.95,800,FALSE,199,130,4.8
+615,Instant & Frozen Food,Bambino Roasted Vermicelli Variant #77,68.04,0.00,75,68.04,400,FALSE,161,6,4.4
+616,Personal Care,Lotus Herbals Sunscreen SPF 50 Variant #77,368.14,40.00,64,220.88,150,FALSE,94,101,4.0
+617,Cleaning Essentials,Comfort After Wash Fabric Conditioner Variant #103,222.42,12.50,70,194.62,1032,FALSE,116,110,3.9
+618,Home & Kitchen,Fortune Premium Kachi Ghani Mustard Oil Variant #103,156.87,10.00,117,141.18,1500,FALSE,206,74,4.5
+619,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #124,326.15,20.00,0,260.92,240,TRUE,16,52,4.9
+620,Meat & Seafood,Mutton Curry Cut Fresh Variant #124,588.51,10.00,3,529.66,400,FALSE,42,43,3.7
+621,Fruits & Vegetables,Coriander / Dhania Bundle Variant #52,28.56,25.00,128,21.42,150,FALSE,185,13,4.1
+622,"Dairy, Bread & Eggs",Farm Fresh Eggs 6 Pack Variant #57,90.38,10.00,0,81.34,280,TRUE,60,144,4.3
+623,Munchies & Snacks,Bisk Farm Salted Biscuits Variant #57,42.05,15.00,4,35.74,200,FALSE,29,103,4.6
+624,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #63,155.41,0.00,25,155.41,1000,FALSE,101,126,4.2
+625,Instant & Frozen Food,Maggi 2-Minute Masala Noodles 4-Pack Variant #79,100.15,20.00,11,80.12,224,FALSE,91,69,4.3
+626,Personal Care,Nivea Soft Moisturizing Cream Variant #79,242.20,20.00,56,193.76,100,FALSE,80,167,4.2
+627,Cleaning Essentials,Harpic Power Plus Toilet Cleaner Variant #105,174.27,15.00,102,148.13,800,FALSE,143,15,4.4
+628,Home & Kitchen,Tata Salt Vacuum Evaporated Variant #105,35.94,10.00,23,32.35,1000,FALSE,64,132,3.8
+629,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #126,351.42,0.00,0,351.42,300,TRUE,92,142,4.6
+630,Meat & Seafood,Mutton Curry Cut Fresh Variant #126,523.97,12.50,89,458.47,500,FALSE,155,10,4.5
+631,Fruits & Vegetables,Fresh Lemon 250g Variant #53,47.28,10.00,11,42.55,375,FALSE,83,148,4.1
+632,"Dairy, Bread & Eggs",Brown Wheat Bread Variant #58,70.84,12.50,140,61.98,480,FALSE,194,124,4.0
+633,Munchies & Snacks,Too Yumm Karare Variant #58,41.46,40.00,136,24.88,112,FALSE,165,80,4.7
+634,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #64,165.08,30.00,0,115.56,1500,TRUE,91,52,4.8
+635,Instant & Frozen Food,McCain French Fries Crispy Variant #80,185.07,20.00,62,148.06,336,FALSE,113,173,4.9
+636,Personal Care,Colgate Strong Teeth Toothpaste Variant #80,171.67,12.50,128,150.21,200,FALSE,208,161,4.0
+637,Cleaning Essentials,Surf Excel Easy Wash Detergent Powder Variant #107,184.77,20.00,0,147.82,800,TRUE,76,16,4.7
+638,Home & Kitchen,Fortune Sunlite Sunflower Oil 1L Variant #107,155.90,0.00,125,155.90,728,FALSE,159,13,4.4
+639,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #128,394.84,30.00,66,276.39,360,FALSE,82,61,4.4
+640,Meat & Seafood,Mutton Curry Cut Fresh Variant #128,501.27,12.50,21,438.61,400,FALSE,90,97,4.4
+641,Fruits & Vegetables,Royal Gala Apple Variant #54,320.49,25.00,15,240.37,480,FALSE,103,140,3.7
+642,"Dairy, Bread & Eggs",White Sandwich Bread Variant #59,38.22,15.00,0,32.49,320,TRUE,37,30,4.6
+643,Munchies & Snacks,Pringles Sour Cream & Onion Variant #59,169.96,12.50,64,148.72,107,FALSE,146,147,4.6
+644,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #65,152.69,5.00,92,145.06,1500,FALSE,188,175,4.2
+645,Instant & Frozen Food,MTR Ready to Eat Paneer Butter Masala Variant #81,139.66,10.00,130,125.69,300,FALSE,183,141,4.9
+646,Personal Care,Mamaearth Onion Hair Oil Variant #81,498.44,20.00,84,398.75,375,FALSE,141,167,4.2
+647,Cleaning Essentials,Comfort After Wash Fabric Conditioner Variant #108,340.11,12.50,55,297.60,1032,FALSE,113,97,4.9
+648,Home & Kitchen,Fortune Premium Kachi Ghani Mustard Oil Variant #108,205.95,25.00,0,154.46,1200,TRUE,14,157,3.7
+649,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #130,254.95,15.00,0,216.71,300,TRUE,38,85,3.7
+650,Meat & Seafood,Mutton Curry Cut Fresh Variant #130,811.46,15.00,131,689.74,500,FALSE,212,29,3.7
+651,Fruits & Vegetables,Hybrid Potato Variant #55,52.45,10.00,64,47.21,1200,FALSE,103,81,3.8
+652,"Dairy, Bread & Eggs",Mother Dairy Dahi Variant #60,48.59,12.50,84,42.52,400,FALSE,155,129,4.7
+653,Munchies & Snacks,Haldiram's Bhujia Sev Variant #60,166.75,5.00,77,158.41,600,FALSE,91,25,4.6
+654,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #66,202.34,20.00,112,161.87,800,FALSE,175,63,4.6
+655,Instant & Frozen Food,Bambino Roasted Vermicelli Variant #82,83.68,0.00,98,83.68,480,FALSE,114,139,3.7
+656,Personal Care,Lotus Herbals Sunscreen SPF 50 Variant #82,465.29,10.00,57,418.76,80,FALSE,86,177,4.6
+657,Cleaning Essentials,Harpic Power Plus Toilet Cleaner Variant #110,231.13,30.00,130,161.79,1000,FALSE,151,115,4.0
+658,Home & Kitchen,Tata Salt Vacuum Evaporated Variant #110,30.13,10.00,122,27.12,800,FALSE,205,145,4.2
+659,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #132,244.97,40.00,34,146.98,450,FALSE,61,148,3.9
+660,Meat & Seafood,Mutton Curry Cut Fresh Variant #132,635.27,12.50,135,555.86,500,FALSE,176,23,4.0
+661,Fruits & Vegetables,Fresh Organic Onion Variant #56,82.58,5.00,0,78.45,1500,TRUE,62,98,4.1
+662,"Dairy, Bread & Eggs",Amul Butter Pasteurized Variant #61,61.47,0.00,44,61.47,150,FALSE,98,164,3.9
+663,Munchies & Snacks,Doritos Cheese Nachos Variant #61,41.57,12.50,96,36.37,68,FALSE,125,33,4.6
+664,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #67,135.82,10.00,74,122.24,1200,FALSE,85,33,4.1
+665,Instant & Frozen Food,Maggi 2-Minute Masala Noodles 4-Pack Variant #84,76.83,20.00,138,61.46,280,FALSE,175,144,4.3
+666,Personal Care,Nivea Soft Moisturizing Cream Variant #84,235.45,30.00,37,164.81,80,FALSE,135,101,4.4
+667,Cleaning Essentials,Surf Excel Easy Wash Detergent Powder Variant #112,214.96,0.00,16,214.96,1000,FALSE,62,163,4.0
+668,Home & Kitchen,Fortune Sunlite Sunflower Oil 1L Variant #112,196.96,0.00,0,196.96,1092,TRUE,94,174,4.7
+669,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #134,359.69,5.00,0,341.71,450,TRUE,93,64,4.9
+670,Meat & Seafood,Mutton Curry Cut Fresh Variant #134,682.03,5.00,125,647.93,400,FALSE,211,52,3.9
+671,Fruits & Vegetables,Fresh Garlic Pack Variant #56,118.14,40.00,6,70.88,200,FALSE,21,140,4.1
+672,"Dairy, Bread & Eggs",Amul Taaza Fresh Toned Milk Variant #62,34.29,10.00,0,30.86,600,TRUE,97,95,4.5
+673,Munchies & Snacks,Kurkure Masala Munch Variant #62,19.31,40.00,16,11.59,108,FALSE,106,104,4.8
+674,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #68,191.86,0.00,72,191.86,1000,FALSE,110,92,4.8
+675,Instant & Frozen Food,McCain French Fries Crispy Variant #85,188.98,5.00,134,179.53,420,FALSE,230,111,4.0
+676,Personal Care,Colgate Strong Teeth Toothpaste Variant #85,113.37,15.00,85,96.36,200,FALSE,152,57,4.5
+677,Cleaning Essentials,Comfort After Wash Fabric Conditioner Variant #113,313.75,12.50,80,274.53,860,FALSE,178,115,4.9
+678,Home & Kitchen,Fortune Premium Kachi Ghani Mustard Oil Variant #113,274.36,10.00,41,246.92,800,FALSE,91,147,4.3
+679,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #136,371.53,10.00,38,334.38,360,FALSE,51,110,4.9
+680,Meat & Seafood,Mutton Curry Cut Fresh Variant #136,597.28,15.00,49,507.69,500,FALSE,72,52,3.7
+681,Fruits & Vegetables,Coriander / Dhania Bundle Variant #57,44.71,15.00,60,38.00,100,FALSE,146,64,4.5
+682,"Dairy, Bread & Eggs",Nutralite Garlic Butter Spread Variant #62,68.35,30.00,0,47.84,150,TRUE,87,171,4.1
+683,Munchies & Snacks,Lays Potato Chips India's Magic Masala Variant #63,27.93,30.00,42,19.55,50,FALSE,76,13,4.2
+684,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #69,206.94,15.00,57,175.90,1000,FALSE,152,57,3.8
+685,Instant & Frozen Food,MTR Ready to Eat Paneer Butter Masala Variant #86,231.84,30.00,126,162.29,360,FALSE,224,122,4.8
+686,Personal Care,Mamaearth Onion Hair Oil Variant #86,493.58,0.00,98,493.58,375,FALSE,148,161,4.8
+687,Cleaning Essentials,Harpic Power Plus Toilet Cleaner Variant #115,258.08,40.00,10,154.85,800,FALSE,86,120,4.2
+688,Home & Kitchen,Tata Salt Vacuum Evaporated Variant #115,39.60,12.50,102,34.65,1500,FALSE,117,137,4.6
+689,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #138,420.04,12.50,102,367.54,360,FALSE,150,123,3.9
+690,Meat & Seafood,Mutton Curry Cut Fresh Variant #138,593.60,0.00,37,593.60,750,FALSE,106,28,4.6
+691,Fruits & Vegetables,Fresh Lemon 250g Variant #58,39.56,40.00,0,23.74,300,TRUE,62,120,3.7
+692,"Dairy, Bread & Eggs",Epigamia Greek Yogurt Blueberries Variant #63,78.23,12.50,24,68.45,120,FALSE,66,171,4.8
+693,Munchies & Snacks,Haldiram's Soan Papdi Box Variant #63,244.36,5.00,0,232.14,750,TRUE,100,167,4.1
+694,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #70,163.33,25.00,131,122.50,1000,FALSE,219,101,4.4
+695,Instant & Frozen Food,Bambino Roasted Vermicelli Variant #87,49.84,10.00,39,44.86,400,FALSE,69,50,4.6
+696,Personal Care,Lotus Herbals Sunscreen SPF 50 Variant #87,330.19,15.00,115,280.66,100,FALSE,161,35,4.8
+697,Cleaning Essentials,Surf Excel Easy Wash Detergent Powder Variant #117,250.29,0.00,65,250.29,1500,FALSE,76,132,4.7
+698,Home & Kitchen,Fortune Sunlite Sunflower Oil 1L Variant #117,206.58,0.00,127,206.58,910,FALSE,167,155,4.5
+699,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #140,318.52,30.00,0,222.96,240,TRUE,86,67,4.8
+700,Meat & Seafood,Mutton Curry Cut Fresh Variant #140,586.86,40.00,54,352.12,500,FALSE,70,42,3.8
+701,Fruits & Vegetables,Royal Gala Apple Variant #59,229.75,10.00,77,206.78,320,FALSE,129,17,3.8
+702,"Dairy, Bread & Eggs",Nestle A+ Slim Milk Variant #64,134.61,10.00,46,121.15,1200,FALSE,114,14,3.8
+703,Munchies & Snacks,Makaroo Roasted Makhana Salted Variant #64,151.43,20.00,18,121.14,64,FALSE,82,79,4.3
+704,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #71,123.96,15.00,106,105.37,1000,FALSE,183,58,4.4
+705,Instant & Frozen Food,Maggi 2-Minute Masala Noodles 4-Pack Variant #89,59.60,40.00,124,35.76,336,FALSE,222,114,4.4
+706,Personal Care,Nivea Soft Moisturizing Cream Variant #89,245.17,40.00,91,147.10,150,FALSE,117,138,4.6
+707,Cleaning Essentials,Comfort After Wash Fabric Conditioner Variant #118,298.59,10.00,60,268.73,1032,FALSE,160,54,3.7
+708,Home & Kitchen,Fortune Premium Kachi Ghani Mustard Oil Variant #118,151.11,5.00,54,143.55,1500,FALSE,142,110,3.8
+709,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #142,297.76,12.50,0,260.54,360,TRUE,35,70,4.6
+710,Meat & Seafood,Mutton Curry Cut Fresh Variant #142,599.11,40.00,2,359.47,600,FALSE,26,92,4.2
+711,Fruits & Vegetables,Hybrid Potato Variant #60,59.91,0.00,50,59.91,1200,FALSE,102,177,4.3
+712,"Dairy, Bread & Eggs",Amul Processed Cheese Slices Variant #65,181.14,0.00,124,181.14,300,FALSE,153,142,4.8
+713,Munchies & Snacks,Act II Butter Microwave Popcorn Variant #65,61.81,25.00,15,46.36,96,FALSE,91,149,4.6
+714,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #72,142.92,40.00,0,85.75,1200,TRUE,83,95,3.8
+715,Instant & Frozen Food,McCain French Fries Crispy Variant #90,135.68,0.00,97,135.68,420,FALSE,187,151,4.4
+716,Personal Care,Colgate Strong Teeth Toothpaste Variant #90,116.40,5.00,79,110.58,240,FALSE,179,13,4.0
+717,Cleaning Essentials,Harpic Power Plus Toilet Cleaner Variant #120,185.06,12.50,78,161.93,1200,FALSE,115,49,3.8
+718,Home & Kitchen,Tata Salt Vacuum Evaporated Variant #120,37.78,12.50,114,33.06,800,FALSE,188,128,4.8
+719,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #144,258.74,20.00,135,206.99,360,FALSE,184,41,4.6
+720,Meat & Seafood,Mutton Curry Cut Fresh Variant #144,512.58,40.00,34,307.55,400,FALSE,70,122,4.2
+721,Fruits & Vegetables,Fresh Organic Onion Variant #61,105.40,5.00,0,100.13,800,TRUE,15,90,4.3
+722,"Dairy, Bread & Eggs",Amul Malai Paneer Block Variant #66,91.55,40.00,80,54.93,240,FALSE,92,168,4.8
+723,Munchies & Snacks,NutriChoice Digestive Biscuits Variant #66,87.09,12.50,137,76.20,375,FALSE,187,176,3.8
+724,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #73,126.63,15.00,0,107.64,800,TRUE,89,57,4.4
+725,Instant & Frozen Food,MTR Ready to Eat Paneer Butter Masala Variant #91,189.53,15.00,73,161.10,300,FALSE,156,48,3.8
+726,Personal Care,Mamaearth Onion Hair Oil Variant #91,551.95,20.00,13,441.56,200,FALSE,39,125,4.8
+727,Cleaning Essentials,Surf Excel Easy Wash Detergent Powder Variant #122,142.00,25.00,0,106.50,1500,TRUE,64,50,4.5
+728,Home & Kitchen,Fortune Sunlite Sunflower Oil 1L Variant #122,249.18,30.00,80,174.43,910,FALSE,132,176,4.7
+729,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #146,243.67,30.00,24,170.57,450,FALSE,123,29,4.2
+730,Meat & Seafood,Mutton Curry Cut Fresh Variant #146,754.69,30.00,58,528.28,600,FALSE,86,98,4.2
+731,Fruits & Vegetables,Fresh Garlic Pack Variant #61,103.18,20.00,84,82.54,300,FALSE,152,12,3.8
+732,"Dairy, Bread & Eggs",Farm Fresh Eggs 6 Pack Variant #67,57.14,30.00,44,40.00,420,FALSE,90,159,4.4
+733,Munchies & Snacks,Bisk Farm Salted Biscuits Variant #67,52.00,25.00,28,39.00,160,FALSE,79,82,4.3
+734,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #74,151.28,25.00,63,113.46,1000,FALSE,143,128,4.2
+735,Instant & Frozen Food,Bambino Roasted Vermicelli Variant #92,62.31,25.00,112,46.73,480,FALSE,194,144,4.5
+736,Personal Care,Lotus Herbals Sunscreen SPF 50 Variant #92,363.86,5.00,125,345.67,150,FALSE,149,88,4.4
+737,Cleaning Essentials,Comfort After Wash Fabric Conditioner Variant #123,357.61,10.00,104,321.85,688,FALSE,122,180,4.7
+738,Home & Kitchen,Fortune Premium Kachi Ghani Mustard Oil Variant #123,247.89,25.00,16,185.92,1000,FALSE,37,40,4.8
+739,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #148,408.20,0.00,39,408.20,360,FALSE,106,104,4.4
+740,Meat & Seafood,Mutton Curry Cut Fresh Variant #148,656.68,12.50,82,574.59,600,FALSE,130,116,4.6
+741,Fruits & Vegetables,Coriander / Dhania Bundle Variant #62,43.22,5.00,131,41.06,100,FALSE,192,80,3.8
+742,"Dairy, Bread & Eggs",Brown Wheat Bread Variant #68,78.69,0.00,0,78.69,480,TRUE,81,33,4.7
+743,Munchies & Snacks,Too Yumm Karare Variant #68,42.18,12.50,101,36.91,90,FALSE,191,102,4.2
+744,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #75,154.65,12.50,122,135.32,1000,FALSE,149,147,4.2
+745,Instant & Frozen Food,Maggi 2-Minute Masala Noodles 4-Pack Variant #94,98.41,25.00,33,73.81,224,FALSE,60,23,4.5
+746,Personal Care,Nivea Soft Moisturizing Cream Variant #94,216.19,30.00,35,151.33,100,FALSE,55,169,4.7
+747,Cleaning Essentials,Harpic Power Plus Toilet Cleaner Variant #125,301.45,25.00,117,226.09,1500,FALSE,192,146,4.7
+748,Home & Kitchen,Tata Salt Vacuum Evaporated Variant #125,29.94,12.50,2,26.20,1500,FALSE,85,65,4.6
+749,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #150,281.72,40.00,9,169.03,450,FALSE,23,99,3.8
+750,Meat & Seafood,Mutton Curry Cut Fresh Variant #150,670.87,5.00,135,637.33,750,FALSE,180,137,3.8
+751,Fruits & Vegetables,Fresh Lemon 250g Variant #63,64.03,5.00,20,60.83,300,FALSE,117,161,3.8
+752,"Dairy, Bread & Eggs",White Sandwich Bread Variant #69,46.82,0.00,132,46.82,480,FALSE,202,112,4.1
+753,Munchies & Snacks,Pringles Sour Cream & Onion Variant #69,215.24,15.00,10,182.95,128,FALSE,108,149,4.0
+754,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #76,173.67,10.00,75,156.30,800,FALSE,164,78,4.3
+755,Instant & Frozen Food,McCain French Fries Crispy Variant #95,133.32,5.00,72,126.65,420,FALSE,114,162,4.0
+756,Personal Care,Colgate Strong Teeth Toothpaste Variant #95,175.06,0.00,45,175.06,200,FALSE,130,173,4.2
+757,Cleaning Essentials,Surf Excel Easy Wash Detergent Powder Variant #127,232.13,15.00,61,197.31,1000,FALSE,133,140,4.7
+758,Home & Kitchen,Fortune Sunlite Sunflower Oil 1L Variant #127,182.00,5.00,40,172.90,1365,FALSE,113,103,4.0
+759,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #152,315.82,10.00,89,284.24,360,FALSE,105,34,3.8
+760,Meat & Seafood,Mutton Curry Cut Fresh Variant #152,663.64,30.00,137,464.55,750,FALSE,176,179,4.5
+761,Fruits & Vegetables,Royal Gala Apple Variant #64,249.09,10.00,112,224.18,480,FALSE,123,119,4.2
+762,"Dairy, Bread & Eggs",Mother Dairy Dahi Variant #70,45.94,40.00,11,27.56,480,FALSE,33,115,4.4
+763,Munchies & Snacks,Haldiram's Bhujia Sev Variant #70,163.34,15.00,69,138.84,480,FALSE,91,172,4.4
+764,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #77,157.19,12.50,50,137.54,1200,FALSE,126,178,4.5
+765,Instant & Frozen Food,MTR Ready to Eat Paneer Butter Masala Variant #96,148.15,40.00,0,88.89,240,TRUE,11,8,4.2
+766,Personal Care,Mamaearth Onion Hair Oil Variant #96,524.29,30.00,73,367.00,250,FALSE,115,13,3.7
+767,Cleaning Essentials,Comfort After Wash Fabric Conditioner Variant #128,224.73,12.50,32,196.64,688,FALSE,132,27,4.7
+768,Home & Kitchen,Fortune Premium Kachi Ghani Mustard Oil Variant #128,164.82,10.00,48,148.34,1200,FALSE,90,124,4.5
+769,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #154,243.10,30.00,71,170.17,360,FALSE,135,70,3.9
+770,Meat & Seafood,Mutton Curry Cut Fresh Variant #154,502.56,0.00,86,502.56,600,FALSE,103,72,3.9
+771,Fruits & Vegetables,Hybrid Potato Variant #65,42.43,12.50,46,37.13,1500,FALSE,138,32,3.9
+772,"Dairy, Bread & Eggs",Amul Butter Pasteurized Variant #71,80.29,12.50,28,70.25,120,FALSE,94,31,3.7
+773,Munchies & Snacks,Doritos Cheese Nachos Variant #71,42.46,15.00,5,36.09,85,FALSE,78,172,4.5
+774,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #78,203.42,25.00,85,152.56,800,FALSE,145,136,4.5
+775,Instant & Frozen Food,Bambino Roasted Vermicelli Variant #97,80.38,30.00,18,56.27,400,FALSE,97,5,4.2
+776,Personal Care,Lotus Herbals Sunscreen SPF 50 Variant #97,506.58,30.00,0,354.61,120,TRUE,78,90,4.5
+777,Cleaning Essentials,Harpic Power Plus Toilet Cleaner Variant #130,232.29,5.00,88,220.68,1500,FALSE,108,79,4.5
+778,Home & Kitchen,Tata Salt Vacuum Evaporated Variant #130,25.86,0.00,49,25.86,1500,FALSE,97,32,4.5
+779,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #156,299.67,5.00,113,284.69,300,FALSE,147,14,3.9
+780,Meat & Seafood,Mutton Curry Cut Fresh Variant #156,769.25,12.50,17,673.09,600,FALSE,96,132,4.3
+781,Fruits & Vegetables,Fresh Organic Onion Variant #66,103.80,30.00,5,72.66,1200,FALSE,19,19,4.1
+782,"Dairy, Bread & Eggs",Amul Taaza Fresh Toned Milk Variant #72,39.14,25.00,0,29.36,750,TRUE,93,178,4.7
+783,Munchies & Snacks,Kurkure Masala Munch Variant #72,23.51,12.50,10,20.57,135,FALSE,38,172,3.7
+784,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #79,200.90,0.00,34,200.90,1000,FALSE,45,166,3.8
+785,Instant & Frozen Food,Maggi 2-Minute Masala Noodles 4-Pack Variant #99,69.03,5.00,44,65.58,224,FALSE,129,32,3.8
+786,Personal Care,Nivea Soft Moisturizing Cream Variant #99,291.96,12.50,0,255.46,150,TRUE,35,91,4.7
+787,Cleaning Essentials,Surf Excel Easy Wash Detergent Powder Variant #132,252.88,25.00,140,189.66,1200,FALSE,167,59,4.6
+788,Home & Kitchen,Fortune Sunlite Sunflower Oil 1L Variant #132,212.65,20.00,0,170.12,910,TRUE,45,111,3.9
+789,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #158,301.80,10.00,11,271.62,240,FALSE,38,166,4.4
+790,Meat & Seafood,Mutton Curry Cut Fresh Variant #158,793.17,0.00,21,793.17,400,FALSE,31,50,4.8
+791,Fruits & Vegetables,Fresh Garlic Pack Variant #66,103.58,15.00,122,88.04,200,FALSE,220,57,3.9
+792,"Dairy, Bread & Eggs",Nutralite Garlic Butter Spread Variant #72,64.33,30.00,45,45.03,80,FALSE,133,157,3.9
+793,Munchies & Snacks,Lays Potato Chips India's Magic Masala Variant #73,23.00,5.00,78,21.85,75,FALSE,132,6,4.4
+794,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #80,130.81,40.00,93,78.49,1000,FALSE,172,123,4.6
+795,Instant & Frozen Food,McCain French Fries Crispy Variant #100,189.23,15.00,0,160.85,420,TRUE,24,180,4.7
+796,Personal Care,Colgate Strong Teeth Toothpaste Variant #100,179.75,30.00,12,125.82,240,FALSE,28,77,4.0
+797,Cleaning Essentials,Comfort After Wash Fabric Conditioner Variant #133,253.75,30.00,0,177.62,860,TRUE,16,45,4.6
+798,Home & Kitchen,Fortune Premium Kachi Ghani Mustard Oil Variant #133,210.82,5.00,0,200.28,1500,TRUE,40,156,4.4
+799,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #160,311.60,20.00,29,249.28,300,FALSE,80,30,4.0
+800,Meat & Seafood,Mutton Curry Cut Fresh Variant #160,642.40,12.50,57,562.10,750,FALSE,76,154,4.3
+801,Fruits & Vegetables,Coriander / Dhania Bundle Variant #67,42.70,10.00,117,38.43,150,FALSE,149,100,3.9
+802,"Dairy, Bread & Eggs",Epigamia Greek Yogurt Blueberries Variant #73,91.27,20.00,52,73.02,100,FALSE,104,13,4.5
+803,Munchies & Snacks,Haldiram's Soan Papdi Box Variant #73,151.52,10.00,0,136.37,750,TRUE,69,112,3.9
+804,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #81,145.67,15.00,44,123.82,1000,FALSE,127,27,4.2
+805,Instant & Frozen Food,MTR Ready to Eat Paneer Butter Masala Variant #101,186.44,12.50,119,163.13,240,FALSE,164,114,4.6
+806,Personal Care,Mamaearth Onion Hair Oil Variant #101,436.72,20.00,57,349.38,250,FALSE,142,151,4.8
+807,Cleaning Essentials,Harpic Power Plus Toilet Cleaner Variant #135,234.87,0.00,0,234.87,800,TRUE,70,113,4.3
+808,Home & Kitchen,Tata Salt Vacuum Evaporated Variant #135,31.79,5.00,62,30.20,800,FALSE,82,109,4.8
+809,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #162,254.48,15.00,24,216.31,450,FALSE,36,176,4.1
+810,Meat & Seafood,Mutton Curry Cut Fresh Variant #162,762.46,0.00,119,762.46,750,FALSE,146,52,4.6
+811,Fruits & Vegetables,Fresh Lemon 250g Variant #68,47.67,30.00,1,33.37,200,FALSE,91,103,4.8
+812,"Dairy, Bread & Eggs",Nestle A+ Slim Milk Variant #74,92.97,0.00,70,92.97,1000,FALSE,169,180,3.8
+813,Munchies & Snacks,Makaroo Roasted Makhana Salted Variant #74,212.49,0.00,94,212.49,64,FALSE,110,103,4.1
+814,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #82,172.68,20.00,18,138.14,1000,FALSE,99,40,4.9
+815,Instant & Frozen Food,Bambino Roasted Vermicelli Variant #102,58.02,5.00,54,55.12,480,FALSE,92,95,4.8
+816,Personal Care,Lotus Herbals Sunscreen SPF 50 Variant #102,455.24,25.00,17,341.43,120,FALSE,74,120,4.3
+817,Cleaning Essentials,Surf Excel Easy Wash Detergent Powder Variant #137,198.68,5.00,137,188.75,1200,FALSE,233,120,4.4
+818,Home & Kitchen,Fortune Sunlite Sunflower Oil 1L Variant #137,237.99,5.00,118,226.09,728,FALSE,139,105,4.8
+819,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #164,285.53,5.00,0,271.25,240,TRUE,45,42,4.3
+820,Meat & Seafood,Mutton Curry Cut Fresh Variant #164,833.37,40.00,6,500.02,750,FALSE,53,179,4.3
+821,Fruits & Vegetables,Royal Gala Apple Variant #69,196.33,20.00,6,157.06,400,FALSE,53,21,3.7
+822,"Dairy, Bread & Eggs",Amul Processed Cheese Slices Variant #75,217.82,40.00,106,130.69,240,FALSE,190,172,4.5
+823,Munchies & Snacks,Act II Butter Microwave Popcorn Variant #75,56.56,40.00,114,33.94,96,FALSE,182,150,3.9
+824,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #83,189.36,10.00,59,170.42,1200,FALSE,130,78,4.6
+825,Instant & Frozen Food,Maggi 2-Minute Masala Noodles 4-Pack Variant #104,56.65,20.00,43,45.32,280,FALSE,132,142,4.0
+826,Personal Care,Nivea Soft Moisturizing Cream Variant #104,355.50,10.00,30,319.95,120,FALSE,45,152,3.9
+827,Cleaning Essentials,Comfort After Wash Fabric Conditioner Variant #138,255.39,10.00,9,229.85,1032,FALSE,104,93,3.9
+828,Home & Kitchen,Fortune Premium Kachi Ghani Mustard Oil Variant #138,206.07,10.00,32,185.46,1500,FALSE,45,132,4.6
+829,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #166,417.08,20.00,140,333.66,360,FALSE,214,170,4.5
+830,Meat & Seafood,Mutton Curry Cut Fresh Variant #166,667.73,15.00,38,567.57,750,FALSE,120,91,4.5
+831,Fruits & Vegetables,Hybrid Potato Variant #70,65.61,0.00,0,65.61,800,TRUE,80,83,3.7
+832,"Dairy, Bread & Eggs",Amul Malai Paneer Block Variant #76,135.55,12.50,24,118.61,160,FALSE,75,160,4.5
+833,Munchies & Snacks,NutriChoice Digestive Biscuits Variant #76,102.71,12.50,72,89.87,200,FALSE,107,26,4.3
+834,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #84,155.65,5.00,101,147.87,1500,FALSE,135,86,4.4
+835,Instant & Frozen Food,McCain French Fries Crispy Variant #105,173.71,0.00,93,173.71,420,FALSE,153,114,4.1
+836,Personal Care,Colgate Strong Teeth Toothpaste Variant #105,132.62,15.00,79,112.73,160,FALSE,146,60,4.6
+837,Cleaning Essentials,Harpic Power Plus Toilet Cleaner Variant #140,238.86,25.00,74,179.15,1500,FALSE,104,111,3.9
+838,Home & Kitchen,Tata Salt Vacuum Evaporated Variant #140,33.91,5.00,78,32.21,1200,FALSE,148,21,4.8
+839,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #168,345.84,25.00,0,259.38,360,TRUE,62,111,3.9
+840,Meat & Seafood,Mutton Curry Cut Fresh Variant #168,662.86,10.00,98,596.57,750,FALSE,145,15,4.7
+841,Fruits & Vegetables,Fresh Organic Onion Variant #71,75.85,15.00,119,64.47,800,FALSE,157,5,3.9
+842,"Dairy, Bread & Eggs",Farm Fresh Eggs 6 Pack Variant #77,65.66,30.00,0,45.96,420,TRUE,95,111,3.9
+843,Munchies & Snacks,Bisk Farm Salted Biscuits Variant #77,64.56,12.50,0,56.49,300,TRUE,45,22,4.4
+844,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #85,147.45,30.00,67,103.21,1500,FALSE,157,35,4.1
+845,Instant & Frozen Food,MTR Ready to Eat Paneer Butter Masala Variant #106,210.09,0.00,42,210.09,240,FALSE,126,42,4.1
+846,Personal Care,Mamaearth Onion Hair Oil Variant #106,635.26,10.00,14,571.73,300,FALSE,58,112,4.5
+847,Cleaning Essentials,Surf Excel Easy Wash Detergent Powder Variant #142,249.66,0.00,136,249.66,800,FALSE,227,136,3.9
+848,Home & Kitchen,Fortune Sunlite Sunflower Oil 1L Variant #142,216.93,5.00,43,206.08,1092,FALSE,122,85,4.7
+849,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #170,364.65,15.00,93,309.95,360,FALSE,115,41,3.7
+850,Meat & Seafood,Mutton Curry Cut Fresh Variant #170,686.00,20.00,106,548.80,500,FALSE,159,31,4.0
+851,Fruits & Vegetables,Fresh Garlic Pack Variant #71,92.19,12.50,135,80.67,160,FALSE,213,111,4.3
+852,"Dairy, Bread & Eggs",Brown Wheat Bread Variant #78,46.94,10.00,123,42.25,480,FALSE,177,97,3.9
+853,Munchies & Snacks,Too Yumm Karare Variant #78,33.28,40.00,88,19.97,90,FALSE,120,12,4.6
+854,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #86,123.62,10.00,37,111.26,1000,FALSE,135,83,3.9
+855,Instant & Frozen Food,Bambino Roasted Vermicelli Variant #107,53.47,5.00,29,50.80,320,FALSE,48,128,4.6
+856,Personal Care,Lotus Herbals Sunscreen SPF 50 Variant #107,327.76,5.00,0,311.37,80,TRUE,94,125,3.8
+857,Cleaning Essentials,Comfort After Wash Fabric Conditioner Variant #143,254.05,5.00,3,241.35,688,FALSE,25,159,3.9
+858,Home & Kitchen,Fortune Premium Kachi Ghani Mustard Oil Variant #143,264.70,10.00,8,238.23,1000,FALSE,29,76,4.8
+859,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #172,297.39,10.00,62,267.65,240,FALSE,136,30,4.7
+860,Meat & Seafood,Mutton Curry Cut Fresh Variant #172,787.22,40.00,50,472.33,500,FALSE,96,142,3.7
+861,Fruits & Vegetables,Coriander / Dhania Bundle Variant #72,39.23,12.50,122,34.33,100,FALSE,178,117,4.5
+862,"Dairy, Bread & Eggs",White Sandwich Bread Variant #79,39.38,20.00,109,31.50,400,FALSE,146,109,3.8
+863,Munchies & Snacks,Pringles Sour Cream & Onion Variant #79,215.94,5.00,134,205.14,160,FALSE,161,97,4.5
+864,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #87,166.60,0.00,0,166.60,800,TRUE,73,103,4.0
+865,Instant & Frozen Food,Maggi 2-Minute Masala Noodles 4-Pack Variant #109,82.98,15.00,114,70.53,420,FALSE,152,79,4.9
+866,Personal Care,Nivea Soft Moisturizing Cream Variant #109,263.90,5.00,122,250.70,120,FALSE,218,50,3.7
+867,Cleaning Essentials,Harpic Power Plus Toilet Cleaner Variant #145,273.46,5.00,134,259.79,800,FALSE,228,35,3.9
+868,Home & Kitchen,Tata Salt Vacuum Evaporated Variant #145,30.25,5.00,44,28.74,1200,FALSE,62,55,4.1
+869,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #174,346.69,25.00,0,260.02,450,TRUE,64,76,4.6
+870,Meat & Seafood,Mutton Curry Cut Fresh Variant #174,788.35,15.00,103,670.10,750,FALSE,158,175,4.4
+871,Fruits & Vegetables,Fresh Lemon 250g Variant #73,48.74,30.00,38,34.12,200,FALSE,106,36,4.0
+872,"Dairy, Bread & Eggs",Mother Dairy Dahi Variant #80,51.66,10.00,0,46.49,320,TRUE,16,132,4.5
+873,Munchies & Snacks,Haldiram's Bhujia Sev Variant #80,192.46,25.00,84,144.34,480,FALSE,113,164,4.4
+874,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #88,186.50,40.00,120,111.90,1200,FALSE,155,174,4.3
+875,Instant & Frozen Food,McCain French Fries Crispy Variant #110,173.00,40.00,139,103.80,336,FALSE,218,13,4.9
+876,Personal Care,Colgate Strong Teeth Toothpaste Variant #110,177.01,5.00,81,168.16,300,FALSE,139,122,3.7
+877,Cleaning Essentials,Surf Excel Easy Wash Detergent Powder Variant #147,157.05,15.00,43,133.49,1500,FALSE,115,39,4.1
+878,Home & Kitchen,Fortune Sunlite Sunflower Oil 1L Variant #147,187.66,5.00,126,178.28,1365,FALSE,220,126,4.4
+879,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #176,259.18,0.00,127,259.18,450,FALSE,212,162,4.5
+880,Meat & Seafood,Mutton Curry Cut Fresh Variant #176,788.55,15.00,8,670.27,400,FALSE,93,37,4.7
+881,Fruits & Vegetables,Royal Gala Apple Variant #74,229.73,0.00,88,229.73,320,FALSE,146,114,4.1
+882,"Dairy, Bread & Eggs",Amul Butter Pasteurized Variant #81,63.01,20.00,0,50.41,100,TRUE,41,65,4.5
+883,Munchies & Snacks,Doritos Cheese Nachos Variant #81,60.74,5.00,30,57.70,85,FALSE,83,10,4.3
+884,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #89,115.66,25.00,108,86.75,800,FALSE,152,125,4.4
+885,Instant & Frozen Food,MTR Ready to Eat Paneer Butter Masala Variant #111,238.41,25.00,83,178.81,240,FALSE,166,130,3.8
+886,Personal Care,Mamaearth Onion Hair Oil Variant #111,571.39,20.00,87,457.11,300,FALSE,118,98,4.9
+887,Cleaning Essentials,Comfort After Wash Fabric Conditioner Variant #148,244.72,5.00,138,232.48,1032,FALSE,175,72,3.8
+888,Home & Kitchen,Fortune Premium Kachi Ghani Mustard Oil Variant #148,277.01,25.00,24,207.76,800,FALSE,108,156,4.1
+889,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #178,241.42,40.00,54,144.85,240,FALSE,108,171,4.7
+890,Meat & Seafood,Mutton Curry Cut Fresh Variant #178,680.42,15.00,139,578.36,500,FALSE,189,111,4.2
+891,Fruits & Vegetables,Hybrid Potato Variant #75,61.87,30.00,47,43.31,1000,FALSE,59,152,4.3
+892,"Dairy, Bread & Eggs",Amul Taaza Fresh Toned Milk Variant #82,37.88,30.00,137,26.52,750,FALSE,225,149,4.6
+893,Munchies & Snacks,Kurkure Masala Munch Variant #82,16.84,12.50,38,14.73,90,FALSE,78,180,4.6
+894,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #90,194.72,25.00,17,146.04,1000,FALSE,108,110,4.0
+895,Instant & Frozen Food,Bambino Roasted Vermicelli Variant #112,60.06,10.00,61,54.05,400,FALSE,122,34,3.9
+896,Personal Care,Lotus Herbals Sunscreen SPF 50 Variant #112,323.66,15.00,112,275.11,80,FALSE,176,56,3.9
+897,Cleaning Essentials,Harpic Power Plus Toilet Cleaner Variant #150,192.53,15.00,72,163.65,1000,FALSE,166,169,4.7
+898,Home & Kitchen,Tata Salt Vacuum Evaporated Variant #150,41.29,30.00,15,28.90,1200,FALSE,35,159,4.1
+899,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #180,240.68,25.00,24,180.51,300,FALSE,84,65,3.8
+900,Meat & Seafood,Mutton Curry Cut Fresh Variant #180,775.34,5.00,135,736.57,750,FALSE,177,28,4.0
+901,Fruits & Vegetables,Fresh Organic Onion Variant #76,66.42,20.00,100,53.14,1500,FALSE,140,60,3.9
+902,"Dairy, Bread & Eggs",Nutralite Garlic Butter Spread Variant #82,59.97,15.00,66,50.97,80,FALSE,151,130,4.3
+903,Munchies & Snacks,Lays Potato Chips India's Magic Masala Variant #83,25.79,5.00,109,24.50,50,FALSE,179,76,4.8
+904,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #91,203.82,20.00,95,163.06,800,FALSE,144,170,4.9
+905,Instant & Frozen Food,Maggi 2-Minute Masala Noodles 4-Pack Variant #114,83.24,0.00,62,83.24,420,FALSE,104,84,4.5
+906,Personal Care,Nivea Soft Moisturizing Cream Variant #114,309.70,5.00,61,294.21,150,FALSE,127,7,4.8
+907,Cleaning Essentials,Surf Excel Easy Wash Detergent Powder Variant #152,182.76,15.00,61,155.35,1000,FALSE,109,46,4.8
+908,Home & Kitchen,Fortune Sunlite Sunflower Oil 1L Variant #152,217.34,25.00,71,163.00,1365,FALSE,91,125,4.6
+909,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #182,412.84,20.00,26,330.27,360,FALSE,56,134,3.8
+910,Meat & Seafood,Mutton Curry Cut Fresh Variant #182,645.82,40.00,117,387.49,400,FALSE,215,18,4.5
+911,Fruits & Vegetables,Fresh Garlic Pack Variant #76,74.29,30.00,35,52.00,300,FALSE,45,56,4.5
+912,"Dairy, Bread & Eggs",Epigamia Greek Yogurt Blueberries Variant #83,71.37,5.00,0,67.80,100,TRUE,41,157,4.5
+913,Munchies & Snacks,Haldiram's Soan Papdi Box Variant #83,243.87,20.00,35,195.10,500,FALSE,78,180,4.4
+914,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #92,144.10,15.00,107,122.48,1000,FALSE,164,105,4.8
+915,Instant & Frozen Food,McCain French Fries Crispy Variant #115,219.20,12.50,0,191.80,420,TRUE,12,27,4.9
+916,Personal Care,Colgate Strong Teeth Toothpaste Variant #115,117.35,10.00,0,105.61,300,TRUE,89,158,4.0
+917,Cleaning Essentials,Comfort After Wash Fabric Conditioner Variant #153,224.21,20.00,31,179.37,1290,FALSE,42,121,4.7
+918,Home & Kitchen,Fortune Premium Kachi Ghani Mustard Oil Variant #153,211.99,12.50,49,185.49,1200,FALSE,93,131,4.2
+919,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #184,314.05,12.50,73,274.79,300,FALSE,169,112,3.9
+920,Meat & Seafood,Mutton Curry Cut Fresh Variant #184,799.29,0.00,68,799.29,750,FALSE,108,68,4.1
+921,Fruits & Vegetables,Coriander / Dhania Bundle Variant #77,38.37,30.00,0,26.86,100,TRUE,70,87,4.9
+922,"Dairy, Bread & Eggs",Nestle A+ Slim Milk Variant #84,97.05,12.50,109,84.92,1200,FALSE,195,23,3.8
+923,Munchies & Snacks,Makaroo Roasted Makhana Salted Variant #84,126.17,20.00,121,100.94,64,FALSE,176,6,4.0
+924,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #93,172.73,15.00,95,146.82,800,FALSE,121,153,3.9
+925,Instant & Frozen Food,MTR Ready to Eat Paneer Butter Masala Variant #116,147.03,30.00,120,102.92,240,FALSE,146,86,4.6
+926,Personal Care,Mamaearth Onion Hair Oil Variant #116,495.27,15.00,0,420.98,250,TRUE,15,132,4.7
+927,Cleaning Essentials,Harpic Power Plus Toilet Cleaner Variant #155,297.64,20.00,73,238.11,1200,FALSE,116,137,4.1
+928,Home & Kitchen,Tata Salt Vacuum Evaporated Variant #155,39.90,20.00,126,31.92,1500,FALSE,155,18,3.9
+929,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #186,238.89,10.00,0,215.00,300,TRUE,43,124,4.2
+930,Meat & Seafood,Mutton Curry Cut Fresh Variant #186,883.02,30.00,0,618.11,750,TRUE,55,122,4.3
+931,Fruits & Vegetables,Fresh Lemon 250g Variant #78,62.64,10.00,0,56.38,250,TRUE,21,77,3.9
+932,"Dairy, Bread & Eggs",Amul Processed Cheese Slices Variant #85,146.85,40.00,55,88.11,160,FALSE,139,139,4.6
+933,Munchies & Snacks,Act II Butter Microwave Popcorn Variant #85,50.95,5.00,128,48.40,64,FALSE,224,89,3.7
+934,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #94,178.77,5.00,28,169.83,1000,FALSE,79,12,3.8
+935,Instant & Frozen Food,Bambino Roasted Vermicelli Variant #117,82.89,30.00,69,58.02,320,FALSE,155,89,4.9
+936,Personal Care,Lotus Herbals Sunscreen SPF 50 Variant #117,497.43,30.00,34,348.20,80,FALSE,71,169,4.0
+937,Cleaning Essentials,Surf Excel Easy Wash Detergent Powder Variant #157,230.98,5.00,98,219.43,1500,FALSE,119,70,3.9
+938,Home & Kitchen,Fortune Sunlite Sunflower Oil 1L Variant #157,258.22,25.00,0,193.67,910,TRUE,36,104,4.6
+939,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #188,284.84,10.00,0,256.36,450,TRUE,72,84,4.8
+940,Meat & Seafood,Mutton Curry Cut Fresh Variant #188,721.25,20.00,95,577.00,500,FALSE,170,130,4.2
+941,Fruits & Vegetables,Royal Gala Apple Variant #79,235.77,15.00,109,200.40,600,FALSE,130,99,4.4
+942,"Dairy, Bread & Eggs",Amul Malai Paneer Block Variant #86,121.43,25.00,0,91.07,240,TRUE,75,123,4.5
+943,Munchies & Snacks,NutriChoice Digestive Biscuits Variant #86,106.53,10.00,135,95.88,200,FALSE,225,79,4.3
+944,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #95,119.76,30.00,33,83.83,1200,FALSE,130,68,4.3
+945,Instant & Frozen Food,Maggi 2-Minute Masala Noodles 4-Pack Variant #119,68.46,0.00,12,68.46,224,FALSE,87,135,4.2
+946,Personal Care,Nivea Soft Moisturizing Cream Variant #119,207.87,15.00,21,176.69,80,FALSE,95,34,4.6
+947,Cleaning Essentials,Comfort After Wash Fabric Conditioner Variant #158,292.24,10.00,12,263.02,1290,FALSE,32,81,4.1
+948,Home & Kitchen,Fortune Premium Kachi Ghani Mustard Oil Variant #158,241.77,30.00,68,169.24,1000,FALSE,121,59,3.9
+949,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #190,377.03,15.00,28,320.48,240,FALSE,93,6,4.2
+950,Meat & Seafood,Mutton Curry Cut Fresh Variant #190,477.49,30.00,104,334.24,750,FALSE,198,82,4.4
+951,Fruits & Vegetables,Hybrid Potato Variant #80,74.09,20.00,102,59.27,800,FALSE,150,37,3.9
+952,"Dairy, Bread & Eggs",Farm Fresh Eggs 6 Pack Variant #87,60.68,0.00,49,60.68,350,FALSE,62,128,4.5
+953,Munchies & Snacks,Bisk Farm Salted Biscuits Variant #87,56.47,25.00,138,42.35,160,FALSE,172,82,4.6
+954,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #96,126.52,25.00,0,94.89,1000,TRUE,31,118,4.9
+955,Instant & Frozen Food,McCain French Fries Crispy Variant #120,169.51,30.00,52,118.66,630,FALSE,99,18,4.1
+956,Personal Care,Colgate Strong Teeth Toothpaste Variant #120,108.98,25.00,127,81.73,240,FALSE,211,14,4.3
+957,Cleaning Essentials,Harpic Power Plus Toilet Cleaner Variant #160,245.16,30.00,16,171.61,800,FALSE,93,113,4.4
+958,Home & Kitchen,Tata Salt Vacuum Evaporated Variant #160,33.24,15.00,107,28.25,800,FALSE,177,131,4.4
+959,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #192,356.91,30.00,6,249.84,360,FALSE,36,54,4.3
+960,Meat & Seafood,Mutton Curry Cut Fresh Variant #192,652.94,40.00,87,391.76,750,FALSE,174,38,4.8
+961,Fruits & Vegetables,Fresh Organic Onion Variant #81,97.96,25.00,93,73.47,1000,FALSE,163,164,3.9
+962,"Dairy, Bread & Eggs",Brown Wheat Bread Variant #88,70.59,5.00,34,67.06,400,FALSE,66,45,4.4
+963,Munchies & Snacks,Too Yumm Karare Variant #88,26.12,25.00,127,19.59,75,FALSE,175,58,4.4
+964,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #97,209.93,20.00,92,167.94,1000,FALSE,188,49,4.7
+965,Instant & Frozen Food,MTR Ready to Eat Paneer Butter Masala Variant #121,228.18,0.00,87,228.18,240,FALSE,152,163,4.0
+966,Personal Care,Mamaearth Onion Hair Oil Variant #121,535.83,30.00,88,375.08,200,FALSE,143,147,4.0
+967,Cleaning Essentials,Surf Excel Easy Wash Detergent Powder Variant #162,153.99,40.00,27,92.39,800,FALSE,127,117,4.7
+968,Home & Kitchen,Fortune Sunlite Sunflower Oil 1L Variant #162,257.92,5.00,27,245.02,728,FALSE,108,134,3.8
+969,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #194,353.67,12.50,41,309.46,450,FALSE,88,134,4.3
+970,Meat & Seafood,Mutton Curry Cut Fresh Variant #194,831.51,10.00,86,748.36,400,FALSE,113,56,4.2
+971,Fruits & Vegetables,Fresh Garlic Pack Variant #81,87.28,0.00,122,87.28,240,FALSE,175,134,3.9
+972,"Dairy, Bread & Eggs",White Sandwich Bread Variant #89,44.38,25.00,63,33.29,600,FALSE,92,63,3.9
+973,Munchies & Snacks,Pringles Sour Cream & Onion Variant #89,159.53,25.00,133,119.65,128,FALSE,230,12,4.2
+974,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #98,187.47,40.00,22,112.48,1200,FALSE,75,107,4.9
+975,Instant & Frozen Food,Bambino Roasted Vermicelli Variant #122,54.90,0.00,10,54.90,400,FALSE,104,152,3.8
+976,Personal Care,Lotus Herbals Sunscreen SPF 50 Variant #122,490.64,40.00,108,294.38,120,FALSE,169,85,4.8
+977,Cleaning Essentials,Comfort After Wash Fabric Conditioner Variant #163,209.44,15.00,38,178.02,1290,FALSE,137,119,4.5
+978,Home & Kitchen,Fortune Premium Kachi Ghani Mustard Oil Variant #163,262.94,30.00,104,184.06,1200,FALSE,139,26,3.7
+979,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #196,294.73,10.00,139,265.26,300,FALSE,185,28,4.3
+980,Meat & Seafood,Mutton Curry Cut Fresh Variant #196,600.96,20.00,41,480.77,400,FALSE,53,143,4.4
+981,Fruits & Vegetables,Coriander / Dhania Bundle Variant #82,29.07,15.00,130,24.71,80,FALSE,154,100,4.0
+982,"Dairy, Bread & Eggs",Mother Dairy Dahi Variant #90,51.99,5.00,0,49.39,320,TRUE,93,119,4.1
+983,Munchies & Snacks,Haldiram's Bhujia Sev Variant #90,171.05,30.00,61,119.73,400,FALSE,145,94,4.1
+984,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #99,177.36,10.00,134,159.62,800,FALSE,175,88,4.3
+985,Instant & Frozen Food,Maggi 2-Minute Masala Noodles 4-Pack Variant #124,63.57,20.00,38,50.86,420,FALSE,102,25,3.8
+986,Personal Care,Nivea Soft Moisturizing Cream Variant #124,263.38,10.00,115,237.04,120,FALSE,134,178,4.3
+987,Cleaning Essentials,Harpic Power Plus Toilet Cleaner Variant #165,260.53,40.00,68,156.32,1500,FALSE,152,167,4.2
+988,Home & Kitchen,Tata Salt Vacuum Evaporated Variant #165,31.03,30.00,107,21.72,1000,FALSE,137,134,3.9
+989,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #198,369.87,10.00,132,332.88,240,FALSE,209,59,4.2
+990,Meat & Seafood,Mutton Curry Cut Fresh Variant #198,485.47,10.00,95,436.92,750,FALSE,120,33,3.8
+991,Fruits & Vegetables,Fresh Lemon 250g Variant #83,54.01,0.00,31,54.01,300,FALSE,88,100,4.1
+992,"Dairy, Bread & Eggs",Amul Butter Pasteurized Variant #91,68.41,10.00,108,61.57,120,FALSE,124,77,4.0
+993,Munchies & Snacks,Doritos Cheese Nachos Variant #91,68.67,30.00,0,48.07,102,TRUE,80,22,4.7
+994,Cold Drinks & Juices,Real Fruit Power Orange Juice Variant #100,152.92,15.00,87,129.98,1500,FALSE,145,160,3.9
+995,Instant & Frozen Food,McCain French Fries Crispy Variant #125,134.54,30.00,115,94.18,504,FALSE,144,27,4.7
+996,Personal Care,Colgate Strong Teeth Toothpaste Variant #125,158.14,25.00,102,118.60,160,FALSE,155,176,4.8
+997,Cleaning Essentials,Surf Excel Easy Wash Detergent Powder Variant #167,223.57,5.00,7,212.39,1200,FALSE,90,148,4.5
+998,Home & Kitchen,Fortune Sunlite Sunflower Oil 1L Variant #167,218.88,5.00,139,207.94,728,FALSE,222,150,4.3
+999,Baby Care,Cerelac Wheat Apple Baby Cereal Variant #200,377.74,40.00,31,226.64,300,FALSE,125,9,4.0
+1000,Meat & Seafood,Mutton Curry Cut Fresh Variant #200,557.00,30.00,0,389.90,600,TRUE,78,107,4.4

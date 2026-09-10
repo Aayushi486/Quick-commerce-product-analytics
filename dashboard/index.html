@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FlashMart Analytics Platform | Quick-Commerce Product Analytics</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="app-container">
+    
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="brand-logo">
+        <div class="brand-icon">F</div>
+        <div class="brand-text">
+          <h1>flashmart</h1>
+          <p>Analytics Studio</p>
+        </div>
+      </div>
+      
+      <nav class="nav-menu">
+        <a class="nav-item active" data-tab="overview">
+          <i class="fa-solid fa-chart-pie nav-icon"></i>
+          <span>Executive Overview</span>
+        </a>
+        <a class="nav-item" data-tab="inventory">
+          <i class="fa-solid fa-boxes-stacked nav-icon"></i>
+          <span>Inventory & Availability</span>
+        </a>
+        <a class="nav-item" data-tab="pricing">
+          <i class="fa-solid fa-tags nav-icon"></i>
+          <span>Pricing & Promotions</span>
+        </a>
+        <a class="nav-item" data-tab="assortment">
+          <i class="fa-solid fa-layer-group nav-icon"></i>
+          <span>Assortment</span>
+        </a>
+        <a class="nav-item" data-tab="cx_proxies">
+          <i class="fa-solid fa-face-smile nav-icon"></i>
+          <span>Customer Experience</span>
+        </a>
+        <a class="nav-item" data-tab="ml_simulator">
+          <i class="fa-solid fa-brain nav-icon"></i>
+          <span>Stock-out Prediction</span>
+        </a>
+        <a class="nav-item" data-tab="pm_roadmap">
+          <i class="fa-solid fa-map-location-dot nav-icon"></i>
+          <span>Recommendations</span>
+        </a>
+        <a class="nav-item" data-tab="sql_studio">
+          <i class="fa-solid fa-terminal nav-icon"></i>
+          <span>Methodology</span>
+        </a>
+      </nav>
+      
+      <div class="sidebar-footer">
+        <p><i class="fa-solid fa-circle-info"></i> FlashMart 10-Min Engine</p>
+        <p style="margin-top: 4px; color: #475569;">Dark Store Inventory v2.4</p>
+      </div>
+    </aside>
+    
+    <!-- Main Content Area -->
+    <main class="main-content">
+      
+      <!-- Top Header -->
+      <header class="header-bar">
+        <div class="header-title">
+          <h2 id="page-title">Quick-Commerce Product Analytics</h2>
+          <p id="page-subtitle">Using inventory, pricing and assortment data to identify product and business opportunities</p>
+        </div>
+      </header>
+
+      <!-- TAB 1: EXECUTIVE OVERVIEW -->
+      <section id="overview" class="tab-content active">
+        <!-- KPI Header Grid -->
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-header">
+              <span class="kpi-title">Active SKUs</span>
+              <i class="fa-solid fa-barcode kpi-icon" style="color: #06B6D4;"></i>
+            </div>
+            <div class="kpi-value" id="kpi-total-skus">1,000</div>
+            <div class="kpi-subtext positive"><i class="fa-solid fa-circle-check"></i> 10 Core Categories</div>
+          </div>
+          
+          <div class="kpi-card">
+            <div class="kpi-header">
+              <span class="kpi-title">Active Inventory GMV</span>
+              <i class="fa-solid fa-indian-rupee-sign kpi-icon" style="color: #10B981;"></i>
+            </div>
+            <div class="kpi-value" id="kpi-total-gmv">₹ 14.8M</div>
+            <div class="kpi-subtext positive"><i class="fa-solid fa-arrow-trend-up"></i> Dark Store Stocking</div>
+          </div>
+          
+          <div class="kpi-card">
+            <div class="kpi-header">
+              <span class="kpi-title">Stockout Rate</span>
+              <i class="fa-solid fa-triangle-exclamation kpi-icon" style="color: #F43F5E;"></i>
+            </div>
+            <div class="kpi-value" id="kpi-stockout-rate">14.2%</div>
+            <div class="kpi-subtext negative"><i class="fa-solid fa-arrow-trend-down"></i> 142 SKUs Unavailable</div>
+          </div>
+          
+          <div class="kpi-card">
+            <div class="kpi-header">
+              <span class="kpi-title">3-Day Revenue Lost</span>
+              <i class="fa-solid fa-sack-xmark kpi-icon" style="color: #F59E0B;"></i>
+            </div>
+            <div class="kpi-value" id="kpi-lost-revenue">₹ 482.5K</div>
+            <div class="kpi-subtext negative"><i class="fa-solid fa-circle-exclamation"></i> Dark Store Supply Gap</div>
+          </div>
+          
+          <div class="kpi-card">
+            <div class="kpi-header">
+              <span class="kpi-title">ML Avg Opp. Score</span>
+              <i class="fa-solid fa-bullseye kpi-icon" style="color: #C026D3;"></i>
+            </div>
+            <div class="kpi-value" id="kpi-avg-opportunity">62.4 / 100</div>
+            <div class="kpi-subtext positive"><i class="fa-solid fa-bolt"></i> High Growth Potential</div>
+          </div>
+        </div>
+
+        <!-- Charts Grid -->
+        <div class="grid-3-2">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <div class="card-title"><i class="fa-solid fa-chart-column" style="color: #C026D3;"></i> Category Inventory Value vs. Stock-Out Rate</div>
+                <div class="card-subtitle">Comparing Total Inventory GMV against stockout percentages across categories</div>
+              </div>
+            </div>
+            <div class="chart-container">
+              <canvas id="overviewBarChart"></canvas>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <div class="card-title"><i class="fa-solid fa-chart-pie" style="color: #06B6D4;"></i> Catalog Category Share</div>
+                <div class="card-subtitle">Distribution of SKUs across FlashMart fulfillment hubs</div>
+              </div>
+            </div>
+            <div class="chart-container">
+              <canvas id="overviewDonutChart"></canvas>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 2: INVENTORY & AVAILABILITY -->
+      <section id="inventory" class="tab-content">
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <div class="card-title"><i class="fa-solid fa-sack-xmark" style="color: #F43F5E;"></i> Estimated Lost Revenue by Category (3-Day Window)</div>
+                <div class="card-subtitle">Quantified lost GMV from out-of-stock SKUs based on daily demand velocity</div>
+              </div>
+            </div>
+            <div class="chart-container">
+              <canvas id="lostRevenueChart"></canvas>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <div class="card-title"><i class="fa-solid fa-shield-cat" style="color: #F59E0B;"></i> High MRP Out-of-Stock SKUs (High Sales Risk)</div>
+                <div class="card-subtitle">Items priced > ₹300 causing cart abandonment and ticket size drops</div>
+              </div>
+            </div>
+            <div class="table-container" style="max-height: 280px; overflow-y: auto;">
+              <table id="highMrpOutTable">
+                <thead>
+                  <tr>
+                    <th>SKU Name</th>
+                    <th>Category</th>
+                    <th>MRP</th>
+                    <th>Selling Price</th>
+                    <th>Daily Demand</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody><!-- Dynamic JS populated --></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 3: PRICING & PROMOTIONS -->
+      <section id="pricing" class="tab-content">
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <div class="card-title"><i class="fa-solid fa-scale-balanced" style="color: #C026D3;"></i> Discount Depth vs. Stock Turnover Efficiency</div>
+                <div class="card-subtitle">Identifying over-discounted items causing unnecessary gross margin erosion</div>
+              </div>
+            </div>
+            <div class="chart-container">
+              <canvas id="discountEfficiencyChart"></canvas>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <div class="card-title"><i class="fa-solid fa-percent" style="color: #10B981;"></i> Average Discount % by Category</div>
+                <div class="card-subtitle">Benchmarking promotional aggressiveness across quick-commerce verticals</div>
+              </div>
+            </div>
+            <div class="chart-container">
+              <canvas id="categoryDiscountChart"></canvas>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 4: ASSORTMENT -->
+      <section id="assortment" class="tab-content">
+        <div class="grid-3-2">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <div class="card-title"><i class="fa-solid fa-chart-line" style="color: #06B6D4;"></i> ABC Inventory Pareto Cumulative GMV</div>
+                <div class="card-subtitle">Class A (Top 80% Inventory Value) vs Class B (15%) & Class C (5%)</div>
+              </div>
+            </div>
+            <div class="chart-container">
+              <canvas id="abcParetoChart"></canvas>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <div class="card-title"><i class="fa-solid fa-cubes-stacked" style="color: #EC4899;"></i> Inventory Value Share by Class</div>
+                <div class="card-subtitle">Distribution of capital tied up in dark store stock</div>
+              </div>
+            </div>
+            <div class="chart-container">
+              <canvas id="abcPieChart"></canvas>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 5: CUSTOMER EXPERIENCE -->
+      <section id="cx_proxies" class="tab-content">
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <div class="card-title"><i class="fa-solid fa-heart-crack" style="color: #F43F5E;"></i> Stockout Vulnerability Score (SVS) - Top 10 High Friction SKUs</div>
+                <div class="card-subtitle">CX Proxy combining high customer rating (4.5+), high daily demand, and zero stock</div>
+              </div>
+            </div>
+            <div class="table-container">
+              <table id="svsTable">
+                <thead>
+                  <tr>
+                    <th>SKU Name</th>
+                    <th>Category</th>
+                    <th>Rating</th>
+                    <th>Demand</th>
+                    <th>Stock</th>
+                    <th>SVS Score</th>
+                    <th>CX Impact Flag</th>
+                  </tr>
+                </thead>
+                <tbody><!-- Dynamic --></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <div class="card-title"><i class="fa-solid fa-basket-shopping" style="color: #F59E0B;"></i> Essential Staples Basket Availability Index</div>
+                <div class="card-subtitle">In-stock availability percentage for repeat daily essentials</div>
+              </div>
+            </div>
+            <div class="chart-container">
+              <canvas id="basketAvailabilityChart"></canvas>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 6: STOCK-OUT PREDICTION -->
+      <section id="ml_simulator" class="tab-content">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title"><i class="fa-solid fa-wand-magic-sparkles" style="color: #C026D3;"></i> Real-Time Stock-out Predictor & Opportunity Tool</div>
+              <div class="card-subtitle">Simulate any SKU parameters to predict stockout probability and generate actionable recommendations</div>
+            </div>
+          </div>
+          
+          <div class="simulator-box">
+            <!-- Controls -->
+            <div class="simulator-inputs">
+              <div class="form-group">
+                <label class="form-label">Category</label>
+                <select id="sim-category" class="form-select">
+                  <option value="Dairy, Bread & Eggs">Dairy, Bread & Eggs</option>
+                  <option value="Fruits & Vegetables">Fruits & Vegetables</option>
+                  <option value="Munchies & Snacks">Munchies & Snacks</option>
+                  <option value="Cold Drinks & Juices">Cold Drinks & Juices</option>
+                  <option value="Instant & Frozen Food">Instant & Frozen Food</option>
+                  <option value="Personal Care">Personal Care</option>
+                  <option value="Home & Kitchen">Home & Kitchen</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <div class="form-label"><span>MRP (Maximum Retail Price)</span> <span id="sim-mrp-val">₹ 350</span></div>
+                <input type="range" id="sim-mrp" class="slider-input" min="20" max="1200" step="10" value="350">
+              </div>
+
+              <div class="form-group">
+                <div class="form-label"><span>Discount Percentage (%)</span> <span id="sim-discount-val">15%</span></div>
+                <input type="range" id="sim-discount" class="slider-input" min="0" max="50" step="1" value="15">
+              </div>
+
+              <div class="form-group">
+                <div class="form-label"><span>Available Quantity in Dark Store</span> <span id="sim-stock-val">8 Units</span></div>
+                <input type="range" id="sim-stock" class="slider-input" min="0" max="150" step="1" value="8">
+              </div>
+
+              <div class="form-group">
+                <div class="form-label"><span>Daily Demand Velocity (Units/Day)</span> <span id="sim-demand-val">85 Units</span></div>
+                <input type="range" id="sim-demand" class="slider-input" min="5" max="200" step="5" value="85">
+              </div>
+
+              <div class="form-group">
+                <div class="form-label"><span>Customer Rating</span> <span id="sim-rating-val">4.6 ⭐</span></div>
+                <input type="range" id="sim-rating" class="slider-input" min="3.5" max="5.0" step="0.1" value="4.6">
+              </div>
+            </div>
+
+            <!-- Live Prediction Result Card -->
+            <div class="prediction-result-card">
+              <h4 style="color: var(--text-secondary); text-transform: uppercase; font-size: 11px; letter-spacing: 1px; margin-bottom: 16px;">
+                Predictive Model Output
+              </h4>
+              
+              <div class="score-circle">
+                <span class="score-num" id="sim-score">82.5</span>
+                <span class="score-label">Opp. Score</span>
+              </div>
+              
+              <div style="margin-bottom: 16px;">
+                <span style="font-size: 13px; color: var(--text-secondary);">Predicted Stock-Out Risk:</span>
+                <strong id="sim-risk-text" style="font-size: 16px; color: var(--flashmart-rose); margin-left: 6px;">88.4% (HIGH RISK)</strong>
+              </div>
+
+              <div class="action-box">
+                <div class="action-title">Recommended Action</div>
+                <div class="action-text" id="sim-action">CRITICAL: Urgent Restock & Dark Store Supply Boost</div>
+              </div>
+
+              <div style="margin-top: 16px; font-size: 11.5px; color: var(--text-muted);">
+                Model: Random Forest Classifier (Accuracy: 99.6%, ROC-AUC: 1.00)
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 7: RECOMMENDATIONS -->
+      <section id="pm_roadmap" class="tab-content">
+        <div class="card" style="margin-bottom: 24px;">
+          <div class="card-header">
+            <div>
+              <div class="card-title"><i class="fa-solid fa-compass-drafting" style="color: #C026D3;"></i> Executive Product Strategy & Operational Roadmap</div>
+              <div class="card-subtitle">Strategic Recommendations for FlashMart Fulfillment & Dark Store Merchandising</div>
+            </div>
+          </div>
+
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px;">
+            <div style="background: rgba(15, 23, 42, 0.6); padding: 20px; border-radius: var(--radius-md); border: 1px solid var(--border-card);">
+              <h3 style="font-size: 16px; color: var(--flashmart-magenta); margin-bottom: 12px;"><i class="fa-solid fa-truck-ramp-box"></i> 1. Dark Store Fulfillment SLAs</h3>
+              <p style="font-size: 13px; color: var(--text-secondary); margin-bottom: 10px;">
+                Implement strict 99.5% Availability SLAs for <strong>Class A Inventory</strong> (Top 80% GMV SKUs like Milk, Bread, Fresh Produce) to eliminate high-friction cart abandonments in 10-minute delivery.
+              </p>
+              <ul style="font-size: 12.5px; color: var(--text-muted); padding-left: 18px; line-height: 1.6;">
+                <li>Set automated emergency reorder thresholds at 15 units.</li>
+                <li>Implement localized micro-hub demand forecasting.</li>
+              </ul>
+            </div>
+
+            <div style="background: rgba(15, 23, 42, 0.6); padding: 20px; border-radius: var(--radius-md); border: 1px solid var(--border-card);">
+              <h3 style="font-size: 16px; color: var(--flashmart-emerald); margin-bottom: 12px;"><i class="fa-solid fa-sliders"></i> 2. Dynamic Discount Throttling</h3>
+              <p style="font-size: 13px; color: var(--text-secondary); margin-bottom: 10px;">
+                Prevent unnecessary gross margin erosion by auto-reducing discount percentages on fast-selling items with low inventory (< 20 units).
+              </p>
+              <ul style="font-size: 12.5px; color: var(--text-muted); padding-left: 18px; line-height: 1.6;">
+                <li>Cap discounts at 10% for high organic demand SKUs.</li>
+                <li>Re-allocate discount budget to high-inventory slow-movers.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 8: METHODOLOGY -->
+      <section id="sql_studio" class="tab-content">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title"><i class="fa-solid fa-terminal" style="color: #10B981;"></i> Analysis Methodology & SQL Data Engine</div>
+              <div class="card-subtitle">Select any query to view PostgreSQL code, analytical methodology, and output data</div>
+            </div>
+          </div>
+          
+          <div class="sql-tabs" id="sql-tab-buttons">
+            <button class="sql-tab-btn active" data-sql="q1">Q1: Revenue at Risk</button>
+            <button class="sql-tab-btn" data-sql="q2">Q2: High MRP Stockouts</button>
+            <button class="sql-tab-btn" data-sql="q3">Q3: Discount Efficiency</button>
+            <button class="sql-tab-btn" data-sql="q4">Q4: Price per Gram</button>
+            <button class="sql-tab-btn" data-sql="q5">Q5: ABC Pareto Matrix</button>
+            <button class="sql-tab-btn" data-sql="q6">Q6: CX Vulnerability Score</button>
+            <button class="sql-tab-btn" data-sql="q7">Q7: Basket Health Index</button>
+            <button class="sql-tab-btn" data-sql="q8">Q8: Priority Matrix</button>
+          </div>
+
+          <div style="margin-bottom: 12px; font-size: 13px; color: var(--text-secondary);" id="sql-desc">
+            <!-- Dynamic SQL query description -->
+          </div>
+
+          <pre class="code-block" id="sql-code-display"><!-- Dynamic SQL code --></pre>
+
+          <h4 style="font-size: 14px; font-weight: 700; margin-bottom: 12px; color: var(--text-primary);">Execution Results View</h4>
+          <div class="table-container" style="max-height: 250px; overflow-y: auto;">
+            <table id="sqlResultTable">
+              <thead id="sqlResultHead"></thead>
+              <tbody id="sqlResultBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Custom JavaScript -->
+  <script src="app.js"></script>
+</body>
+</html>

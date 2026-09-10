@@ -1,0 +1,33 @@
+{
+  "model_metrics": {
+    "accuracy": 0.996,
+    "precision": 0.9744,
+    "recall": 1.0,
+    "f1_score": 0.987,
+    "roc_auc": 1.0
+  },
+  "top_feature_importances": {
+    "availableQuantity": 0.5056,
+    "demand_to_stock_ratio": 0.3944,
+    "daily_demand_units": 0.0204,
+    "price_per_gram": 0.0136,
+    "discountedSellingPrice": 0.0122,
+    "mrp": 0.0119,
+    "estimated_daily_gmv": 0.0119,
+    "customer_rating": 0.0102
+  },
+  "opportunity_score_stats": {
+    "avg_opportunity_score": 33.0,
+    "max_opportunity_score": 83.5,
+    "min_opportunity_score": 1.6,
+    "high_opportunity_sku_count": 3
+  },
+  "action_summary": {
+    "MAINTAIN: Stable Performance": 401,
+    "REVIEW: Underperforming - Bundle or Phase Out": 370,
+    "CRITICAL: Urgent Restock & Dark Store Supply Boost": 151,
+    "OPTIMIZE: Throttle Discount to Protect Margin": 75,
+    "HIGH PRIORITY: Emergency Reorder Trigger": 2,
+    "SCALE: Expand Shelf Space & Priority Marketing": 1
+  }
+}
