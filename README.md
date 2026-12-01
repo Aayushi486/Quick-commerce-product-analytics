@@ -7,7 +7,7 @@
 
 ---
 
-## 🌟 Executive Overview
+## Executive Overview
 
 In quick-commerce (10-minute delivery), product availability is the single most critical driver of customer retention. This platform transforms data from **1,000 FlashMart SKUs** across 10 core categories into clear business answers and product management actions.
 
@@ -24,7 +24,7 @@ In quick-commerce (10-minute delivery), product availability is the single most 
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```
 PM project/
@@ -49,7 +49,7 @@ PM project/
 
 ---
 
-## 🚀 How to Run the Project
+## How to Run the Project
 
 ### 1. Run Data Generation & Machine Learning Pipeline
 Ensure Python 3.8+ and standard dependencies (`pandas`, `scikit-learn`, `numpy`) are installed:
@@ -73,6 +73,6 @@ Then open `http://localhost:8000` in your web browser.
 
 ---
 
-## 📄 Case Study & Methodology
+## Case Study & Methodology
 
 Read the full writeup in [docs/PM_CASE_STUDY.md](file:///c:/Users/Aayushi%20Jindal/Desktop/PM%20project/docs/PM_CASE_STUDY.md).
